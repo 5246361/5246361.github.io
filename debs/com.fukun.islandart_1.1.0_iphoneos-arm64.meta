@@ -1,0 +1,11 @@
+{
+  "Package": "com.fukun.islandart",
+  "Name": "灵动岛主题",
+  "Version": "1.1.0",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "fukun",
+  "Author": "fukun",
+  "Section": "Tweaks",
+  "Installed-Size": 226,
+  "Description": "给 iPhone 灵动岛换皮：整套主题包（背景图/边框/岛内图标与文字，多套素材热切换）。1.1.0 新增光圈 KTV 律动模式（随音乐脉动/呼吸发光）与视频动态背景（mp4/mov 循环播放）"
+}

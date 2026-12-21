@@ -76,9 +76,9 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v1.0.2</small></b>
-        <small>自定义灵动岛外观：背景图 / 边框 / 岛内图标与文字，多套主题包热切换（rootless / iOS 16+）</small><br />
-        <small><a href="debs/com.fukun.islandart_1.0.2_iphoneos-arm64.deb">直接下载 deb</a></small>
+        <b>灵动岛主题 <small>v1.1.0</small></b>
+        <small>自定义灵动岛外观：整套主题包（背景图 / 边框 / 岛内图标与文字，多套热切换）+ 光圈 KTV 律动 + 视频动态背景（rootless / iOS 16+）</small><br />
+        <small><a href="debs/com.fukun.islandart_1.1.0_iphoneos-arm64.deb">直接下载 deb</a></small>
       </div>
     </div>
   </div>
@@ -91,6 +91,26 @@
       <li>同目录 <code>theme.plist</code> 调参数（Layer / BackgroundColor / BorderWidth / IconSize / Text / TextOffset …）</li>
       <li>改 <code>config.plist</code> 里的 <code>Theme</code> 换主题，<code>Enabled</code> 关掉即恢复原样</li>
       <li>丢图/改 plist 后 1 秒内自动生效，<b>不用注销</b>；出问题把 <code>Debug</code> 设 YES 看 <code>debug.log</code></li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>灵动岛主题 · 光圈 KTV 律动（1.1.0 新增）</h2>
+    <ol>
+      <li><code>theme.plist</code> 加 <code>Glow</code> 键选模式：<code>off</code> 关闭 / <code>static</code> 常亮光圈 / <code>breathe</code> 呼吸 / <code>pulse</code> 随歌脉动</li>
+      <li>配色与强度：<code>GlowColor</code>（如 <code>#3B82F6</code>）、<code>GlowWidth</code> 描边粗细、<code>GlowBlur</code> 外发光半径、<code>GlowBPM</code> 节拍、<code>GlowIntensity</code> 亮度系数</li>
+      <li>检测到正在播放音乐时自动加速/变亮，暂停即回落成慢呼吸，无需额外配置</li>
+      <li>要更贴手就调 <code>config.plist</code> 的 <code>ScanInterval</code>（0.3–3.0 秒）</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>灵动岛主题 · 视频动态背景（1.1.0 新增）</h2>
+    <ol>
+      <li>主题文件夹里放 <code>background.mp4</code>（或 <code>.mov</code> / <code>video.mp4</code> / <code>bg.mp4</code>）即自动当动态背景，循环播放、静音</li>
+      <li>显式指定文件用 <code>theme.plist</code> 的 <code>Video</code> 键；<code>ContentMode</code> 控制填充（0 拉伸 / 1 适应 / 2 填充）</li>
+      <li>照片想做成视频：先转成 H.264 的 mp4，分辨率别超过 1080p，体积小更省电</li>
+      <li>同目录同时有图片和视频时优先视频；删掉视频文件即回到静态背景</li>
     </ol>
   </div>
 
