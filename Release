@@ -7,11 +7,11 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: yAnG 的个人插件源 · HomeLyrics 桌面歌词卡片
 MD5Sum:
- 44f3d73e443d279b32d04f7a10edc0da 3554 Packages
- 26f43d323090644158276544eccf3d2e 1748 Packages.gz
+ f9834111efe0b3583b415fa5aae6aa51 3613 Packages
+ c06aac60d56033aa9b567e8af4174449 1839 Packages.gz
 SHA1:
- 3f9336bcc0f315b9eb1d7857fa4a9917c667b713 3554 Packages
- adc5ba1d0fa2b1ee5040b85ee886a8fe2c7f5a2e 1748 Packages.gz
+ 7735083381268b5ae83e60e756d48d7d7ea9eda3 3613 Packages
+ a6d317aa22517cca43ecec68281e723347aad3b5 1839 Packages.gz
 SHA256:
- 265c7211df7612d0e31b2328219d7b30b18e23672dd2f855d81dbce5ad519158 3554 Packages
- 695ad08f9f82c9c1b692b37ccc9c1fa10854fc5bd4b493c74fc668edb7699971 1748 Packages.gz
+ b08f68ab7a617fb2b507f8c7d7b6726ee1dde7482f42f9234283c2d41906e916 3613 Packages
+ 239f657a0fff917557ceeb891258c31c66fecbb0e67f11ced81cdf066ba9e9e0 1839 Packages.gz
