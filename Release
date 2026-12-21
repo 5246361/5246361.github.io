@@ -3,15 +3,15 @@ Label: yAnG 源
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm64
+Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: yAnG 的个人插件源 · HomeLyrics 桌面歌词卡片
 MD5Sum:
- 668a142612fd42736df64129ef604832 2583 Packages
- 311df10d06b59f3d268d0aac06233aac 1463 Packages.gz
+ 31e11bc7a927fa5e03a661258e2cf523 3509 Packages
+ 5b0eb7e338ce1741d0cdb55a28aafb2f 1722 Packages.gz
 SHA1:
- b6c6a42d4c0325380405c31812e31616f74a948e 2583 Packages
- 91f6354ad6f01c36ab5b28a6c97fc13e0e1484b1 1463 Packages.gz
+ f2716c378d542597ba7743b75bcf457ab1d08a56 3509 Packages
+ 51ca4ec02e427ca0b522672b3d20d9be4d77b85b 1722 Packages.gz
 SHA256:
- cf5f1d4fbe9a8415a7ca96fc22736d5d10b4c8f0f40b28e722f63c8b481ca4e5 2583 Packages
- 7018dbca3e228f6ce42dd544fa1c5c2d861094958e2dc09bdc55b0c8a1158304 1463 Packages.gz
+ 70af18cad4d4508cf1de486a52474fa86a770bb5d433573269de37c1bc4b2400 3509 Packages
+ c91b004f88e852ab0acc650eaa50618b37cf3d9890d5ea1f26d60f993c21a0b5 1722 Packages.gz

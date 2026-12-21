@@ -76,10 +76,11 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v1.4.0</small></b>
-        <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛；「设置 → 灵动岛主题」可开关、换主题、选光圈模式<b>（需设备已装 PreferenceLoader）</b>（rootless / iOS 16+，作者 yAnG）<br />
-        <b>1.4.0 包名变更</b>：<code>com.fukun.islandart</code> → <code>com.yang.islandart</code>，装了旧包的直接装这个即可（包里声明了 Conflicts，会先自动卸掉旧包；旧包已从源里下架）</small><br />
-        <small><a href="debs/com.yang.islandart_1.4.0_iphoneos-arm64.deb">直接下载 deb</a></small>
+        <b>灵动岛主题 <small>v1.5.0</small></b>
+        <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛；「设置 → 灵动岛主题」可开关、换主题、选光圈模式<b>（需设备已装 PreferenceLoader）</b>（iOS 16+，作者 yAnG）<br />
+        <b>1.5.0 同时提供两个架构</b>：<code>iphoneos-arm64</code> 装 <code>/var/jb</code>（无根），<code>iphoneos-arm64e</code> 直接装进 jbroot（<b>隐根 / RootHide 用这个</b>）。Sileo 会按你的设备架构自动挑一个，不用自己选。<br />
+        <b>包名变更</b>：<code>com.fukun.islandart</code> → <code>com.yang.islandart</code>（声明了 Conflicts，装新版会自动卸旧版，旧包已下架）</small><br />
+        <small><a href="debs/com.yang.islandart_1.5.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islandart_1.5.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
       </div>
     </div>
   </div>
@@ -100,7 +101,18 @@
       <li><b>确认版本</b>：Sileo →「已安装」搜「灵动岛」，版本必须是 <b>1.2.0 及以上</b>（1.1.x 及更早根本没有设置面板）</li>
       <li><b>确认有 PreferenceLoader</b>：设置里所有插件的面板都靠它搬运。Sileo 搜「PreferenceLoader」装上（多数越狱自带）</li>
       <li><b>确认装进去了</b>：Filza 看这两个路径是否存在 —— <code>/var/jb/Library/PreferenceLoader/Preferences/IslandArt.plist</code> 和 <code>/var/jb/Library/PreferenceBundles/IslandArtPrefs.bundle/</code>。<b>如果你的设备是「隐根」（RootHide）</b>，上面的 <code>/var/jb</code> 实际是随机路径 <code>/var/containers/Bundle/Application/.jbroot-xxxxx/</code>，普通 rootless 包放进去系统并不认，需要 RootHide 转换或隐根专用包</li>
-      <li><b>重启设置进程</b>：1.3.1 的 postinst 会自动 killall Preferences；手动做一次也等价（NewTerm 执行 <code>killall -9 Preferences</code>），或直接注销一次</li>
+      <li><b>重启设置进程</b>：1.3.1 起的 postinst 会自动 killall Preferences；手动做一次也等价（NewTerm 执行 <code>killall -9 Preferences</code>），或直接注销一次</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>隐根（roothide / RootHide）设备专用说明 — 1.5.0 新增</h2>
+    <ol>
+      <li><b>装哪个</b>：Sileo 会自动配对 <code>iphoneos-arm64e</code> 那个包；如果列表里只看到 1.5.0 且装完 Filza 里找不到文件，说明装成了无根版，手动下载页面的「隐根 deb（arm64e）」用 Filza 点开安装更稳</li>
+      <li><b>文件装在哪</b>：隐根包没有 <code>var/jb</code> 前缀，直接进 jbroot，即 <code>/var/containers/Bundle/Application/.jbroot-xxxxx/</code> 下的 <code>Library/MobileSubstrate/DynamicLibraries/IslandArt.dylib</code>、<code>Library/PreferenceBundles/IslandArtPrefs.bundle/</code>、<code>Library/PreferenceLoader/Preferences/IslandArt.plist</code>（在 Filza 里从 jbroot 根目录往下找即可）</li>
+      <li><b>内置默认素材</b>：1.5.0 不再写死 <code>/var/jb</code>，改为运行时按 dylib 自身位置推导包根，隐根下也能自动播种 <code>Themes/default/background.mp4</code></li>
+      <li><b>设置条目还是没有</b>：先确认隐根引导里装了 <b>PreferenceLoader</b>（RootHide 的 Sileo 里搜 PreferenceLoader 或 NewTerm 执行 <code>ls $jbroot/Library/PreferenceLoader</code>），再 <code>killall -9 Preferences</code>；仍不行就看 <code>/var/mobile/Library/Preferences/IslandArt/debug.log</code> 里有没有 <code>[IslandArt]</code> 行——没有就代表 dylib 根本没被注入</li>
+      <li><b>dylib 没被注入的常见原因</b>：注入框架（ellekit）没装、SpringBoard 没重启、或包被装到了系统根而不是 jbroot。重装隐根版 + 注销一次基本能解决</li>
     </ol>
   </div>
 

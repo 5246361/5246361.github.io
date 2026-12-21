@@ -55,7 +55,7 @@ $release = @(
     'Suite: stable',
     'Version: 1.0',
     'Codename: ios',
-    'Architectures: iphoneos-arm64',
+    'Architectures: iphoneos-arm64 iphoneos-arm64e',
     'Components: main',
     'Description: yAnG 的个人插件源 · HomeLyrics 桌面歌词卡片',
     (Add-HashSection 'MD5' 'MD5Sum'),
