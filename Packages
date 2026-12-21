@@ -48,34 +48,34 @@ SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
-Version: 3.0.0
+Version: 3.0.1
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 16.0)
 Conflicts: com.fukun.islandart, com.yang.islandart
-Installed-Size: 1764
-Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；无根（rootless，装 /var/jb）版、iphoneos-arm64。3.0.0：新增桌面独立 App「灵动岛主题」（图标为 yAnG 标志），点开即可配置总开关 / 主题 / 光圈模式 / 刷新间隔 / 调试日志，改完立即生效；「设置 → 插件 → 灵动岛主题」入口保留为备用
-Filename: debs/com.yang.islanart_3.0.0_iphoneos-arm64.deb
-Size: 1507160
-MD5sum: b8d914e0dbb14cb7de0cba00c814966f
-SHA1: 4e83c435fb76b4c712493a66079bd934f8b6e90c
-SHA256: 61369aa034145e5df056ea7345591f89729c0c77daa3fcc49cff227e2071f7ee
+Installed-Size: 1796
+Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景）+ 桌面独立 App 配置入口，支持 iOS 16 / 17 / 18。3.0.1：新增「诊断信息」页（一键复制日志）；扫不到灵动岛视图时自动改用兜底绘制，保证外观能显示；日志无条件落盘便于定位。（无根 rootless 版）
+Filename: debs/com.yang.islanart_3.0.1_iphoneos-arm64.deb
+Size: 1514180
+MD5sum: e3e7034871298e316c65682c41b43eb1
+SHA1: 60ecbc2092c53d0a162bcfbe839b4d2c6772d41e
+SHA256: a21aad98df887307f98e8ac3dce33370402c9de5dbb1fc4410f2c5fafb97c46f
 
 Package: com.yang.islanart
 Name: 灵动岛主题（隐根 roothide）
-Version: 3.0.0
+Version: 3.0.1
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit
 Conflicts: com.fukun.islandart, com.yang.islandart
-Installed-Size: 1764
-Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；隐根（roothide）专用、iphoneos-arm64e。3.0.0：新增桌面独立 App「灵动岛主题」（图标为 yAnG 标志），点开即可配置总开关 / 主题 / 光圈模式 / 刷新间隔 / 调试日志，改完立即生效；「设置 → 插件 → 灵动岛主题」入口保留为备用
-Filename: debs/com.yang.islanart_3.0.0_iphoneos-arm64e.deb
-Size: 1507020
-MD5sum: a192cc327d12b3742c93ba8e39a47c66
-SHA1: 52901f1beea5159af7957f7ef546493431523049
-SHA256: e26c7a1b20748a13db8f9233f613fcba736b3440c7e9d7cff22ca1204c42be82
+Installed-Size: 1796
+Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景）+ 桌面独立 App 配置入口，支持 iOS 16 / 17 / 18。3.0.1：新增「诊断信息」页（一键复制日志）；扫不到灵动岛视图时自动改用兜底绘制，保证外观能显示；日志无条件落盘便于定位。（隐根 roothide 专用）
+Filename: debs/com.yang.islanart_3.0.1_iphoneos-arm64e.deb
+Size: 1514292
+MD5sum: 4b8d17b0ef15e13b070525454c1c507c
+SHA1: da787ffaf16af0da4021b5ee468c29aae764707b
+SHA256: d59dc1855ca174f4ea8bb760dd8e2a334897bc456662f813dc9f42b95794d97d
