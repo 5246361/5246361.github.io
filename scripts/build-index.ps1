@@ -50,7 +50,7 @@ function Add-HashSection($algo, $label) {
 }
 
 $release = @(
-    'Origin: fukun',
+    'Origin: yAnG',
     'Label: yAnG 源',
     'Suite: stable',
     'Version: 1.0',

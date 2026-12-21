@@ -1,4 +1,4 @@
-Origin: fukun
+Origin: yAnG
 Label: yAnG 源
 Suite: stable
 Version: 1.0
@@ -7,11 +7,11 @@ Architectures: iphoneos-arm64
 Components: main
 Description: yAnG 的个人插件源 · HomeLyrics 桌面歌词卡片
 MD5Sum:
- 71a6fd8c93a413d8890a4e6b0c7e21a6 2466 Packages
- 9044a048a660e7868add162ee7b1f7ac 1436 Packages.gz
+ 668a142612fd42736df64129ef604832 2583 Packages
+ 311df10d06b59f3d268d0aac06233aac 1463 Packages.gz
 SHA1:
- 4bd85a7f9ac77e862c18eee298b378619dfdf2ce 2466 Packages
- 12d13c63b4bf9762737ef80cf7bca1652db9af03 1436 Packages.gz
+ b6c6a42d4c0325380405c31812e31616f74a948e 2583 Packages
+ 91f6354ad6f01c36ab5b28a6c97fc13e0e1484b1 1463 Packages.gz
 SHA256:
- 04fdff8beb50336960061886d4665a0efa409b945bad5c895a4bc22cd8388242 2466 Packages
- f9cd7205a72780f593cdd9a5d02c5470ad3c887773b0f9fc0b82986743be616c 1436 Packages.gz
+ cf5f1d4fbe9a8415a7ca96fc22736d5d10b4c8f0f40b28e722f63c8b481ca4e5 2583 Packages
+ 7018dbca3e228f6ce42dd544fa1c5c2d861094958e2dc09bdc55b0c8a1158304 1463 Packages.gz

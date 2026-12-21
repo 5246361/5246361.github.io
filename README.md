@@ -5,7 +5,7 @@
 - **桌面歌词卡片** `com.fukun.homelyrics` v1.1.0 — iPhone 首页顶部悬浮歌词卡片（rootless / arm64 / iOS 15+）
 - **AFN** `com.Axs.afn` v3.6.1 — 微信插件（转载自 Axs Repo，版权归 AFN Team，需作者卡密激活）
 - **WCRefine** `com.qimiao.WCRefine` v2.2-2beta4 — 微信优化重制版，上百种功能（rootless / arm64，作者 热心网友 / 君临）
-- **灵动岛主题** `com.fukun.islandart` v1.3.1 — 自定义灵动岛背景/边框/图标/文字 + 光圈 KTV 律动 + 视频动态背景，自带默认视频素材；1.2.0 起带设置面板（设置 → 灵动岛主题），1.3.1 安装后自动重启设置进程让条目立即出现；作者 yAnG（rootless / arm64 / iOS 16+，需 PreferenceLoader）
+- **灵动岛主题** `com.yang.islandart` v1.4.0 — 自定义灵动岛背景/边框/图标/文字 + 光圈 KTV 律动 + 视频动态背景，自带默认视频素材；1.2.0 起带设置面板（设置 → 灵动岛主题），1.3.1 起安装后自动重启设置进程让条目立即出现；作者 yAnG（rootless / arm64 / iOS 16+，需 PreferenceLoader）。**1.4.0 包名变更**：`com.fukun.islandart` → `com.yang.islandart`（Debian 包名只能小写，作者显示名仍是 yAnG），包内声明 `Conflicts: com.fukun.islandart`，装新版会自动卸旧版，旧包已从源里下架
 
 **源地址**：`https://5246361.github.io/`
 
