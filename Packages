@@ -1,14 +1,14 @@
 Package: com.fukun.homelyrics
 Name: 桌面歌词卡片
-Version: 1.0.2
+Version: 1.1.0
 Architecture: iphoneos-arm64
 Maintainer: fukun
 Author: fukun
 Section: Tweaks
-Installed-Size: 204
-Description: iPhone 首页顶部悬浮的音乐歌词卡片：圆形封面 + 实时滚动歌词 + 播放/上一首/下一首，读取系统正在播放信息，本地 LRC 优先、在线歌词兜底
-Filename: debs/com.fukun.homelyrics_1.0.2_iphoneos-arm64.deb
-Size: 30516
-MD5sum: da9597db5464d04493904a1c12225bce
-SHA1: c1d69ea394d1afe8458576752e8933c9448ca2d7
-SHA256: d87d24d495c0dbae8c1cf00fbf81d02fe8fe952a174d3d6ebc8e59e2eb89128d
+Installed-Size: 216
+Description: iPhone 首页顶部悬浮的音乐歌词卡片：圆形封面 + 实时滚动歌词 + 播放/上一首/下一首。1.1.0 修复挂钩不生效导致卡片不显示的问题
+Filename: debs/com.fukun.homelyrics_1.1.0_iphoneos-arm64.deb
+Size: 32308
+MD5sum: 12239ba8cd160b88c6e432d024440959
+SHA1: a7996285a7a66f17f3c45fb8fab0c1bb580495aa
+SHA256: 4ae34a06d946a0247cfd52e87463bbb1deb6dd02f76940fc1ba8967dc58a4ff1
