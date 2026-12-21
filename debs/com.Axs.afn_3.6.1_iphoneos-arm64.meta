@@ -1,0 +1,13 @@
+{
+  "Package": "com.Axs.afn",
+  "Name": "AFN",
+  "Version": "3.6.1",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "AFN Team",
+  "Author": "AFN Team",
+  "Section": "Tweaks",
+  "Depends": "mobilesubstrate, firmware (>= 15.0)",
+  "Conflicts": "com.tencent.xin.dkhelper, com.dkjone.dkhelper, com.afn.helper, com.xiaoxin.helper",
+  "Installed-Size": "7968",
+  "Description": "这是一个微信插件。（转载自 Axs Repo，版权归 AFN Team，需作者卡密激活）"
+}
