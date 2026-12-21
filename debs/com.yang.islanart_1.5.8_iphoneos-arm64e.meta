@@ -1,0 +1,13 @@
+{
+  "Package": "com.yang.islanart",
+  "Name": "灵动岛主题（隐根 roothide）",
+  "Version": "1.5.8",
+  "Architecture": "iphoneos-arm64e",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Depends": "firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader",
+  "Conflicts": "com.fukun.islandart, com.yAnG.islanart",
+  "Installed-Size": 1707,
+  "Description": "给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；隐根（roothide）专用。设置入口由 preferenceloader 读取 Library/PreferenceLoader/Preferences/IslandArt.plist 生成，1.5.8 起是硬依赖，装本包会自动补齐它，缺它设置里不会出现任何界面。安装脚本把文件同时投放到越狱根与系统根，日志写 Library/Application Support/IslandArtAssets/install.log"
+}
