@@ -76,12 +76,12 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v3.2.0</small></b>
+        <b>灵动岛主题 <small>v3.2.1</small></b>
         <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛（iOS 16 / 17 / 18，作者 yAnG）<br />
         <b>3.0.0 新增：桌面独立 App「灵动岛主题」</b>——装完桌面上直接多一个图标（yAnG 标志），点开就是设置界面：总开关、主题选择、光圈模式、刷新间隔、调试日志，改完立即生效，<b>不再依赖 PreferenceLoader</b>；「设置 → 插件 → 灵动岛主题」入口同时保留。<br />
         <b>同时提供两个架构</b>：<code>iphoneos-arm64</code> 装 <code>/var/jb</code>（无根），<code>iphoneos-arm64e</code> 直接装进 jbroot（<b>隐根 / RootHide 用这个</b>）。Sileo 会按你的设备架构自动挑一个，不用自己选。<br />
         <b>包名</b>：<code>com.yang.islanart</code>（apt 会把大写归一为小写；安装时自动替换 <code>com.fukun.islandart</code> / <code>com.yang.islandart</code> 两个旧包号）</small><br />
-        <small><a href="debs/com.yang.islanart_3.2.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_3.2.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
+        <small><a href="debs/com.yang.islanart_3.2.1_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_3.2.1_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
       </div>
     </div>
   </div>
@@ -97,7 +97,7 @@
   </div>
 
   <div class="card">
-    <h2>3.2.0 桌面 App 入口（推荐用这个）</h2>
+    <h2>3.2.1 桌面 App 入口（推荐用这个）</h2>
     <ol>
       <li>装完 <b>桌面上会出现一个「灵动岛主题」图标</b>，图标就是 yAnG 那个毛笔字标志，点开直接进设置，<b>不用再进系统「设置」找</b></li>
       <li>App 里能改：总开关、主题（自动列出 Themes 下的文件夹）、光圈模式（跟随主题 / 关闭 / 常亮 / 呼吸 / 随歌脉动）、<b>右侧转轮眼</b>（放歌时出现 / 常显 / 关闭）、刷新间隔（0.3–3 秒）、写 debug.log</li>
@@ -109,18 +109,28 @@
   </div>
 
   <div class="card">
-    <h2>3.2.0 · 修「装完完全没反应」（注入失败）</h2>
+    <h2>3.2.1 · 修「装到一半报错装不上」</h2>
+    <ol>
+      <li><b>报错原文</b>：<code>unable to open '/usr/lib/TweakInject/IslandArt.dylib.dpkg-new': No such file or directory</code> → <code>E: Sub-process /usr/bin/dpkg returned an error code (1)</code></li>
+      <li><b>原因</b>：3.2.0 为了多加一条备用注入路径，把 dylib 也塞进 <code>usr/lib/TweakInject/</code>。隐根 jbroot 里这个目录<b>原本不存在</b>，包里也没带上层目录 <code>usr/</code>、<code>usr/lib/</code>，dpkg 不会自动补建父目录，解包当场失败</li>
+      <li><b>3.2.1</b>：包里已彻底去掉 <code>usr/lib/TweakInject/</code>，恢复成 3.1.x 那种「只放 <code>DynamicLibraries</code>」的干净结构，安装必定成功；需要备用路径时由安装脚本自己 <code>mkdir -p</code> 再复制，建不出来也不影响安装</li>
+      <li>3.2.0 的注入修复（bundle + 进程名双判据、hosts.log 记账）全部保留</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>3.2.1 · 修「装完完全没反应」（注入失败）</h2>
     <ol>
       <li><b>根因</b>：3.1.x 及更早，dylib 入口只认 <code>[NSBundle mainBundle].bundleIdentifier == com.apple.springboard</code>。隐根（RootHide / Dopamine）环境下这一句可能拿到 nil，于是插件在入口处<b>静默 return</b>，等于装了个空壳——外观自然一直不变</li>
       <li>3.2.0 改为 <b>bundle id + 进程名双判据</b>，任一命中就继续工作；不再依赖 mainBundle</li>
       <li>新增 <code>/var/mobile/Library/Preferences/IslandArt/hosts.log</code>：每个被注入的进程都记一行（时间 / pid / bundle / 进程名）。<b>只要有 springboard 这一行，就说明注入成功</b></li>
-      <li>dylib 同时投放到 <code>Library/MobileSubstrate/DynamicLibraries/</code> 和 <code>usr/lib/TweakInject/</code> 两处，隐根下多一条备用注入路径</li>
+      <li>备用注入路径（<code>usr/lib/TweakInject/</code>）改由安装脚本按需创建并复制，不再写进包体</li>
       <li>App「诊断信息」新增：<b>dlopen 自检 + dlerror 原文</b>、jbroot 解析结果、注入框架文件清单、DynamicLibraries 全量清单、ElleKit / MobileSubstrate / libhooker 的 dpkg 版本、hosts.log 尾部</li>
     </ol>
   </div>
 
   <div class="card">
-    <h2>3.2.0 · 右侧音乐波形 → 红色转轮眼</h2>
+    <h2>3.2.1 · 右侧音乐波形 → 红色转轮眼</h2>
     <ol>
       <li>岛右侧原本属于系统的「音乐波形」会被替换成一个红色转轮眼：外圈红环 + 一圈缓慢旋转的刻度轮 + 深色瞳孔；播放音乐时瞳孔跟拍缩放</li>
       <li>显示时机在 App →「右侧转轮眼」里选：<b>放歌时出现</b>（默认）/ <b>常显</b>（不放歌也留着，方便确认效果）/ <b>关闭</b></li>
