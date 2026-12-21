@@ -5,7 +5,7 @@
 - **桌面歌词卡片** `com.fukun.homelyrics` v1.1.0 — iPhone 首页顶部悬浮歌词卡片（rootless / arm64 / iOS 15+）
 - **AFN** `com.Axs.afn` v3.6.1 — 微信插件（转载自 Axs Repo，版权归 AFN Team，需作者卡密激活）
 - **WCRefine** `com.qimiao.WCRefine` v2.2-2beta4 — 微信优化重制版，上百种功能（rootless / arm64，作者 热心网友 / 君临）
-- **灵动岛主题** `com.yang.islanart` v1.5.8 — 自定义灵动岛背景/边框/图标/文字 + 光圈 KTV 律动 + 视频动态背景，自带默认视频素材；1.2.0 起带设置面板（设置 → 灵动岛主题），1.3.1 起安装后自动重启设置进程让条目立即出现；1.5.4 起安装脚本用 find 找出自己的真实落点再统一搬正（jbroot / var-jb / TweakInject 全覆盖），日志写到「包根/Library/Application Support/IslandArtAssets/install.log」，插件加载后另写 `.loaded` 标记；作者 yAnG（iOS 16+，需 PreferenceLoader）。**双架构**：`iphoneos-arm64`＝无根（装 `/var/jb`）/ `iphoneos-arm64e`＝隐根 roothide（直接装进 jbroot，无 `var/jb` 前缀，内置素材路径运行时推导）。**包名**：1.5.1 起固定 `com.yAnG.islanart`（含大写，Theos 的 dm.pl 会拒绝打包，所以用 Theos 只编译、dpkg-deb 组包）；包内声明 `Conflicts/Replaces: com.fukun.islandart, com.yang.islandart`，装新版会自动卸旧包
+- **灵动岛主题** `com.yang.islanart` v1.5.9 — 自定义灵动岛背景/边框/图标/文字 + 光圈 KTV 律动 + 视频动态背景，自带默认视频素材；1.2.0 起带设置面板（设置 → 灵动岛主题），1.3.1 起安装后自动重启设置进程让条目立即出现；1.5.4 起安装脚本用 find 找出自己的真实落点再统一搬正（jbroot / var-jb / TweakInject 全覆盖），日志写到「包根/Library/Application Support/IslandArtAssets/install.log」，插件加载后另写 `.loaded` 标记；作者 yAnG（iOS 16+，需 PreferenceLoader）。**双架构**：`iphoneos-arm64`＝无根（装 `/var/jb`）/ `iphoneos-arm64e`＝隐根 roothide（直接装进 jbroot，无 `var/jb` 前缀，内置素材路径运行时推导）。**包名**：1.5.1 起固定 `com.yAnG.islanart`（含大写，Theos 的 dm.pl 会拒绝打包，所以用 Theos 只编译、dpkg-deb 组包）；包内声明 `Conflicts/Replaces: com.fukun.islandart, com.yang.islandart`，装新版会自动卸旧包
 
 **源地址**：`https://5246361.github.io/`
 

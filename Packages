@@ -48,7 +48,7 @@ SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
-Version: 1.5.8
+Version: 1.5.9
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
@@ -56,16 +56,16 @@ Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 16.0), preferenceloader
 Conflicts: com.fukun.islandart, com.yAnG.islanart
 Installed-Size: 1707
-Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；无根（rootless，/var/jb）版本，隐根请装 arm64e 那个包。1.5.8 起 preferenceloader 为硬依赖，设置入口需要它；日志写 /var/jb/Library/Application Support/IslandArtAssets/install.log
-Filename: debs/com.yang.islanart_1.5.8_iphoneos-arm64.deb
-Size: 1471200
-MD5sum: 51913e12562cf498d6d89975516e5c3a
-SHA1: 5d33ce704293fef91d0751740066c0b4a9df092e
-SHA256: 8c976c44bf984f51c2810f15040a7a40a7a6481558b00055f585a85048789060
+Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；无根（rootless，/var/jb）版本，隐根请装 arm64e 那个包。1.5.9 修复安装卡 95%（不再全盘 find）；preferenceloader 为硬依赖
+Filename: debs/com.yang.islanart_1.5.9_iphoneos-arm64.deb
+Size: 1470416
+MD5sum: a51fb258a6521dad9796a8f1996bcd43
+SHA1: 464803911ee248c4cf709653137e4fb0960bed75
+SHA256: 3ac07598eccca70534654bfe457a403e0ac7b7c179984d1dd3ed4beb19c0bde0
 
 Package: com.yang.islanart
 Name: 灵动岛主题（隐根 roothide）
-Version: 1.5.8
+Version: 1.5.9
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
@@ -73,9 +73,9 @@ Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
 Conflicts: com.fukun.islandart, com.yAnG.islanart
 Installed-Size: 1707
-Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；隐根（roothide）专用。设置入口由 preferenceloader 读取 Library/PreferenceLoader/Preferences/IslandArt.plist 生成，1.5.8 起是硬依赖，装本包会自动补齐它，缺它设置里不会出现任何界面。安装脚本把文件同时投放到越狱根与系统根，日志写 Library/Application Support/IslandArtAssets/install.log
-Filename: debs/com.yang.islanart_1.5.8_iphoneos-arm64e.deb
-Size: 1471296
-MD5sum: 1fcf44c7c89ba8cc50d81ea06e0140da
-SHA1: 26815c1a0e6789b0f1cdc5c04e0df456b2053db7
-SHA256: 9571b1cadd209f65814878dc92a9637603d199aea4efdcc4e194f12ca477ad18
+Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；隐根（roothide）专用。1.5.9 修复安装卡在 95%：安装脚本不再全盘 find，改用 dpkg -L 直接定位，1 秒内结束。设置入口需要 preferenceloader（已设为硬依赖）；日志写 Library/Application Support/IslandArtAssets/install.log
+Filename: debs/com.yang.islanart_1.5.9_iphoneos-arm64e.deb
+Size: 1470428
+MD5sum: 32594fc5e85524fb48572be01b6bd722
+SHA1: c1f8d731411330d7d2cd36e6076ccca1e7d1f2b2
+SHA256: 90b7116f1ace2e41067485360694888ce9dafb0cf89f8fd1f40f4bee236b63ca
