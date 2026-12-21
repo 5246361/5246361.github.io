@@ -1,0 +1,11 @@
+{
+  "Package": "com.fukun.homelyrics",
+  "Name": "桌面歌词卡片",
+  "Version": "1.1.0",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "fukun",
+  "Author": "fukun",
+  "Section": "Tweaks",
+  "Installed-Size": 216,
+  "Description": "iPhone 首页顶部悬浮的音乐歌词卡片：圆形封面 + 实时滚动歌词 + 播放/上一首/下一首。1.1.0 修复挂钩不生效导致卡片不显示的问题"
+}
