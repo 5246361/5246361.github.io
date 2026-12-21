@@ -76,11 +76,12 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v2.0.0</small></b>
-        <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛；「设置 → 灵动岛主题」可开关、换主题、选光圈模式<b>（需设备已装 PreferenceLoader）</b>（iOS 16+，作者 yAnG）<br />
+        <b>灵动岛主题 <small>v3.0.0</small></b>
+        <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛（iOS 16 / 17 / 18，作者 yAnG）<br />
+        <b>3.0.0 新增：桌面独立 App「灵动岛主题」</b>——装完桌面上直接多一个图标（yAnG 标志），点开就是设置界面：总开关、主题选择、光圈模式、刷新间隔、调试日志，改完立即生效，<b>不再依赖 PreferenceLoader</b>；「设置 → 插件 → 灵动岛主题」入口同时保留。<br />
         <b>同时提供两个架构</b>：<code>iphoneos-arm64</code> 装 <code>/var/jb</code>（无根），<code>iphoneos-arm64e</code> 直接装进 jbroot（<b>隐根 / RootHide 用这个</b>）。Sileo 会按你的设备架构自动挑一个，不用自己选。<br />
-        <b>包名</b>：<code>com.yAnG.islanart</code>（1.5.1 起固定使用，安装时自动替换 <code>com.fukun.islandart</code> / <code>com.yang.islandart</code> 两个旧包号）</small><br />
-        <small><a href="debs/com.yang.islanart_2.0.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_2.0.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
+        <b>包名</b>：<code>com.yang.islanart</code>（apt 会把大写归一为小写；安装时自动替换 <code>com.fukun.islandart</code> / <code>com.yang.islandart</code> 两个旧包号）</small><br />
+        <small><a href="debs/com.yang.islanart_3.0.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_3.0.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
       </div>
     </div>
   </div>
@@ -96,12 +97,22 @@
   </div>
 
   <div class="card">
-    <h2>隐根装完还是没有设置项？按这 4 步查（2.0.0）</h2>
+    <h2>3.0.0 桌面 App 入口（推荐用这个）</h2>
     <ol>
-      <li><b>先装两个底座</b>：隐根环境下越狱完必须手动补 <b>ElleKit</b>（注入框架）和 <b>PreferenceLoader</b>（设置面板搬运工），Sileo 里搜名字装。缺 ElleKit → 插件根本不加载；缺 PreferenceLoader → 插件生效但设置里没入口</li>
-      <li><b>装 1.6.0 后看安装详情</b>：Filza 进 jbroot 根（<code>/var/containers/Bundle/Application/.jbroot-xxxxx/</code>）→ 打开 <code>Library/Application Support/IslandArtAssets/</code>，里面 <code>install.log</code> 是安装现场（<code>jbroot:</code>、<code>healed:</code> 是否搬过文件、<code>DynamicLibraries</code> 是否符号链接、TweakInject 列表、ellekit 线索、<code>dpkg -L</code>）；<code>.loaded</code> 只有 dylib 真被注入 SpringBoard 才会出现。两文件都在＝插件生效，只有 log 没有 .loaded＝注入层没工作</li>
-      <li><b>判断 dylib 有没有被注入</b>：看 <code>var/mobile/Library/Preferences/IslandArt/.loaded</code>。有 = SpringBoard 里已经加载；没有 = 注入没成功，基本是 ElleKit 那层的问题</li>
-      <li><b>最后再刷设置进程</b>：NewTerm 执行 <code>killall -9 Preferences</code>；插件本体不生效时执行 <code>killall -9 SpringBoard</code>（会闪一下桌面）</li>
+      <li>装完 <b>桌面上会出现一个「灵动岛主题」图标</b>，图标就是 yAnG 那个毛笔字标志，点开直接进设置，<b>不用再进系统「设置」找</b></li>
+      <li>App 里能改：总开关、主题（自动列出 Themes 下的文件夹）、光圈模式（跟随主题 / 关闭 / 常亮 / 呼吸 / 随歌脉动）、刷新间隔（0.3–3 秒）、写 debug.log</li>
+      <li>改完存盘即生效，插件每秒读一次，<b>不用注销、不用重启桌面</b>；右上角「重载」可以强制立即刷新</li>
+      <li><b>图标没出现</b>：NewTerm 执行 <code>uicache -a</code>，或注销一次；文件在 <code>/var/jb/Applications/IslandArt.app</code>（无根）/ jbroot 下的 <code>Applications/IslandArt.app</code>（隐根）</li>
+      <li>App 读写的配置文件是 <code>/var/mobile/Library/Preferences/com.yAnG.islanart.plist</code>，插件读的也是它，两边永远一致</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>「设置 → 插件 → 灵动岛主题」仍然不出现？</h2>
+    <ol>
+      <li>这条路径属备用入口，靠插件注入「设置」app 实现；有的隐根环境注入被挡住，属已知情况，<b>用桌面 App 即可，功能完全一样</b></li>
+      <li><b>判断 dylib 有没有被注入</b>：看 <code>var/mobile/Library/Preferences/IslandArt/.loaded</code>。有 = SpringBoard 里已经加载；没有 = 注入没成功，检查 ElleKit 是否已装并注销一次</li>
+      <li><b>刷新设置进程</b>：NewTerm 执行 <code>killall -9 Preferences</code>；插件本体不生效时执行 <code>killall -9 SpringBoard</code>（会闪一下桌面）</li>
     </ol>
   </div>
 
