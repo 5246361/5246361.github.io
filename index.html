@@ -109,7 +109,18 @@
   </div>
 
   <div class="card">
-    <h2>3.1.0 · 右侧音乐波形 → 红色转轮眼</h2>
+    <h2>3.2.0 · 修「装完完全没反应」（注入失败）</h2>
+    <ol>
+      <li><b>根因</b>：3.1.x 及更早，dylib 入口只认 <code>[NSBundle mainBundle].bundleIdentifier == com.apple.springboard</code>。隐根（RootHide / Dopamine）环境下这一句可能拿到 nil，于是插件在入口处<b>静默 return</b>，等于装了个空壳——外观自然一直不变</li>
+      <li>3.2.0 改为 <b>bundle id + 进程名双判据</b>，任一命中就继续工作；不再依赖 mainBundle</li>
+      <li>新增 <code>/var/mobile/Library/Preferences/IslandArt/hosts.log</code>：每个被注入的进程都记一行（时间 / pid / bundle / 进程名）。<b>只要有 springboard 这一行，就说明注入成功</b></li>
+      <li>dylib 同时投放到 <code>Library/MobileSubstrate/DynamicLibraries/</code> 和 <code>usr/lib/TweakInject/</code> 两处，隐根下多一条备用注入路径</li>
+      <li>App「诊断信息」新增：<b>dlopen 自检 + dlerror 原文</b>、jbroot 解析结果、注入框架文件清单、DynamicLibraries 全量清单、ElleKit / MobileSubstrate / libhooker 的 dpkg 版本、hosts.log 尾部</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>3.2.0 · 右侧音乐波形 → 红色转轮眼</h2>
     <ol>
       <li>岛右侧原本属于系统的「音乐波形」会被替换成一个红色转轮眼：外圈红环 + 一圈缓慢旋转的刻度轮 + 深色瞳孔；播放音乐时瞳孔跟拍缩放</li>
       <li>显示时机在 App →「右侧转轮眼」里选：<b>放歌时出现</b>（默认）/ <b>常显</b>（不放歌也留着，方便确认效果）/ <b>关闭</b></li>
@@ -121,40 +132,20 @@
   <div class="card">
     <h2>「设置 → 插件 → 灵动岛主题」仍然不出现？</h2>
     <ol>
-      <li>这条路径属备用入口，靠插件注入「设置」app 实现；有的隐根环境注入被挡住，属已知情况，<b>用桌面 App 即可，功能完全一样</b></li>
-      <li><b>判断 dylib 有没有被注入</b>：看 <code>var/mobile/Library/Preferences/IslandArt/.loaded</code>。有 = SpringBoard 里已经加载；没有 = 注入没成功，检查 ElleKit 是否已装并注销一次</li>
-      <li><b>刷新设置进程</b>：NewTerm 执行 <code>killall -9 Preferences</code>；插件本体不生效时执行 <code>killall -9 SpringBoard</code>（会闪一下桌面）</li>
+      <li>这条路径属<b>备用入口</b>，靠插件注入「设置」app 实现；隐根环境下 PreferenceLoader 常被挡住，属已知情况，<b>用桌面 App 即可，功能完全一样</b></li>
+      <li><b>判断 dylib 有没有被注入</b>：看 <code>/var/mobile/Library/Preferences/IslandArt/hosts.log</code>（3.2.0 起）。有 springboard 一行 = 已加载；整份文件不存在 = 注入没成功，检查 ElleKit 是否已装，再注销一次</li>
+      <li><b>刷新进程</b>：NewTerm 执行 <code>killall -9 Preferences</code>；插件本体不生效时执行 <code>killall -9 SpringBoard</code>（会闪一下桌面）</li>
     </ol>
   </div>
 
   <div class="card">
-    <h2>装完「设置」里没有这一行？按顺序查</h2>
+    <h2>隐根（roothide / RootHide）· 装完没效果按这个查</h2>
     <ol>
-      <li><b>确认版本</b>：Sileo →「已安装」搜「灵动岛」，版本必须是 <b>1.2.0 及以上</b>（1.1.x 及更早根本没有设置面板）</li>
-      <li><b>确认有 PreferenceLoader</b>：设置里所有插件的面板都靠它搬运。Sileo 搜「PreferenceLoader」装上（多数越狱自带）</li>
-      <li><b>确认装进去了</b>：Filza 看这两个路径是否存在 —— 无根：<code>/var/jb/Library/PreferenceLoader/Preferences/IslandArt.plist</code>；隐根：jbroot 根下的 <code>Library/PreferenceLoader/Preferences/IslandArt.plist</code> 和 <code>Library/PreferenceBundles/IslandArtPrefs.bundle/</code>（1.5.9 起安装脚本会把放错位置的 IslandArt 文件自动搬正，必要时还会补一份到 <code>usr/lib/TweakInject</code>）</li>
-      <li><b>重启设置进程</b>：1.3.1 起的 postinst 会自动 killall Preferences；手动做一次也等价（NewTerm 执行 <code>killall -9 Preferences</code>），或直接注销一次</li>
-    </ol>
-  </div>
-
-  <div class="card">
-    <h2>隐根（roothide / RootHide）设备专用说明 — 1.5.1</h2>
-    <ol>
-      <li><b>装哪个</b>：Sileo 会自动配对 <code>iphoneos-arm64e</code> 那个包；如果装完 Filza 里找不到文件，说明装成了无根版，手动下载页面的「隐根 deb（arm64e）」用 Filza 点开安装更稳</li>
-      <li><b>文件装在哪</b>：隐根包没有 <code>var/jb</code> 前缀，直接进 jbroot，即 <code>/var/containers/Bundle/Application/.jbroot-xxxxx/</code> 下的 <code>Library/MobileSubstrate/DynamicLibraries/IslandArt.dylib</code>、<code>Library/PreferenceBundles/IslandArtPrefs.bundle/</code>、<code>Library/PreferenceLoader/Preferences/IslandArt.plist</code>（在 Filza 里从 jbroot 根目录往下找即可）</li>
-      <li><b>内置默认素材</b>：1.5.x 不再写死 <code>/var/jb</code>，改为运行时按 dylib 自身位置推导包根，隐根下也能自动播种 <code>Themes/default/background.mp4</code></li>
-      <li><b>设置条目还是没有</b>：先确认隐根引导里装了 <b>PreferenceLoader</b>（RootHide 的 Sileo 里搜 PreferenceLoader 或 NewTerm 执行 <code>ls $jbroot/Library/PreferenceLoader</code>），再 <code>killall -9 Preferences</code>；仍不行就看 <code>/var/mobile/Library/Preferences/IslandArt/debug.log</code> 里有没有 <code>[IslandArt]</code> 行——没有就代表 dylib 根本没被注入</li>
-      <li><b>dylib 没被注入的常见原因</b>：注入框架（ellekit）没装、SpringBoard 没重启、或包被装到了系统根而不是 jbroot。重装隐根版 + 注销一次基本能解决</li>
-    </ol>
-  </div>
-
-  <div class="card">
-    <h2>灵动岛主题 · 设置面板（1.2.0 新增）</h2>
-    <ol>
-      <li>装完打开系统「设置」，拉到最下面进 <b>灵动岛主题</b>（需要先装 PreferenceLoader）</li>
-      <li>面板里能改：总开关、主题（自动列出 Themes 下的文件夹）、光圈模式（关闭 / 常亮 / 呼吸 / 随歌脉动）、刷新间隔、debug 日志</li>
-      <li>改完立即生效，<b>不用注销</b>；面板里的值优先级高于 config.plist 与 theme.plist 的 Glow</li>
-      <li>颜色、线宽、光晕半径等细项仍然改 <code>theme.plist</code></li>
+      <li><b>装哪个</b>：Sileo 会自动配对 <code>iphoneos-arm64e</code> 那个包。装完 Filza 里找不到文件 = 装成了无根版，改下页面的「隐根 deb（arm64e）」用 Filza 点开装</li>
+      <li><b>文件装在哪</b>：隐根包没有 <code>var/jb</code> 前缀，直接进 jbroot（<code>/var/containers/Bundle/Application/.jbroot-xxxxx/</code>）下的 <code>Library/MobileSubstrate/DynamicLibraries/IslandArt.dylib</code> 与 <code>usr/lib/TweakInject/IslandArt.dylib</code>、<code>Applications/IslandArt.app</code></li>
+      <li><b>注入框架</b>：RootHide 引导里要有 ElleKit（Sileo 搜 ElleKit）。装完必须<b>注销一次</b>（userspace reboot 也行），SpringBoard 才会重新加载注入层</li>
+      <li><b>确认注入</b>：看 <code>/var/mobile/Library/Preferences/IslandArt/hosts.log</code> 有没有 springboard 行；再看 App「诊断信息」里的 dlopen 自检和 DynamicLibraries 清单，把内容发我即可定位</li>
+      <li><b>内置默认素材</b>：插件按 dylib 自身位置推导包根，隐根下也能自动播种 <code>Themes/default/background.mp4</code></li>
     </ol>
   </div>
 
