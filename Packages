@@ -32,19 +32,19 @@ SHA256: 4ae34a06d946a0247cfd52e87463bbb1deb6dd02f76940fc1ba8967dc58a4ff1
 
 Package: com.fukun.islandart
 Name: 灵动岛主题
-Version: 1.0.1
+Version: 1.0.2
 Architecture: iphoneos-arm64
 Maintainer: fukun
 Author: fukun
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0)
 Installed-Size: 177
-Description: 自定义灵动岛外观：替换背景图 / 边框 / 岛内图标与文字，支持多套主题包随时切换。素材放 /var/mobile/Library/Preferences/IslandArt/Themes/<主题名>/，改 config.plist 切换主题，1 秒内热加载（rootless）
-Filename: debs/com.fukun.islandart_1.0.1_iphoneos-arm64.deb
-Size: 35134
-MD5sum: cf19c47fe08c1d350dd1882b7121346c
-SHA1: cc8985ccbbb6a57091ce8db4ec1a5012a1980f51
-SHA256: 2a008f79096b13bf4656b9201574fa97919e952b3c67e061e986d163f58b821b
+Description: 自定义灵动岛外观：替换背景图 / 边框 / 岛内图标与文字，支持多套主题包随时切换。素材放 /var/mobile/Library/Preferences/IslandArt/Themes/<主题名>/，丢进 PNG 即刻生效，改 config.plist 换主题（rootless）
+Filename: debs/com.fukun.islandart_1.0.2_iphoneos-arm64.deb
+Size: 35158
+MD5sum: c5951fb1d96989307a3625ce10804f87
+SHA1: 24cf3445765afe438b8e586328be645f173af227
+SHA256: 364ffd295cc9841d073300f5d6503ad83521c01b3e7a6f4169920eaecd6ec246
 
 Package: com.qimiao.WCRefine
 Name: WCRefine
