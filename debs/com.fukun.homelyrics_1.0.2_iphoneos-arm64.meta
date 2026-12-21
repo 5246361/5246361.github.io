@@ -1,0 +1,11 @@
+{
+  "Package": "com.fukun.homelyrics",
+  "Name": "桌面歌词卡片",
+  "Version": "1.0.2",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "fukun",
+  "Author": "fukun",
+  "Section": "Tweaks",
+  "Installed-Size": "204",
+  "Description": "iPhone 首页顶部悬浮的音乐歌词卡片：圆形封面 + 实时滚动歌词 + 播放/上一首/下一首，读取系统正在播放信息，本地 LRC 优先、在线歌词兜底"
+}
