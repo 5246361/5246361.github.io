@@ -76,11 +76,11 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v1.5.0</small></b>
+        <b>灵动岛主题 <small>v1.5.1</small></b>
         <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛；「设置 → 灵动岛主题」可开关、换主题、选光圈模式<b>（需设备已装 PreferenceLoader）</b>（iOS 16+，作者 yAnG）<br />
-        <b>1.5.0 同时提供两个架构</b>：<code>iphoneos-arm64</code> 装 <code>/var/jb</code>（无根），<code>iphoneos-arm64e</code> 直接装进 jbroot（<b>隐根 / RootHide 用这个</b>）。Sileo 会按你的设备架构自动挑一个，不用自己选。<br />
-        <b>包名变更</b>：<code>com.fukun.islandart</code> → <code>com.yang.islandart</code>（声明了 Conflicts，装新版会自动卸旧版，旧包已下架）</small><br />
-        <small><a href="debs/com.yang.islandart_1.5.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islandart_1.5.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
+        <b>同时提供两个架构</b>：<code>iphoneos-arm64</code> 装 <code>/var/jb</code>（无根），<code>iphoneos-arm64e</code> 直接装进 jbroot（<b>隐根 / RootHide 用这个</b>）。Sileo 会按你的设备架构自动挑一个，不用自己选。<br />
+        <b>包名</b>：<code>com.yAnG.islanart</code>（1.5.1 起固定使用，安装时自动替换 <code>com.fukun.islandart</code> / <code>com.yang.islandart</code> 两个旧包号）</small><br />
+        <small><a href="debs/com.yAnG.islanart_1.5.1_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yAnG.islanart_1.5.1_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
       </div>
     </div>
   </div>
@@ -106,11 +106,11 @@
   </div>
 
   <div class="card">
-    <h2>隐根（roothide / RootHide）设备专用说明 — 1.5.0 新增</h2>
+    <h2>隐根（roothide / RootHide）设备专用说明 — 1.5.1</h2>
     <ol>
-      <li><b>装哪个</b>：Sileo 会自动配对 <code>iphoneos-arm64e</code> 那个包；如果列表里只看到 1.5.0 且装完 Filza 里找不到文件，说明装成了无根版，手动下载页面的「隐根 deb（arm64e）」用 Filza 点开安装更稳</li>
+      <li><b>装哪个</b>：Sileo 会自动配对 <code>iphoneos-arm64e</code> 那个包；如果装完 Filza 里找不到文件，说明装成了无根版，手动下载页面的「隐根 deb（arm64e）」用 Filza 点开安装更稳</li>
       <li><b>文件装在哪</b>：隐根包没有 <code>var/jb</code> 前缀，直接进 jbroot，即 <code>/var/containers/Bundle/Application/.jbroot-xxxxx/</code> 下的 <code>Library/MobileSubstrate/DynamicLibraries/IslandArt.dylib</code>、<code>Library/PreferenceBundles/IslandArtPrefs.bundle/</code>、<code>Library/PreferenceLoader/Preferences/IslandArt.plist</code>（在 Filza 里从 jbroot 根目录往下找即可）</li>
-      <li><b>内置默认素材</b>：1.5.0 不再写死 <code>/var/jb</code>，改为运行时按 dylib 自身位置推导包根，隐根下也能自动播种 <code>Themes/default/background.mp4</code></li>
+      <li><b>内置默认素材</b>：1.5.x 不再写死 <code>/var/jb</code>，改为运行时按 dylib 自身位置推导包根，隐根下也能自动播种 <code>Themes/default/background.mp4</code></li>
       <li><b>设置条目还是没有</b>：先确认隐根引导里装了 <b>PreferenceLoader</b>（RootHide 的 Sileo 里搜 PreferenceLoader 或 NewTerm 执行 <code>ls $jbroot/Library/PreferenceLoader</code>），再 <code>killall -9 Preferences</code>；仍不行就看 <code>/var/mobile/Library/Preferences/IslandArt/debug.log</code> 里有没有 <code>[IslandArt]</code> 行——没有就代表 dylib 根本没被注入</li>
       <li><b>dylib 没被注入的常见原因</b>：注入框架（ellekit）没装、SpringBoard 没重启、或包被装到了系统根而不是 jbroot。重装隐根版 + 注销一次基本能解决</li>
     </ol>

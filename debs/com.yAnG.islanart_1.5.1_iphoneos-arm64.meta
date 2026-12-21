@@ -1,0 +1,13 @@
+{
+  "Package": "com.yAnG.islanart",
+  "Name": "灵动岛主题（无根 rootless）",
+  "Version": "1.5.1",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Depends": "mobilesubstrate, firmware (>= 16.0)",
+  "Conflicts": "com.fukun.islandart, com.yang.islandart",
+  "Installed-Size": 1706,
+  "Description": "给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景，自带默认视频素材。无根（rootless，文件在 /var/jb）版本；隐根 roothide 设备请装 arm64e 那个包。1.5.1 包名为 com.yAnG.islanart，安装时自动替换旧包"
+}

@@ -46,36 +46,36 @@ MD5sum: dfe6a1844b03beefccfab03361644a8d
 SHA1: 0625d25b75ba2c81dbb0d1d4a25dd2f6ace8ea58
 SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
-Package: com.yang.islandart
+Package: com.yAnG.islanart
 Name: 灵动岛主题（无根 rootless）
-Version: 1.5.0
+Version: 1.5.1
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 16.0)
-Conflicts: com.fukun.islandart
+Conflicts: com.fukun.islandart, com.yang.islandart
 Installed-Size: 1706
-Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景，自带默认视频素材。这是无根（rootless，文件在 /var/jb）版本；隐根（roothide）设备请装 arm64e 那个包。1.5.0 内置素材路径改为运行时推导；「设置 → 灵动岛主题」可开关、换主题、选光圈模式
-Filename: debs/com.yang.islandart_1.5.0_iphoneos-arm64.deb
-Size: 1471192
-MD5sum: 7e37e0ea4735abda72fc68931fc1c42d
-SHA1: 84c4dae63eda1e091fb8a67c7c7f035d4c17fa76
-SHA256: 7b351a295af2edbe09f4156d105e018f8112505ca47d9e675922827024bf755b
+Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景，自带默认视频素材。无根（rootless，文件在 /var/jb）版本；隐根 roothide 设备请装 arm64e 那个包。1.5.1 包名为 com.yAnG.islanart，安装时自动替换旧包
+Filename: debs/com.yAnG.islanart_1.5.1_iphoneos-arm64.deb
+Size: 1469316
+MD5sum: ea9c05b9b5740f01b243c8de34f3dfff
+SHA1: d45975550405461c0d5d7e9e88c049d2498f0959
+SHA256: 82f2f95197e7cd787cf91ce08fd1b188f79b727b6096fc5635b81ab8b2d22b9e
 
-Package: com.yang.islandart
+Package: com.yAnG.islanart
 Name: 灵动岛主题（隐根 roothide）
-Version: 1.5.0
+Version: 1.5.1
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit
-Conflicts: com.fukun.islandart
+Conflicts: com.fukun.islandart, com.yang.islandart
 Installed-Size: 1706
-Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景，自带默认视频素材。这是隐根（roothide/RootHide）专用包：文件装进 jbroot（无 var/jb 前缀），内置素材路径改为运行时按 dylib 位置推导；「设置 → 灵动岛主题」可开关、换主题、选光圈模式
-Filename: debs/com.yang.islandart_1.5.0_iphoneos-arm64e.deb
-Size: 1471248
-MD5sum: def6a0399193e43758ca75c61779420f
-SHA1: 8800aca7a2c606e97c79d5274ccbfbf75a4d4783
-SHA256: ed9b38bdb215f8f489b24c0a09c8adaa3ce3cd4360612581eddf833f9ffc286f
+Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景，自带默认视频素材。隐根（roothide/RootHide）专用包：文件装进 jbroot（无 var/jb 前缀），内置素材路径运行时按 dylib 位置推导；「设置 → 灵动岛主题」可开关、换主题、选光圈模式
+Filename: debs/com.yAnG.islanart_1.5.1_iphoneos-arm64e.deb
+Size: 1469300
+MD5sum: 829389acc1f83aebaf30b3f5a3b8a242
+SHA1: 1511a7dc1abfd2e9c7a07b84961d131e3a31c3cf
+SHA256: c5aa1e01211e1a048af296ee0dba0ec48eb7e44dfbc39a63c38472018621b204
