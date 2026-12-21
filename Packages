@@ -32,18 +32,18 @@ SHA256: 4ae34a06d946a0247cfd52e87463bbb1deb6dd02f76940fc1ba8967dc58a4ff1
 
 Package: com.fukun.islandart
 Name: 灵动岛主题
-Version: 1.3.0
+Version: 1.3.1
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Installed-Size: 1760
-Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。1.3.0 自带默认视频素材，装完即是动态灵动岛；「设置 → 灵动岛主题」可开关、换主题、选光圈模式，素材可随时替换
-Filename: debs/com.fukun.islandart_1.3.0_iphoneos-arm64.deb
-Size: 1469988
-MD5sum: 88905a7688154c8a901bda0c7bd14e11
-SHA1: f13a403bb3a1bfcafa32d5a41fbc55d4e0cbd854
-SHA256: 5cb8e6a281ce9d0602574eb75a4ae8aa884425043882e8ce98bc7688d20e6a96
+Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景，自带默认视频素材。1.3.1 安装后自动重启设置进程，让「设置 → 灵动岛主题」条目立即出现（需设备已装 PreferenceLoader）
+Filename: debs/com.fukun.islandart_1.3.1_iphoneos-arm64.deb
+Size: 1470264
+MD5sum: b95dae51974352e5cb171399999a334b
+SHA1: c887518748c28acd44406ae57b4deaf8778b1cd4
+SHA256: dadaf50d1dd2d5c9fb61efa3b7dfcd0e52745c4e13c4b833ccf219aa840ddc51
 
 Package: com.qimiao.WCRefine
 Name: WCRefine

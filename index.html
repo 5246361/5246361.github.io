@@ -76,9 +76,9 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v1.3.0</small></b>
-        <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；<b>1.3.0 自带默认视频素材，装完即是动态岛</b>；「设置 → 灵动岛主题」可开关、换主题、选光圈模式（rootless / iOS 16+，作者 yAnG）</small><br />
-        <small><a href="debs/com.fukun.islandart_1.3.0_iphoneos-arm64.deb">直接下载 deb</a></small>
+        <b>灵动岛主题 <small>v1.3.1</small></b>
+        <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛；「设置 → 灵动岛主题」可开关、换主题、选光圈模式<b>（需设备已装 PreferenceLoader）</b>（rootless / iOS 16+，作者 yAnG）</small><br />
+        <small><a href="debs/com.fukun.islandart_1.3.1_iphoneos-arm64.deb">直接下载 deb</a></small>
       </div>
     </div>
   </div>
@@ -90,6 +90,16 @@
       <li>装完注销一次就能看到动态岛；不想用视频就删掉这个文件，或换成自己的同名文件</li>
       <li>视频按 <code>ContentMode</code> 裁切（默认已设为 <code>aspectFill</code>，不会拉伸变形）</li>
       <li>自定素材仍走原规则：主题文件夹里放 <code>background.mp4</code> / <code>background.png</code>，1 秒内生效</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>装完「设置」里没有这一行？按顺序查</h2>
+    <ol>
+      <li><b>确认版本</b>：Sileo →「已安装」搜「灵动岛」，版本必须是 <b>1.2.0 及以上</b>（1.1.x 及更早根本没有设置面板）</li>
+      <li><b>确认有 PreferenceLoader</b>：设置里所有插件的面板都靠它搬运。Sileo 搜「PreferenceLoader」装上（多数越狱自带）</li>
+      <li><b>确认装进去了</b>：Filza 看这两个路径是否存在 —— <code>/var/jb/Library/PreferenceLoader/Preferences/IslandArt.plist</code> 和 <code>/var/jb/Library/PreferenceBundles/IslandArtPrefs.bundle/</code></li>
+      <li><b>重启设置进程</b>：1.3.1 的 postinst 会自动 killall Preferences；手动做一次也等价（NewTerm 执行 <code>killall -9 Preferences</code>），或直接注销一次</li>
     </ol>
   </div>
 
