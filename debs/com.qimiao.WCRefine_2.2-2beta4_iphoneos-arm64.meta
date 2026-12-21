@@ -1,0 +1,12 @@
+{
+  "Package": "com.qimiao.WCRefine",
+  "Name": "WCRefine",
+  "Version": "2.2-2beta4",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "热心网友",
+  "Author": "热心网友",
+  "Section": "Tweaks",
+  "Depends": "firmware (>= 14.0), mobilesubstrate",
+  "Installed-Size": 34629,
+  "Description": "微信优化的重制版，上百种功能优化你的微信。无根（rootless）包，作者 热心网友 / 君临"
+}

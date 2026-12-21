@@ -29,3 +29,19 @@ Size: 32308
 MD5sum: 12239ba8cd160b88c6e432d024440959
 SHA1: a7996285a7a66f17f3c45fb8fab0c1bb580495aa
 SHA256: 4ae34a06d946a0247cfd52e87463bbb1deb6dd02f76940fc1ba8967dc58a4ff1
+
+Package: com.qimiao.WCRefine
+Name: WCRefine
+Version: 2.2-2beta4
+Architecture: iphoneos-arm64
+Maintainer: 热心网友
+Author: 热心网友
+Section: Tweaks
+Depends: firmware (>= 14.0), mobilesubstrate
+Installed-Size: 34629
+Description: 微信优化的重制版，上百种功能优化你的微信。无根（rootless）包，作者 热心网友 / 君临
+Filename: debs/com.qimiao.WCRefine_2.2-2beta4_iphoneos-arm64.deb
+Size: 8738900
+MD5sum: dfe6a1844b03beefccfab03361644a8d
+SHA1: 0625d25b75ba2c81dbb0d1d4a25dd2f6ace8ea58
+SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
