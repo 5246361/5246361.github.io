@@ -30,6 +30,22 @@ MD5sum: 12239ba8cd160b88c6e432d024440959
 SHA1: a7996285a7a66f17f3c45fb8fab0c1bb580495aa
 SHA256: 4ae34a06d946a0247cfd52e87463bbb1deb6dd02f76940fc1ba8967dc58a4ff1
 
+Package: com.fukun.islandart
+Name: 灵动岛主题
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: fukun
+Author: fukun
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0)
+Installed-Size: 177
+Description: 自定义灵动岛外观：替换背景图 / 边框 / 岛内图标与文字，支持多套主题包随时切换。素材放 /var/mobile/Library/Preferences/IslandArt/Themes/<主题名>/，改 config.plist 切换主题，1 秒内热加载（rootless）
+Filename: debs/com.fukun.islandart_1.0.0_iphoneos-arm64.deb
+Size: 35086
+MD5sum: 9af254f7aefe579ec7ef3720f972d08a
+SHA1: 8ef99c835803a8b0522187334d3997e01086e20a
+SHA256: b31ad2c2016fd5b4fdb43b0b12f436fa76d95b4cee6a7e3ed0bebc83697fd226
+
 Package: com.qimiao.WCRefine
 Name: WCRefine
 Version: 2.2-2beta4
