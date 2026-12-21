@@ -32,6 +32,24 @@ index.html          源主页（GitHub Pages 落地页）
 
 > 如果删掉了旧版本 deb，记得把对应 `.meta` 一起删掉，否则索引里会留下指向不存在文件的条目。
 
+## 把别人源里的插件搬进本仓
+
+一条命令，自动从对方源的 `Packages` 里读出该包的字段、下载 deb、校验大小与 SHA256、写 `.meta`、重建索引：
+
+```powershell
+# 先干跑看看能不能找到这个包
+pwsh -File scripts/import-from-repo.ps1 -RepoBase https://别人的源地址/ -Package com.foo.bar -DryRun
+
+# 确认无误后真搬
+pwsh -File scripts/import-from-repo.ps1 -RepoBase https://别人的源地址/ -Package com.foo.bar
+```
+
+- 脚本会保留原作者 `Maintainer` / `Author`，不会把包改成本人的
+- 下载后自动比对远端 `Size` 与 `SHA256`，不一致会告警
+- 搬完索引里就是本仓的地址，手机端 Sileo 从你这里下载
+
+**注意两点**：一是插件版权归原作者，开源（有 MIT/GPL 等许可）或已获授权再搬运，别把付费插件挂出来；二是只搬 deb 的话你无法跟进上游更新，真想长期维护应当 fork 源码自己编——`HomeLyrics` 那个仓库就是这种模式。
+
 ## 说明
 
 - 索引里的 `Filename` 是相对路径 `debs/xxx.deb`，所以整个源必须放在域名根目录（当前 Pages 根路径即是）。
