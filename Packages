@@ -48,7 +48,7 @@ SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
-Version: 1.5.9
+Version: 1.6.0
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
@@ -56,16 +56,16 @@ Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 16.0), preferenceloader
 Conflicts: com.fukun.islandart, com.yAnG.islanart
 Installed-Size: 1707
-Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；无根（rootless，/var/jb）版本，隐根请装 arm64e 那个包。1.5.9 修复安装卡 95%（不再全盘 find）；preferenceloader 为硬依赖
-Filename: debs/com.yang.islanart_1.5.9_iphoneos-arm64.deb
-Size: 1470416
-MD5sum: a51fb258a6521dad9796a8f1996bcd43
-SHA1: 464803911ee248c4cf709653137e4fb0960bed75
-SHA256: 3ac07598eccca70534654bfe457a403e0ac7b7c179984d1dd3ed4beb19c0bde0
+Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；无根（rootless，/var/jb）版本，隐根请装 arm64e。1.6.0：设置入口三路径投放 + 安装详情打印诊断
+Filename: debs/com.yang.islanart_1.6.0_iphoneos-arm64.deb
+Size: 1470656
+MD5sum: fa4e3d4bba1cca5af9e33f8adc4482fc
+SHA1: 84e3e0f77d0c9e1737c0a3954fecea37da54c787
+SHA256: a094eb6fc107d543f07904e2be9e5fdddf2d13861d403b050217fd796cc4a909
 
 Package: com.yang.islanart
 Name: 灵动岛主题（隐根 roothide）
-Version: 1.5.9
+Version: 1.6.0
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
@@ -73,9 +73,9 @@ Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit, preferenceloader
 Conflicts: com.fukun.islandart, com.yAnG.islanart
 Installed-Size: 1707
-Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；隐根（roothide）专用。1.5.9 修复安装卡在 95%：安装脚本不再全盘 find，改用 dpkg -L 直接定位，1 秒内结束。设置入口需要 preferenceloader（已设为硬依赖）；日志写 Library/Application Support/IslandArtAssets/install.log
-Filename: debs/com.yang.islanart_1.5.9_iphoneos-arm64e.deb
-Size: 1470428
-MD5sum: 32594fc5e85524fb48572be01b6bd722
-SHA1: c1f8d731411330d7d2cd36e6076ccca1e7d1f2b2
-SHA256: 90b7116f1ace2e41067485360694888ce9dafb0cf89f8fd1f40f4bee236b63ca
+Description: 给 iPhone 灵动岛换皮：整套主题包 + 光圈 KTV 律动 + 视频动态背景。支持 iOS 16 / 17 / 18；隐根（roothide）专用。1.6.0：设置入口三路径投放（jbroot / var-jb / 系统根），安装详情里直接打印每个 PreferenceLoader 目录的真实内容，方便定位入口为什么没出现
+Filename: debs/com.yang.islanart_1.6.0_iphoneos-arm64e.deb
+Size: 1470700
+MD5sum: f9cce61591b4e84003661bc849f15c47
+SHA1: 1bd1398e383f580e10f6eb3d83a5c2711fb31e28
+SHA256: 3ac3c38bd22ad062a333716dc2c4b27e9f58672fb54a09c4dbdb6042f1864780
