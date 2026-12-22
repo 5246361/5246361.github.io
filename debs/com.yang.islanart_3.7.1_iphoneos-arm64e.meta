@@ -1,0 +1,13 @@
+{
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Package": "com.yang.islanart",
+  "Description": "自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.7.1：App 首页顶部直接给结论（绿=已在桌面运行 / 黄=加载了但没跑起来 / 红=根本没被加载），不用再翻日志；修好注入探针——iOS 13 之后 UIWindow 必须挂到 windowScene 上才会显示，之前那条洋红细条一直看不见，所以「没注入」很可能是误判；自检改成同时写 /tmp 和插件数据目录两处；万能探针改为真正的 Mode=Any 全进程匹配；装完仍然自动注销桌面。（隐根 roothide 专用）",
+  "Version": "3.7.1",
+  "Installed-Size": 1906,
+  "Architecture": "iphoneos-arm64e",
+  "Depends": "firmware (>= 16.0), mobilesubstrate | ellekit",
+  "Name": "灵动岛主题（隐根 roothide）",
+  "Conflicts": "com.fukun.islandart, com.yang.islandart"
+}
