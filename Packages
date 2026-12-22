@@ -48,34 +48,34 @@ SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
-Version: 3.6.0
+Version: 3.6.1
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 16.0)
 Conflicts: com.fukun.islandart, com.yang.islandart
-Installed-Size: 1874
-Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 右侧红色转轮眼）+ 桌面独立 App 配置入口，支持 iOS 16 / 17 / 18。3.6.0：加视觉探针（注入成功时屏幕顶部出现一条洋红细条，20 秒后消失），安装脚本按 dpkg 记录自动找出真机所有装着 dylib 的目录逐个投放，权限属主照抄同目录里能工作的插件，plist 同时写 Bundles 和 Executables。（无根 rootless 版）
-Filename: debs/com.yang.islanart_3.6.0_iphoneos-arm64.deb
-Size: 1527324
-MD5sum: ea4f110822ecb2779af093ca6b28a9d5
-SHA1: 0c0bd558d47e6201d138f15a6ecbf28640e90671
-SHA256: 876b716e66df5ca3fda0614124e0ac9688d249108cc9548de09b613afda3e476
+Installed-Size: 1886
+Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 右侧红色转轮眼）+ 桌面独立 App 配置入口，支持 iOS 16 / 17 / 18。3.6.1：修诊断页闪退（不再在主线程扫上千个 dpkg 记录，改为后台读取并逐段兜异常）；修安装脚本——设备上没有 awk，改用 sed/sort/uniq，并加了兜底投放目录；dylib 的 ctor 整体加异常拦截，不会再把 SpringBoard 拖崩；保留 3.6.0 的视觉探针（注入成功时屏幕顶部出现洋红细条）。（无根 rootless 版）
+Filename: debs/com.yang.islanart_3.6.1_iphoneos-arm64.deb
+Size: 1529760
+MD5sum: 4295969ea5af686c4e3e778025b274f7
+SHA1: ee965d5878a5fef3ec375b1143c553d73d5aef68
+SHA256: 6cdc546d4119564f824f2fa4b1efb1b07eef2556f25e5c39c8e6054c4d85faf3
 
 Package: com.yang.islanart
 Name: 灵动岛主题（隐根 roothide）
-Version: 3.6.0
+Version: 3.6.1
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit
 Conflicts: com.fukun.islandart, com.yang.islandart
-Installed-Size: 1874
-Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 右侧红色转轮眼）+ 桌面独立 App 配置入口，支持 iOS 16 / 17 / 18。3.6.0：加视觉探针（注入成功时屏幕顶部出现一条洋红细条，20 秒后消失），安装脚本按 dpkg 记录自动找出真机所有装着 dylib 的目录逐个投放，权限属主照抄同目录里能工作的插件，plist 同时写 Bundles 和 Executables。（隐根 roothide 专用）
-Filename: debs/com.yang.islanart_3.6.0_iphoneos-arm64e.deb
-Size: 1527448
-MD5sum: c699ad78b9b3b5cf0234d51a093079e8
-SHA1: 9b720318fde642ab1f62a74685efb5b2ed0131a5
-SHA256: 8ac87b04c2aef32ef197c47f3340d59b2e69e2a0114606b204c9464cbeb675e2
+Installed-Size: 1886
+Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 右侧红色转轮眼）+ 桌面独立 App 配置入口，支持 iOS 16 / 17 / 18。3.6.1：修诊断页闪退（不再在主线程扫上千个 dpkg 记录，改为后台读取并逐段兜异常）；修安装脚本——设备上没有 awk，改用 sed/sort/uniq，并加了兜底投放目录；dylib 的 ctor 整体加异常拦截，不会再把 SpringBoard 拖崩；保留 3.6.0 的视觉探针（注入成功时屏幕顶部出现洋红细条）。（隐根 roothide 专用）
+Filename: debs/com.yang.islanart_3.6.1_iphoneos-arm64e.deb
+Size: 1529864
+MD5sum: 7871bbb1cc3b20b67c2c9271d70f6480
+SHA1: 152c729aa7fd2c8d00dfbc13f97c248f397b4d90
+SHA256: a21795092752b5dfbf050c2813a9de77499a510cd273b107c36e202b1afc2f14
