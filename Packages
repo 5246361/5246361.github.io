@@ -48,34 +48,34 @@ SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
-Version: 3.6.1
+Version: 3.7.0
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 16.0)
 Conflicts: com.fukun.islandart, com.yang.islandart
-Installed-Size: 1886
-Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 右侧红色转轮眼）+ 桌面独立 App 配置入口，支持 iOS 16 / 17 / 18。3.6.1：修诊断页闪退（不再在主线程扫上千个 dpkg 记录，改为后台读取并逐段兜异常）；修安装脚本——设备上没有 awk，改用 sed/sort/uniq，并加了兜底投放目录；dylib 的 ctor 整体加异常拦截，不会再把 SpringBoard 拖崩；保留 3.6.0 的视觉探针（注入成功时屏幕顶部出现洋红细条）。（无根 rootless 版）
-Filename: debs/com.yang.islanart_3.6.1_iphoneos-arm64.deb
-Size: 1529760
-MD5sum: 4295969ea5af686c4e3e778025b274f7
-SHA1: ee965d5878a5fef3ec375b1143c553d73d5aef68
-SHA256: 6cdc546d4119564f824f2fa4b1efb1b07eef2556f25e5c39c8e6054c4d85faf3
+Installed-Size: 1890
+Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 配置入口，支持 iOS 16 / 17 / 18。3.7.0：装完自动注销 SpringBoard（之前注入没生效最大的一个漏洞——注入发生在进程启动时，不注销就看不到任何效果）；新增无 Filter 的万能探针 IslandAny，所有进程都会加载它；去掉多余的自造 .roothidepatch 链；诊断页改成结论置顶，第一屏直接告诉你在 SpringBoard 里到底有没有加载过本插件。（无根 rootless 版）
+Filename: debs/com.yang.islanart_3.7.0_iphoneos-arm64.deb
+Size: 1527508
+MD5sum: d028384842b1e70bc9886cd5f091d15b
+SHA1: 2285bbed5562ca6765c22999990d55d32d90b041
+SHA256: b59e52ca37fa94d96c22882a665dc685357b3cb4644732ed72054cf26ec086ad
 
 Package: com.yang.islanart
 Name: 灵动岛主题（隐根 roothide）
-Version: 3.6.1
+Version: 3.7.0
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit
 Conflicts: com.fukun.islandart, com.yang.islandart
-Installed-Size: 1886
-Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 右侧红色转轮眼）+ 桌面独立 App 配置入口，支持 iOS 16 / 17 / 18。3.6.1：修诊断页闪退（不再在主线程扫上千个 dpkg 记录，改为后台读取并逐段兜异常）；修安装脚本——设备上没有 awk，改用 sed/sort/uniq，并加了兜底投放目录；dylib 的 ctor 整体加异常拦截，不会再把 SpringBoard 拖崩；保留 3.6.0 的视觉探针（注入成功时屏幕顶部出现洋红细条）。（隐根 roothide 专用）
-Filename: debs/com.yang.islanart_3.6.1_iphoneos-arm64e.deb
-Size: 1529864
-MD5sum: 7871bbb1cc3b20b67c2c9271d70f6480
-SHA1: 152c729aa7fd2c8d00dfbc13f97c248f397b4d90
-SHA256: a21795092752b5dfbf050c2813a9de77499a510cd273b107c36e202b1afc2f14
+Installed-Size: 1890
+Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 配置入口，支持 iOS 16 / 17 / 18。3.7.0：装完自动注销 SpringBoard（之前注入没生效最大的一个漏洞——注入发生在进程启动时，不注销就看不到任何效果）；新增无 Filter 的万能探针 IslandAny，所有进程都会加载它；去掉多余的自造 .roothidepatch 链；诊断页改成结论置顶，第一屏直接告诉你在 SpringBoard 里到底有没有加载过本插件。（隐根 roothide 专用）
+Filename: debs/com.yang.islanart_3.7.0_iphoneos-arm64e.deb
+Size: 1527580
+MD5sum: a4bba9e0f394d90823e113dd62dc131e
+SHA1: 4c1b53067fd37a9e1241a0dd1f5af5faab5a83d4
+SHA256: ed7103de6e052eda85f1b5466290dbd2c5b941cbe2d0cd120429cb7c682e082f

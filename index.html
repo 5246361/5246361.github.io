@@ -76,12 +76,12 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v3.6.1</small></b>
+        <b>灵动岛主题 <small>v3.7.0</small></b>
         <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛（iOS 16 / 17 / 18，作者 yAnG）<br />
         <b>3.0.0 新增：桌面独立 App「灵动岛主题」</b>——装完桌面上直接多一个图标（yAnG 标志），点开就是设置界面：总开关、主题选择、光圈模式、刷新间隔、调试日志，改完立即生效，<b>不再依赖 PreferenceLoader</b>；「设置 → 插件 → 灵动岛主题」入口同时保留。<br />
         <b>同时提供两个架构</b>：<code>iphoneos-arm64</code> 装 <code>/var/jb</code>（无根），<code>iphoneos-arm64e</code> 直接装进 jbroot（<b>隐根 / RootHide 用这个</b>）。Sileo 会按你的设备架构自动挑一个，不用自己选。<br />
         <b>包名</b>：<code>com.yang.islanart</code>（apt 会把大写归一为小写；安装时自动替换 <code>com.fukun.islandart</code> / <code>com.yang.islandart</code> 两个旧包号）</small><br />
-        <small><a href="debs/com.yang.islanart_3.6.1_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_3.6.1_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
+        <small><a href="debs/com.yang.islanart_3.7.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_3.7.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
       </div>
     </div>
   </div>
@@ -105,6 +105,17 @@
       <li><b>图标没出现</b>：NewTerm 执行 <code>uicache -a</code>，或注销一次；文件在 <code>/var/jb/Applications/IslandArt.app</code>（无根）/ jbroot 下的 <code>Applications/IslandArt.app</code>（隐根）</li>
       <li>App 读写的配置文件是 <code>/var/mobile/Library/Preferences/com.yAnG.islanart.plist</code>，插件读的也是它，两边永远一致</li>
       <li><b>外观还是没变化</b>：进 App 最下面「诊断信息」→ 右上角「全选复制」→ 把内容发我。里面能看到 dylib 有没有被注入（.ctor/.loaded）、扫到了哪些候选视图、挂载到了哪个类上。3.0.1 起扫不到真岛会自动按兜底位置自己画一个，正常情况下装完就该有变化</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>3.7.0 · 一次性打通「装了完全没反应」</h2>
+    <ol>
+      <li><b>结论先说</b>：3.6.1 的诊断记录证明——<code>/tmp/IslandArt-hosts.log</code> 里只有 <code>bundle=com.yang.islanartapp</code>（App 自己 dlopen 触发）的记录，<b>从来没有 SpringBoard 的记录</b>。也就是说：文件系统能写、dylib 和 plist 都在位、权限和能正常工作的插件一模一样（<code>PerfectDynamiclsland</code> 也是 755/0:0 同目录），唯一缺的就是<b>注入层没把我们的 dylib 加载进 SpringBoard</b>，或者<b>装完 SpringBoard 根本没重启过</b></li>
+      <li><b>装完自动注销</b>：安装脚本最后直接调 <code>sbreload</code>（找不到就 <code>killall -9 SpringBoard</code>）。注入只发生在进程启动那一刻，桌面不重启就永远看不到效果——这一步以前全靠手动，漏一次就等于「白装」</li>
+      <li><b>万能探针 IslandAny</b>：一个 <code>plist</code> 里<b>不写任何过滤条件</b>的最小 dylib，理论上所有进程都会加载它，加载时往 <code>/tmp/IslandAny.log</code> 写一行「哪个进程加载了我」。<b>如果连它都没有任何记录</b>，那就跟匹配规则完全无关，问题在加载机制本身；<b>如果它有记录但 IslandArt 没有</b>，那就是我们自己的 plist 写法问题。两种情况对应两条完全不同的修法，这一步能一次分清楚</li>
+      <li><b>去掉多余变量</b>：删掉之前自动生成的 <code>.roothidepatch</code> 软链（你机器上能正常工作的插件大多没有这条链，不该多造一个差异项）</li>
+      <li><b>诊断页结论置顶</b>：App 最上面四行直接给答案——SpringBoard 有没有加载过、有没有任何进程加载过、万能探针有没有记录、文件在不在。后面才是细节，复制的时候不用怕被截断</li>
     </ol>
   </div>
 
