@@ -48,34 +48,34 @@ SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
-Version: 3.8.0
+Version: 3.9.0
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 16.0)
 Conflicts: com.fukun.islandart, com.yang.islandart
-Installed-Size: 1918
-Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.8.0：诊断页会把桌面的崩溃报告翻出来核对——崩溃记录里一旦出现 IslandArt，就证明插件其实早就被加载进桌面，问题在代码而不在注入；dylib 按官方 RootHide Patcher 的做法改用 SHA-256 签名；装完等 dpkg 结束后再自动注销，不会打断安装。（无根 rootless 版）
-Filename: debs/com.yang.islanart_3.8.0_iphoneos-arm64.deb
-Size: 1531172
-MD5sum: 1bdc8ce859c9934375e43478854dfcc7
-SHA1: 009c39e6765e8e5c42c34d35e0c907cd3022bca9
-SHA256: 0e320a646b6ec007b55eb586bd413467425e6e74f78ba6b28b02ebc0843c9c61
+Installed-Size: 1884
+Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.9.0 自证版：装完桌面中央会先闪 3 秒洋红方块，看到它就说明注入和上屏都通了；随后灵动岛右侧常驻红色转轮眼。本版把 dylib 架构真正改回 arm64e（之前被链接器悄悄降级成 arm64，是 SpringBoard 拒绝加载的最大嫌疑），并保留三个探针分别验证注入层 / 名字 / Filter。（无根 rootless 版）
+Filename: debs/com.yang.islanart_3.9.0_iphoneos-arm64.deb
+Size: 1482284
+MD5sum: 40cb4dc92216cb57b3304b9e97707a79
+SHA1: a09669da2fd73e3218d90fbb46b07776ee145f2f
+SHA256: e4d7c7c0262d105b57ebc89cccb65c6c04bc013cd030bc849d884992c98c91a0
 
 Package: com.yang.islanart
 Name: 灵动岛主题（隐根 roothide）
-Version: 3.8.0
+Version: 3.9.0
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit
 Conflicts: com.fukun.islandart, com.yang.islandart
-Installed-Size: 1918
-Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.8.0：诊断页会把桌面的崩溃报告翻出来核对——崩溃记录里一旦出现 IslandArt，就证明插件其实早就被加载进桌面，问题在代码而不在注入；dylib 按官方 RootHide Patcher 的做法改用 SHA-256 签名；装完等 dpkg 结束后再自动注销，不会打断安装。（隐根 roothide 专用）
-Filename: debs/com.yang.islanart_3.8.0_iphoneos-arm64e.deb
-Size: 1530996
-MD5sum: 1dc27889ef37c22a1266c2e01db2b61c
-SHA1: 192c78a5f1661348f497bbf6554d3ca6e08cbc95
-SHA256: cd5f9d8c51b9e263074e3d63fe6446fc542cec463765fdb18f1e1ffc3e884cec
+Installed-Size: 1876
+Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.9.0 自证版：装完桌面中央会先闪 3 秒洋红方块，看到它就说明注入和上屏都通了；随后灵动岛右侧常驻红色转轮眼。本版把 dylib 架构真正改回 arm64e（之前被链接器悄悄降级成 arm64，是 SpringBoard 拒绝加载的最大嫌疑），并保留三个探针分别验证注入层 / 名字 / Filter。（隐根 roothide 专用）
+Filename: debs/com.yang.islanart_3.9.0_iphoneos-arm64e.deb
+Size: 1482340
+MD5sum: 9a3e5f2159e085a0ac506f79d2c8be17
+SHA1: db72c087a028760ff14dac7e7314f9229f39e93a
+SHA256: a254bcc79f82384be239ad9a3a8feeb1f1d9cbc06ab6f6835c7ba4cf6e4583d5

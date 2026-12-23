@@ -1,0 +1,13 @@
+{
+  "Version": "3.9.0",
+  "Author": "yAnG",
+  "Installed-Size": 1876,
+  "Depends": "firmware (>= 16.0), mobilesubstrate | ellekit",
+  "Section": "Tweaks",
+  "Description": "自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.9.0 自证版：装完桌面中央会先闪 3 秒洋红方块，看到它就说明注入和上屏都通了；随后灵动岛右侧常驻红色转轮眼。本版把 dylib 架构真正改回 arm64e（之前被链接器悄悄降级成 arm64，是 SpringBoard 拒绝加载的最大嫌疑），并保留三个探针分别验证注入层 / 名字 / Filter。（隐根 roothide 专用）",
+  "Package": "com.yang.islanart",
+  "Maintainer": "yAnG",
+  "Architecture": "iphoneos-arm64e",
+  "Name": "灵动岛主题（隐根 roothide）",
+  "Conflicts": "com.fukun.islandart, com.yang.islandart"
+}

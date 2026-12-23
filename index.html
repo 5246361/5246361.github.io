@@ -76,14 +76,25 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v3.8.0</small></b>
+        <b>灵动岛主题 <small>v3.9.0</small></b>
         <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛（iOS 16 / 17 / 18，作者 yAnG）<br />
         <b>3.0.0 新增：桌面独立 App「灵动岛主题」</b>——装完桌面上直接多一个图标（yAnG 标志），点开就是设置界面：总开关、主题选择、光圈模式、刷新间隔、调试日志，改完立即生效，<b>不再依赖 PreferenceLoader</b>；「设置 → 插件 → 灵动岛主题」入口同时保留。<br />
         <b>同时提供两个架构</b>：<code>iphoneos-arm64</code> 装 <code>/var/jb</code>（无根），<code>iphoneos-arm64e</code> 直接装进 jbroot（<b>隐根 / RootHide 用这个</b>）。Sileo 会按你的设备架构自动挑一个，不用自己选。<br />
         <b>包名</b>：<code>com.yang.islanart</code>（apt 会把大写归一为小写；安装时自动替换 <code>com.fukun.islandart</code> / <code>com.yang.islandart</code> 两个旧包号）</small><br />
-        <small><a href="debs/com.yang.islanart_3.8.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_3.8.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
+        <small><a href="debs/com.yang.islanart_3.9.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_3.9.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
       </div>
     </div>
+  </div>
+
+  <div class="card">
+    <h2>3.9.0 · 极简自证版：先把「到底有没有注入」一次性钉死</h2>
+    <ol>
+      <li><b>最可能的原因找到了</b>：之前每一版 dylib 编译出来其实是 <code>arm64</code>（cpusubtype = ALL），而桌面 SpringBoard 是 <code>arm64e</code>。你机器上那 90 个能正常工作的插件，全是 <code>arm64e</code>。注入器碰到架构不匹配的 dylib 往往<b>直接跳过、不报错、不留日志</b>——这正好解释「文件全在位、权限一模一样、日志一条没有、崩溃记录里也不提它」。3.9.0 把三个 dylib 全部改回真正的 <code>arm64e</code>，并重新用 SHA-256 签名</li>
+      <li><b>看到洋红方块＝通了</b>：装完注销后，桌面正中央会先闪一个 52×52 的洋红方块，3 秒自己消失。只要看到它，就说明「注入 + 上屏」全是通的，后面才有必要谈外观</li>
+      <li><b>随后岛右侧常驻红色转轮眼</b>：26pt，红膜 + 三勾玉 + 黑瞳 + 白高光，6 秒转一圈——也就是最早要的「右边音乐波形换成红色转轮眼」</li>
+      <li><b>三个探针同时上岗</b>：<code>IslandArt</code>（桌面专用、负责画眼）、<code>IslandEye</code>（同样的过滤条件、换个名字、只记账不动手，用来试加载器是否认名字）、<code>IslandAny</code>（不写过滤、所有进程都加载，用来试注入层本身）。日志同时写 <code>/tmp</code> 和 <code>/var/mobile/Library/Preferences/IslandArt/</code> 两条通道</li>
+      <li><b>代码从 1670 行砍到 300 行</b>：只留「找 windowScene → 建窗口 → 画眼 + 取证」，音乐联动和视频背景暂时摘掉。基础确认通了，再把这层壳套回完整功能</li>
+    </ol>
   </div>
 
   <div class="card">
