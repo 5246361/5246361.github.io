@@ -76,17 +76,26 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v3.9.0</small></b>
+        <b>灵动岛主题 <small>v3.9.1</small></b>
         <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛（iOS 16 / 17 / 18，作者 yAnG）<br />
         <b>3.0.0 新增：桌面独立 App「灵动岛主题」</b>——装完桌面上直接多一个图标（yAnG 标志），点开就是设置界面：总开关、主题选择、光圈模式、刷新间隔、调试日志，改完立即生效，<b>不再依赖 PreferenceLoader</b>；「设置 → 插件 → 灵动岛主题」入口同时保留。<br />
         <b>同时提供两个架构</b>：<code>iphoneos-arm64</code> 装 <code>/var/jb</code>（无根），<code>iphoneos-arm64e</code> 直接装进 jbroot（<b>隐根 / RootHide 用这个</b>）。Sileo 会按你的设备架构自动挑一个，不用自己选。<br />
         <b>包名</b>：<code>com.yang.islanart</code>（apt 会把大写归一为小写；安装时自动替换 <code>com.fukun.islandart</code> / <code>com.yang.islandart</code> 两个旧包号）</small><br />
-        <small><a href="debs/com.yang.islanart_3.9.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_3.9.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
+        <small><a href="debs/com.yang.islanart_3.9.1_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_3.9.1_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
       </div>
     </div>
   </div>
 
-  <div class="card">
+    <div class="card">
+    <h2>3.9.1 · chained fixups：和 90 个能用的插件对齐最后一项差异</h2>
+    <ol>
+      <li>3.9.0 的实测把范围压到了极小：文件在位（<code>usr/lib/TweakInject</code> 里 IslandArt / IslandAny / IslandEye 三个都在）、权限和 <code>PerfectDynamiclsland</code> 完全一致、plist 与它逐字对比结构相同、崩溃记录里 0 条提到我们——<b>加载器读到了目录，却跳过了这三个文件</b></li>
+      <li>剩下唯一没对齐的差异是<b>链接格式</b>：我们一直用 lld 链接，产出老式 <code>LC_DYLD_INFO_ONLY</code>；你机器上 90 个能正常加载的插件（Apple ld64 编的）全是 <code>LC_DYLD_CHAINED_FIXUPS</code>。隐根那套运行时补丁（patchloader / AutoPatches）正是按新格式解析镜像的，撞到老格式很可能直接放弃——不报错、不写日志，和你看到的现象完全一致</li>
+      <li>3.9.1 已用 <code>-fixup_chains</code> 重新链接，三个 dylib 全部带 <code>LC_DYLD_CHAINED_FIXUPS</code>，并按官方 RootHide Patcher 的做法补上 <code>@loader_path/.jbroot/usr/lib</code> 一类 rpath，再用 SHA-256 重签</li>
+      <li>表现和上一版一致：<b>桌面正中闪 3 秒洋红方块</b>＝注入通了，随后<b>岛右侧常驻红色转轮眼</b></li>
+    </ol>
+  </div>
+<div class="card">
     <h2>3.9.0 · 极简自证版：先把「到底有没有注入」一次性钉死</h2>
     <ol>
       <li><b>最可能的原因找到了</b>：之前每一版 dylib 编译出来其实是 <code>arm64</code>（cpusubtype = ALL），而桌面 SpringBoard 是 <code>arm64e</code>。你机器上那 90 个能正常工作的插件，全是 <code>arm64e</code>。注入器碰到架构不匹配的 dylib 往往<b>直接跳过、不报错、不留日志</b>——这正好解释「文件全在位、权限一模一样、日志一条没有、崩溃记录里也不提它」。3.9.0 把三个 dylib 全部改回真正的 <code>arm64e</code>，并重新用 SHA-256 签名</li>

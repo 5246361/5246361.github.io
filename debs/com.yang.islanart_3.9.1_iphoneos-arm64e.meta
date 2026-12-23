@@ -1,0 +1,13 @@
+{
+  "Version": "3.9.1",
+  "Author": "yAnG",
+  "Installed-Size": 1876,
+  "Depends": "firmware (>= 16.0), mobilesubstrate | ellekit",
+  "Section": "Tweaks",
+  "Description": "自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.9.1：dylib 改用 chained fixups（LC_DYLD_CHAINED_FIXUPS）链接格式——和你机器上 90 个能正常加载的插件一致，原来的 lld 老式 dyld 绑定信息是隐根加载器跳过我们的最后一项差异；装完桌面正中先闪 3 秒洋红方块，看到即注入成功，随后岛右侧常驻红色转轮眼。（隐根 roothide 专用）",
+  "Package": "com.yang.islanart",
+  "Maintainer": "yAnG",
+  "Architecture": "iphoneos-arm64e",
+  "Name": "灵动岛主题（隐根 roothide）",
+  "Conflicts": "com.fukun.islandart, com.yang.islandart"
+}

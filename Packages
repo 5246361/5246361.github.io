@@ -48,7 +48,7 @@ SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
-Version: 3.9.0
+Version: 3.9.1
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
@@ -56,16 +56,16 @@ Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 16.0)
 Conflicts: com.fukun.islandart, com.yang.islandart
 Installed-Size: 1884
-Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.9.0 自证版：装完桌面中央会先闪 3 秒洋红方块，看到它就说明注入和上屏都通了；随后灵动岛右侧常驻红色转轮眼。本版把 dylib 架构真正改回 arm64e（之前被链接器悄悄降级成 arm64，是 SpringBoard 拒绝加载的最大嫌疑），并保留三个探针分别验证注入层 / 名字 / Filter。（无根 rootless 版）
-Filename: debs/com.yang.islanart_3.9.0_iphoneos-arm64.deb
-Size: 1482284
-MD5sum: 40cb4dc92216cb57b3304b9e97707a79
-SHA1: a09669da2fd73e3218d90fbb46b07776ee145f2f
-SHA256: e4d7c7c0262d105b57ebc89cccb65c6c04bc013cd030bc849d884992c98c91a0
+Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.9.1：dylib 改用 chained fixups（LC_DYLD_CHAINED_FIXUPS）链接格式——和你机器上 90 个能正常加载的插件一致，原来的 lld 老式 dyld 绑定信息是隐根加载器跳过我们的最后一项差异；装完桌面正中先闪 3 秒洋红方块，看到即注入成功，随后岛右侧常驻红色转轮眼。（无根 rootless 版）
+Filename: debs/com.yang.islanart_3.9.1_iphoneos-arm64.deb
+Size: 1482072
+MD5sum: 9ee51653c6b0614cf52f86ea41e42660
+SHA1: b8bd99f1192f2344c0a36ddddbc8952f0c6d610f
+SHA256: 85de7c1afe559ee8e14da425e397e33370efb3d1bbaced1657dd9849f3e687a5
 
 Package: com.yang.islanart
 Name: 灵动岛主题（隐根 roothide）
-Version: 3.9.0
+Version: 3.9.1
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
@@ -73,9 +73,9 @@ Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit
 Conflicts: com.fukun.islandart, com.yang.islandart
 Installed-Size: 1876
-Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.9.0 自证版：装完桌面中央会先闪 3 秒洋红方块，看到它就说明注入和上屏都通了；随后灵动岛右侧常驻红色转轮眼。本版把 dylib 架构真正改回 arm64e（之前被链接器悄悄降级成 arm64，是 SpringBoard 拒绝加载的最大嫌疑），并保留三个探针分别验证注入层 / 名字 / Filter。（隐根 roothide 专用）
-Filename: debs/com.yang.islanart_3.9.0_iphoneos-arm64e.deb
-Size: 1482340
-MD5sum: 9a3e5f2159e085a0ac506f79d2c8be17
-SHA1: db72c087a028760ff14dac7e7314f9229f39e93a
-SHA256: a254bcc79f82384be239ad9a3a8feeb1f1d9cbc06ab6f6835c7ba4cf6e4583d5
+Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.9.1：dylib 改用 chained fixups（LC_DYLD_CHAINED_FIXUPS）链接格式——和你机器上 90 个能正常加载的插件一致，原来的 lld 老式 dyld 绑定信息是隐根加载器跳过我们的最后一项差异；装完桌面正中先闪 3 秒洋红方块，看到即注入成功，随后岛右侧常驻红色转轮眼。（隐根 roothide 专用）
+Filename: debs/com.yang.islanart_3.9.1_iphoneos-arm64e.deb
+Size: 1482064
+MD5sum: cc57ee6430cf7711fdd674bf2f24f69c
+SHA1: c59123a48463bd8fe1a1048a0a7e4bd5ac1402d0
+SHA256: 68198dcd1c2ca3e09a557e9595ada2823358806098973a76b3010f02f35fcc79
