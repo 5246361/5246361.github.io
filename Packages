@@ -82,6 +82,38 @@ MD5sum: dfe6a1844b03beefccfab03361644a8d
 SHA1: 0625d25b75ba2c81dbb0d1d4a25dd2f6ace8ea58
 SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
+Package: com.yang.dfxrand
+Name: DynamicFX 素材随机器
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Installed-Size: 280
+Description: 给 DynamicFX 加随机素材。1.0.1：扫描为 0 时也输出深度清单（Preferences 里相关 plist 的全部键值 + 有素材文件的目录），新增右上角「分享报告」一键导出定位。App 一键换素材/恢复；守护进程负责每次注销自动换。不改 DynamicFX 的包。
+Filename: debs/com.yang.dfxrand_1.0.1_iphoneos-arm64.deb
+Size: 58340
+MD5sum: c4170d2b59cf1fb46ae1597c90956a5f
+SHA1: 7627ae4e69301bbb6c0e56742dbd47b7cea378ec
+SHA256: 29cd7f6d584b419c6715f5db35b56c83d7bb15b6bccdd52cfa6b7b0ac76f0c1d
+
+Package: com.yang.dfxrand
+Name: DynamicFX 素材随机器
+Version: 1.0.1
+Architecture: iphoneos-arm64e
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Installed-Size: 280
+Description: 给 DynamicFX 加随机素材。1.0.1：扫描为 0 时也输出深度清单（Preferences 里相关 plist 的全部键值 + 有素材文件的目录），新增右上角「分享报告」一键导出定位。App 一键换素材/恢复；守护进程负责每次注销自动换。不改 DynamicFX 的包。
+Filename: debs/com.yang.dfxrand_1.0.1_iphoneos-arm64e.deb
+Size: 58424
+MD5sum: 2500deaf7c9a7887013d697758a13b77
+SHA1: 488663ddaaea04f14229455798e4814a229152b7
+SHA256: 62d146739efc9a80e43ef7da7bd8e9f502f546459854a33c5ed95e45df491aff
+
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
 Version: 5.0.0
