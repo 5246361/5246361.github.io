@@ -48,34 +48,34 @@ SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
-Version: 3.9.2
+Version: 4.0.0
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: mobilesubstrate | ellekit, firmware (>= 16.0)
 Conflicts: com.fukun.islandart, com.yang.islandart
-Installed-Size: 1886
-Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.9.2：入口改成「构造函数 + ObjC +load」双保险——如果镜像其实早被加载、只是初始化函数没被跑，+load 一定会被运行时调用；装完桌面正中先闪 3 秒洋红方块，看到即注入成功，随后岛右侧常驻红色转轮眼。（无根 rootless 版）
-Filename: debs/com.yang.islanart_3.9.2_iphoneos-arm64.deb
-Size: 1482432
-MD5sum: 2660a68391e2204794677c3cc4f2aaa7
-SHA1: 08f4247a5d283d94c31f9549f66136a48a12d000
-SHA256: 4df0b3ddc92d3ba317db744a2b492a5099f5a79d8329b5ada0e9df27cce63eec
+Installed-Size: 1898
+Description: 自定义灵动岛外观 + 桌面独立 App 入口，支持 iOS 16/17/18。4.0.0：上屏不再依赖 UIWindowScene（SpringBoard 里拿不到，3.9.0~3.9.2 卡在这一步），改为直接挂到系统真实窗口；装完桌面正中闪 3 秒洋红方块＝通了，随后岛右侧常驻红色转轮眼。
+Filename: debs/com.yang.islanart_4.0.0_iphoneos-arm64.deb
+Size: 1483416
+MD5sum: ecb24838250547983259a5092cfa39b3
+SHA1: 684fe9ec85776e4f32ae8b6f65269edbee297525
+SHA256: 58c2e9817b588e63a176cf537d228de74254d788c6f5119678ea1de7363484ad
 
 Package: com.yang.islanart
 Name: 灵动岛主题（隐根 roothide）
-Version: 3.9.2
+Version: 4.0.0
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: firmware (>= 16.0), mobilesubstrate | ellekit
 Conflicts: com.fukun.islandart, com.yang.islandart
-Installed-Size: 1878
-Description: 自定义灵动岛外观（换皮 / 光圈 KTV / 视频动态背景 / 自定义素材 / 右侧红色转轮眼）+ 桌面独立 App 入口，支持 iOS 16 / 17 / 18。3.9.2：入口改成「构造函数 + ObjC +load」双保险——如果镜像其实早被加载、只是初始化函数没被跑，+load 一定会被运行时调用；装完桌面正中先闪 3 秒洋红方块，看到即注入成功，随后岛右侧常驻红色转轮眼。（隐根 roothide 专用）
-Filename: debs/com.yang.islanart_3.9.2_iphoneos-arm64e.deb
-Size: 1482364
-MD5sum: 8b65c1e1c02a2b782a527e0b364101bf
-SHA1: 8a6ade5ad65b72878ea1223d2f5d4c95325d49d5
-SHA256: a92158a003ac2f699963c9066e6a86c180b779d9c79c594b5e05903bb7fa085c
+Installed-Size: 1890
+Description: 自定义灵动岛外观 + 桌面独立 App 入口，支持 iOS 16/17/18。4.0.0：上屏不再依赖 UIWindowScene（SpringBoard 里拿不到，3.9.0~3.9.2 卡在这一步），改为直接挂到系统真实窗口；装完桌面正中闪 3 秒洋红方块＝通了，随后岛右侧常驻红色转轮眼。
+Filename: debs/com.yang.islanart_4.0.0_iphoneos-arm64e.deb
+Size: 1483428
+MD5sum: 718d8af00d9bbd9826b487045b33ed82
+SHA1: 904ed081ca75857d9e7e703670cf2f661b3b8928
+SHA256: 016b26ba5a39fa964f8914546bcce16bcf1d5d0c167f99d7bbdb9067395d04b5
