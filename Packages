@@ -15,6 +15,42 @@ MD5sum: 6295247f505a7d2fbd5ba2fdbced7a5f
 SHA1: e3c556aa687f3882833eb62c4d532f462aee61d1
 SHA256: ecc83c7594e1bb312c437c30a3366f85a48980bd6f95545b9dc61f94fb3c1b9f
 
+Package: com.Axs.dynamicfx
+Name: DynamicFX
+Version: 1.0.7
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Author: 冰蓝
+Section: 灵动岛
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Installed-Size: 772
+Description: 灵动岛背景。（转载自 Axs Repo，版权归 冰蓝）
+Icon: https://5246361.github.io/icon/dynamicfx.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/dynamicfx/js.json
+Filename: debs/com.Axs.dynamicfx_1.0.7_iphoneos-arm64.deb
+Size: 73208
+MD5sum: 5211a1d5a80c4149161eff718ea2cc7a
+SHA1: ff570ce2197ceede3bcd535972cb64604cabe955
+SHA256: eb0a79af8992568338a2619ef87f80f638e050ef53517228b931237b63237cff
+
+Package: com.Axs.dynamicfx
+Name: DynamicFX
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Maintainer: 冰蓝
+Author: 冰蓝
+Section: 灵动岛
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Installed-Size: 676
+Description: 视频岛纯净无授权版。（转载自 Axs Repo，版权归 冰蓝）
+Icon: https://5246361.github.io/icon/dynamicfx.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/dynamicfx/js.json
+Filename: debs/com.Axs.dynamicfx_1.0.8_iphoneos-arm64.deb
+Size: 107800
+MD5sum: 5470fd2cca1f8fc899add9b88cdc7cde
+SHA1: 66fa4e7ddf006055701f547f18d34bb33205620a
+SHA256: 602da800aded3e49dc9261bfca4262ac009ab2781f6c6cc6b14e5f80ceddeafb
+
 Package: com.fukun.homelyrics
 Name: 桌面歌词卡片
 Version: 1.1.0

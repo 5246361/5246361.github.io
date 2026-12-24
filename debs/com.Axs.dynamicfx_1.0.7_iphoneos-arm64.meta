@@ -1,0 +1,14 @@
+{
+  "Package": "com.Axs.dynamicfx",
+  "Name": "DynamicFX",
+  "Version": "1.0.7",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "冰蓝",
+  "Author": "冰蓝",
+  "Section": "灵动岛",
+  "Depends": "mobilesubstrate, preferenceloader, firmware (>= 15.0)",
+  "Installed-Size": 772,
+  "Description": "灵动岛背景。（转载自 Axs Repo，版权归 冰蓝）",
+  "Icon": "https://5246361.github.io/icon/dynamicfx.png",
+  "Sileodepiction": "https://axs66.github.io/pro/sileodepiction/dynamicfx/js.json"
+}

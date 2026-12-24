@@ -15,7 +15,7 @@ foreach ($deb in Get-ChildItem -LiteralPath $debs -Filter *.deb | Sort-Object Na
     if (-not (Test-Path -LiteralPath $metaPath)) { Write-Warning "缺少 $metaPath，已跳过 $($deb.Name)"; continue }
     $meta = Get-Content -LiteralPath $metaPath -Raw -Encoding UTF8 | ConvertFrom-Json
     $lines = @()
-    foreach ($k in 'Package','Name','Version','Architecture','Maintainer','Author','Section','Depends','Conflicts','Installed-Size','Description') {
+    foreach ($k in 'Package','Name','Version','Architecture','Maintainer','Author','Section','Depends','Conflicts','Installed-Size','Description','Icon','Sileodepiction') {
         $v = $meta.$k
         if ($v) { $lines += "$k`: $v" }
     }
