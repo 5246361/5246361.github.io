@@ -82,38 +82,6 @@ MD5sum: dfe6a1844b03beefccfab03361644a8d
 SHA1: 0625d25b75ba2c81dbb0d1d4a25dd2f6ace8ea58
 SHA256: dd7b02bd702d8591de4c872cb714fb4771a02998c0c9d071138892c3dfc5f645
 
-Package: com.yang.dfxrand
-Name: DynamicFX 素材随机器
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0)
-Installed-Size: 260
-Description: 给 DynamicFX（com.Axs.dynamicfx）加随机素材：桌面 App「素材随机器」自动扫描它读的素材配置、一键换一个、可一键恢复；自带守护进程，开关打开后每次注销（SpringBoard 重启）自动换。不改 DynamicFX 的包，只改它读的配置。
-Filename: debs/com.yang.dfxrand_1.0.0_iphoneos-arm64.deb
-Size: 52900
-MD5sum: df306c2a509381a627f4006c1246f85f
-SHA1: 1ae21ba4db1db62602978cd2114b21abc9fa99d0
-SHA256: 76d0af528713c68466841d25a16f2ec1ba4dda78e1bb27bdc749bb8c85c4b959
-
-Package: com.yang.dfxrand
-Name: DynamicFX 素材随机器
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0)
-Installed-Size: 260
-Description: 给 DynamicFX（com.Axs.dynamicfx）加随机素材：桌面 App「素材随机器」自动扫描它读的素材配置、一键换一个、可一键恢复；自带守护进程，开关打开后每次注销（SpringBoard 重启）自动换。不改 DynamicFX 的包，只改它读的配置。
-Filename: debs/com.yang.dfxrand_1.0.0_iphoneos-arm64e.deb
-Size: 52888
-MD5sum: 85046772177702f3c07a2296b66db10a
-SHA1: 07c04146e473f3233823acf4950eb825f9d641fd
-SHA256: c11b549622f2ce0495f55391007fff02cf2c8ba80e01a736bbeac55cedabd74a
-
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
 Version: 5.0.0
