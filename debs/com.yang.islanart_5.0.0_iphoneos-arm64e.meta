@@ -1,0 +1,13 @@
+{
+  "Version": "5.0.0",
+  "Author": "yAnG",
+  "Installed-Size": 1892,
+  "Depends": "firmware (>= 16.0), mobilesubstrate | ellekit",
+  "Section": "Tweaks",
+  "Description": "自定义灵动岛外观 + 桌面独立 App 入口，支持 iOS 16/17/18。5.0.0：App 新增「素材随机」——本插件每次注销随机换一套主题；另加「DynamicFX 素材随机」，扫描别的插件 DynamicFX 的素材配置并把素材字段改成随机值（不改它的包），注销即生效。",
+  "Package": "com.yang.islanart",
+  "Maintainer": "yAnG",
+  "Architecture": "iphoneos-arm64e",
+  "Name": "灵动岛主题（隐根 roothide）",
+  "Conflicts": "com.fukun.islandart, com.yang.islandart"
+}

@@ -76,17 +76,26 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v4.0.0</small></b>
+        <b>灵动岛主题 <small>v5.0.0</small></b>
         <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛（iOS 16 / 17 / 18，作者 yAnG）<br />
         <b>3.0.0 新增：桌面独立 App「灵动岛主题」</b>——装完桌面上直接多一个图标（yAnG 标志），点开就是设置界面：总开关、主题选择、光圈模式、刷新间隔、调试日志，改完立即生效，<b>不再依赖 PreferenceLoader</b>；「设置 → 插件 → 灵动岛主题」入口同时保留。<br />
         <b>同时提供两个架构</b>：<code>iphoneos-arm64</code> 装 <code>/var/jb</code>（无根），<code>iphoneos-arm64e</code> 直接装进 jbroot（<b>隐根 / RootHide 用这个</b>）。Sileo 会按你的设备架构自动挑一个，不用自己选。<br />
         <b>包名</b>：<code>com.yang.islanart</code>（apt 会把大写归一为小写；安装时自动替换 <code>com.fukun.islandart</code> / <code>com.yang.islandart</code> 两个旧包号）</small><br />
-        <small><a href="debs/com.yang.islanart_4.0.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_4.0.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
+        <small><a href="debs/com.yang.islanart_5.0.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_5.0.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
       </div>
     </div>
   </div>
 
-        <div class="card">
+          <div class="card">
+    <h2>5.0.0 · 素材随机（本插件 + DynamicFX）</h2>
+    <ol>
+      <li><b>本插件</b>：App 里新增「素材随机」开关。打开后，每次注销（插件重新加载）从 <code>Themes</code> 里随机挑一套主题写回偏好，下次加载就是那一套</li>
+      <li><b>DynamicFX</b>：它是别人编译好的包，素材路径混淆在二进制里，改不了内部逻辑；但它读配置用的是直接读 plist。所以 App 里新增「扫描 DynamicFX 素材」和「现在随机换一个」：前者把本机所有带视频/图片路径的配置列出来（写到 <code>dfx-scan.txt</code>），后者把那个字段改成随机值，注销一次它就换素材</li>
+      <li>原因说明：这不是改它的包，是改它的配置。它的素材字段是列表就打乱播放顺序，是单个路径就从同目录里随机挑一个</li>
+      <li>若扫描报「没扫到」，把 <code>/var/mobile/Library/Preferences/IslandArt/dfx-scan.txt</code> 发出来即可照着改</li>
+    </ol>
+  </div>
+<div class="card">
     <h2>4.0.0 · 上屏这一步：不碰 UIWindowScene</h2>
     <ol>
       <li>3.9.2 的诊断把范围收到最后一步：代码进了进程，却没画出东西。真凶是上屏方式——<b>SpringBoard 不是普通 App，<code>[UIApplication sharedApplication].connectedScenes</code> 里基本拿不到可用的 <code>UIWindowScene</code></b>，而 3.9.x 全靠它建窗口，于是 60 次重试全部落空，屏幕上自然什么都没有（而且它不崩、不报错）</li>
