@@ -114,6 +114,38 @@ MD5sum: 2500deaf7c9a7887013d697758a13b77
 SHA1: 488663ddaaea04f14229455798e4814a229152b7
 SHA256: 62d146739efc9a80e43ef7da7bd8e9f502f546459854a33c5ed95e45df491aff
 
+Package: com.yang.dfxrand
+Name: DynamicFX 素材随机器
+Version: 1.0.2
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Installed-Size: 280
+Description: 给 DynamicFX 加随机素材。1.0.2：修「分享报告」闪退，改为右上角「复制报告」（复制到剪贴板 + 存 /var/mobile/Documents/dfx-report.txt 与 /tmp/dfx-report.txt）。App 一键换素材/恢复；守护进程负责每次注销自动换。不改 DynamicFX 的包。
+Filename: debs/com.yang.dfxrand_1.0.2_iphoneos-arm64.deb
+Size: 59464
+MD5sum: d3be91f7b68c5e55c7cb0f6f5e0c68ed
+SHA1: b99407a64e88c11424d090ac892f9f4dac284c58
+SHA256: 498b132c03dbf1ce517972d9b38e63d630468d9b4ad03e52c4789f7df6345ccb
+
+Package: com.yang.dfxrand
+Name: DynamicFX 素材随机器
+Version: 1.0.2
+Architecture: iphoneos-arm64e
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Installed-Size: 280
+Description: 给 DynamicFX 加随机素材。1.0.2：修「分享报告」闪退，改为右上角「复制报告」（复制到剪贴板 + 存 /var/mobile/Documents/dfx-report.txt 与 /tmp/dfx-report.txt）。App 一键换素材/恢复；守护进程负责每次注销自动换。不改 DynamicFX 的包。
+Filename: debs/com.yang.dfxrand_1.0.2_iphoneos-arm64e.deb
+Size: 59456
+MD5sum: 6a5c5111b6d7da24e8c490ce767d56bd
+SHA1: 024e8086ab7368de6cb395654e20674f2d8da5b9
+SHA256: 230e0c01033d24c382f3135f8a212c2db8e07f196f30d8834faa4235a147f58f
+
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
 Version: 5.0.0

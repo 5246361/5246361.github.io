@@ -1,0 +1,12 @@
+{
+  "Package": "com.yang.dfxrand",
+  "Name": "DynamicFX 素材随机器",
+  "Version": "1.0.2",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Depends": "firmware (>= 15.0)",
+  "Installed-Size": 280,
+  "Description": "给 DynamicFX 加随机素材。1.0.2：修「分享报告」闪退，改为右上角「复制报告」（复制到剪贴板 + 存 /var/mobile/Documents/dfx-report.txt 与 /tmp/dfx-report.txt）。App 一键换素材/恢复；守护进程负责每次注销自动换。不改 DynamicFX 的包。"
+}
