@@ -375,3 +375,33 @@ Size: 41392
 MD5sum: 7b890cc06472d4e01e722fc1e0d9e878
 SHA1: 0f6983e186161bc34c3917c7a75c5a14fd2bdeb9
 SHA256: ba8647bbd28fcb3b72f16c746344db1570e4b4c5602e51fe7f05e2a022b224d6
+
+Package: com.yang.wxplush
+Name: 微信毛绒绒主题（奶白·珊瑚粉）
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Installed-Size: 1700
+Description: 把微信换成毛绒绒皮肤：奶白短毛绒底纹铺满主界面和聊天页，导航栏 / 底部 Tab 换成毛绒织物，搜索框和输入区是珊瑚粉毛绒胶囊，聊天气泡也换成毛绒质感（自己=珊瑚粉、对方=奶白，尾巴左右分别朝外），选中态和按钮统一成珊瑚粉 #FF8C7A，正文用暖棕 #5C4A42。全部用 UIAppearance + 通用钩子实现，不依赖微信私有类名；不动微信本体，装完注销一次生效，卸掉即恢复。
+Filename: https://aka.doubaocdn.com/s/wIxajSUuhk
+Size: 1569636
+MD5sum: 372c67674449aba051155d25b96c408b
+SHA1: 61fe714660afe6ac15b3206f1b57b798cb66eca6
+SHA256: 4ced9591e63640be70ebb32a8940b34c43c6982630003fda3a003977462f1300
+
+Package: com.yang.wxplush
+Name: 微信毛绒绒主题（奶白·珊瑚粉）
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Installed-Size: 1700
+Description: 把微信换成毛绒绒皮肤：奶白短毛绒底纹铺满主界面和聊天页，导航栏 / 底部 Tab 换成毛绒织物，搜索框和输入区是珊瑚粉毛绒胶囊，聊天气泡也换成毛绒质感（自己=珊瑚粉、对方=奶白，尾巴左右分别朝外），选中态和按钮统一成珊瑚粉 #FF8C7A，正文用暖棕 #5C4A42。全部用 UIAppearance + 通用钩子实现，不依赖微信私有类名；不动微信本体，装完注销一次生效，卸掉即恢复。
+Filename: https://aka.doubaocdn.com/s/G0oH97yBCq
+Size: 1569636
+MD5sum: 691cc09c87fa04ea38dea2b92ceedfaf
+SHA1: 6e0be85170c756f4309861b180f06433281eda76
+SHA256: c1df56441bcb28779d51c93b7f31405ba437b182251d6c74340e6214b00adad3

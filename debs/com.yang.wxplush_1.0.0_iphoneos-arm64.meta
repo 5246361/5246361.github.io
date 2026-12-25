@@ -1,0 +1,12 @@
+{
+  "Package": "com.yang.wxplush",
+  "Name": "微信毛绒绒主题（奶白·珊瑚粉）",
+  "Version": "1.0.0",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Installed-Size": 1700,
+  "Description": "把微信换成毛绒绒皮肤：奶白短毛绒底纹铺满主界面和聊天页，导航栏 / 底部 Tab 换成毛绒织物，搜索框和输入区是珊瑚粉毛绒胶囊，聊天气泡也换成毛绒质感（自己=珊瑚粉、对方=奶白，尾巴左右分别朝外），选中态和按钮统一成珊瑚粉 #FF8C7A，正文用暖棕 #5C4A42。全部用 UIAppearance + 通用钩子实现，不依赖微信私有类名；不动微信本体，装完注销一次生效，卸掉即恢复。",
+  "Filename": "https://aka.doubaocdn.com/s/wIxajSUuhk"
+}
