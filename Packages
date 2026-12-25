@@ -348,160 +348,30 @@ SHA256: 26125f10614b10041b39b7c6009dc313ffe7b9be7e00aebf7bd2416836f1d461
 
 Package: com.yang.wcrisland
 Name: 微信灵动岛（头像通知）
-Version: 1.0.0
+Version: 1.5.0
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit
-Installed-Size: 220
-Description: 微信收到新消息时，屏幕顶部弹出灵动岛药丸：左边联系人/群成员头像，右边昵称 + 消息内容，4.6 秒自动收起，点一下打开微信。头像取自微信通讯录接口，抠不到时用彩色文字头像兜底。不改微信本体、与 WCR 不冲突，可同时安装。
-Filename: debs/com.yang.wcrisland_1.0.0_iphoneos-arm64.deb
-Size: 29008
-MD5sum: b7dfda61e1ec13fdeb83b399b98a2151
-SHA1: 500d60498c8abcf113e3668a56f3c863357c527f
-SHA256: 5da929689412c79014577b660fcd4a1ed30a41dc74f17fe963191506924d6c17
+Installed-Size: 520
+Description: 微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.5.0（必装这个版本）：修「Sileo 里没有绿色安装成功」的真根因——旧包用的是根目录布局（/usr/lib/TweakInject、/Library/MobileSubstrate），这台设备是 jbroot 假根，dpkg 写这些路径会报 unable to open ... No such file or directory，包只落地一半、一直卡在下半安装状态，所以既没有绿勾也不生效。1.5.0 两个包全部改成 /var/jb 布局；安装脚本去掉 set -e，任何一步失败都不会让 configure 失败；去掉 Depends 依赖，Sileo 不会再因为依赖不满足灰掉安装按钮；安装时把设备现场写进 install.txt。1.4.0：微信侧去掉 substrate 依赖、消息钩子改纯 runtime 重试。1.3.0：消息改走微信容器 tmp/WCRIsland、设置页三路判定。1.2.0：修 dylib 未签名、加就绪自证。1.1.0：微信设置页「灵动岛」分组。
+Filename: debs/com.yang.wcrisland_1.5.0_iphoneos-arm64.deb
+Size: 41388
+MD5sum: a4d4d9129106624d5fc78d2656bc5828
+SHA1: deeb7b07e1fd25f128361de48fa27361e1d19ade
+SHA256: 97aae1f2f0189b7fb67d09163d6bcbb87e24b82650646fccfd2e0945ae225c2f
 
 Package: com.yang.wcrisland
 Name: 微信灵动岛（头像通知）
-Version: 1.0.0
+Version: 1.5.0
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit
-Installed-Size: 220
-Description: 微信收到新消息时，屏幕顶部弹出灵动岛药丸：左边联系人/群成员头像，右边昵称 + 消息内容，4.6 秒自动收起，点一下打开微信。头像取自微信通讯录接口，抠不到时用彩色文字头像兜底。不改微信本体、与 WCR 不冲突，可同时安装。
-Filename: debs/com.yang.wcrisland_1.0.0_iphoneos-arm64e.deb
-Size: 29012
-MD5sum: 67db11dba419c3343ab78011161e3973
-SHA1: bd317ed09cdfc795e4b3cbaa3265d05103e9ef0b
-SHA256: a6e5ba2b086831887601881e3269a1b47299251714021e29db7877f20dd3eed1
-
-Package: com.yang.wcrisland
-Name: 微信灵动岛（头像通知）
-Version: 1.1.0
-Architecture: iphoneos-arm64
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit
-Installed-Size: 240
-Description: 微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.1.0：微信「设置」页底部新增「灵动岛」分组——灵动岛通知开关、显示头像开关、发送测试通知。不改微信本体、与 WCR 并存。
-Filename: debs/com.yang.wcrisland_1.1.0_iphoneos-arm64.deb
-Size: 34840
-MD5sum: 5c66def1341beb1a0a091f73cdc32a5b
-SHA1: 1287de24b16ce7d4a0d43681721b9f0b9c8b52ee
-SHA256: 05f66d5a4ff5b243858d97abd62cce7decf79e93c24a395566544a5cddbaa90a
-
-Package: com.yang.wcrisland
-Name: 微信灵动岛（头像通知）
-Version: 1.1.0
-Architecture: iphoneos-arm64e
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit
-Installed-Size: 240
-Description: 微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.1.0：微信「设置」页底部新增「灵动岛」分组——灵动岛通知开关、显示头像开关、发送测试通知。不改微信本体、与 WCR 并存。
-Filename: debs/com.yang.wcrisland_1.1.0_iphoneos-arm64e.deb
-Size: 34864
-MD5sum: da1c1df8e4dcecbe0370336aa4498f61
-SHA1: 4b2bf665041166e63b2293a666dd5b5d4d4a7188
-SHA256: f268064de73698b6a2f1a4e4926faf22197fd037ddd2d40c3a5e9884abf54113
-
-Package: com.yang.wcrisland
-Name: 微信灵动岛（头像通知）
-Version: 1.2.0
-Architecture: iphoneos-arm64
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit
-Installed-Size: 260
-Description: 微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.2.0：修复核心根因——dylib 未签名导致 SpringBoard 拒绝加载（这就是之前「装了完全没反应」的原因），本版已给二进制签名；载入后无条件弹一次「已就绪」提示，未授权也会弹提示岛；每 30 秒写心跳日志。1.1.0：微信设置页/插件管理页「灵动岛」分组（开关 / 头像 / 测试通知）。
-Filename: debs/com.yang.wcrisland_1.2.0_iphoneos-arm64.deb
-Size: 37060
-MD5sum: ee88fae68af6e075603aabf82e6bbcb2
-SHA1: aab53b3490d8e12772ad987584fff30d184eab72
-SHA256: d0308098eaaddc01f6e4d46056ccf5463372cd36dfa1d9334ac79154d6b49a39
-
-Package: com.yang.wcrisland
-Name: 微信灵动岛（头像通知）
-Version: 1.2.0
-Architecture: iphoneos-arm64e
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit
-Installed-Size: 260
-Description: 微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.2.0：修复核心根因——dylib 未签名导致 SpringBoard 拒绝加载（这就是之前「装了完全没反应」的原因），本版已给二进制签名；载入后无条件弹一次「已就绪」提示，未授权也会弹提示岛；每 30 秒写心跳日志。1.1.0：微信设置页/插件管理页「灵动岛」分组（开关 / 头像 / 测试通知）。
-Filename: debs/com.yang.wcrisland_1.2.0_iphoneos-arm64e.deb
-Size: 37028
-MD5sum: cfd38e91505f962738e08547a10f6c63
-SHA1: aed1f94078ea6841198097b4f45571accdd47475
-SHA256: b078463bcb5a8b56b7de356df2a7817115473ecfc1e639e086d4c02eb22d1abf
-
-Package: com.yang.wcrisland
-Name: 微信灵动岛（头像通知）
-Version: 1.3.0
-Architecture: iphoneos-arm64
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit
-Installed-Size: 300
-Description: 微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.3.0：修「微信里完全没反应」的两个真问题——①微信是沙盒 App，写不进 /var/mobile/Library/Preferences，改成微信侧写自己容器的 tmp/WCRIsland、SpringBoard 扫容器取最新消息；②设置页不再只靠类名猜，改成类名/标题/分区标题三路判定，并在微信启动时飘一条「已注入」横幅自证。1.2.0：dylib 补签名（未签名＝SpringBoard 不加载）+ 载入无条件弹「已就绪」。1.1.0：微信设置页「灵动岛」分组。
-Filename: debs/com.yang.wcrisland_1.3.0_iphoneos-arm64.deb
-Size: 42468
-MD5sum: ee3fdb7f9b6500fca54bfabd8e769f99
-SHA1: 478281d7ba28c1b5f7d6349ccbcebb7ae731dcc3
-SHA256: 0b73962463ab52eb7d5904ac98329c02820bac88b0196529e231f0c15111b5f2
-
-Package: com.yang.wcrisland
-Name: 微信灵动岛（头像通知）
-Version: 1.3.0
-Architecture: iphoneos-arm64e
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit
-Installed-Size: 300
-Description: 微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.3.0：修「微信里完全没反应」的两个真问题——①微信是沙盒 App，写不进 /var/mobile/Library/Preferences，改成微信侧写自己容器的 tmp/WCRIsland、SpringBoard 扫容器取最新消息；②设置页不再只靠类名猜，改成类名/标题/分区标题三路判定，并在微信启动时飘一条「已注入」横幅自证。1.2.0：dylib 补签名（未签名＝SpringBoard 不加载）+ 载入无条件弹「已就绪」。1.1.0：微信设置页「灵动岛」分组。
-Filename: debs/com.yang.wcrisland_1.3.0_iphoneos-arm64e.deb
-Size: 42464
-MD5sum: c4a92d0c3ed04800db037af268689997
-SHA1: 4790959ce97e7cfdd49ce4409f8d2b489a16f58e
-SHA256: 4d0ca51edf920c0c8967841a633568e0fc4b5a61df85ffa16bfac31c1158dec3
-
-Package: com.yang.wcrisland
-Name: 微信灵动岛（头像通知）
-Version: 1.4.0
-Architecture: iphoneos-arm64
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit
-Installed-Size: 300
-Description: 微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.4.0：微信侧去掉 substrate 依赖（旧版引用的 _MSHookMessageEx 解析不到时 dyld 会直接拒绝加载，所以微信里连横幅都没有），消息钩子改纯 runtime 实现并在 20 秒内重试找 CMessageMgr；微信侧不再校验授权（授权交给 SpringBoard 渲染时判）。1.3.0：消息改走微信容器 tmp/WCRIsland（沙盒可写）+ 三路认设置页 + 启动横幅自证。
-Filename: debs/com.yang.wcrisland_1.4.0_iphoneos-arm64.deb
-Size: 41240
-MD5sum: 66026eb13ea65b3c674cef94df67d9d7
-SHA1: 58deccdefc3b007eb7c574d7991dd930eb65cfd4
-SHA256: 0576a10a5040266e8444974f81c7a74841d525c81a8c61ce682b9778aebaedeb
-
-Package: com.yang.wcrisland
-Name: 微信灵动岛（头像通知）
-Version: 1.4.0
-Architecture: iphoneos-arm64e
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0), mobilesubstrate | ellekit
-Installed-Size: 300
-Description: 微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.4.0：微信侧去掉 substrate 依赖（旧版引用的 _MSHookMessageEx 解析不到时 dyld 会直接拒绝加载，所以微信里连横幅都没有），消息钩子改纯 runtime 实现并在 20 秒内重试找 CMessageMgr；微信侧不再校验授权（授权交给 SpringBoard 渲染时判）。1.3.0：消息改走微信容器 tmp/WCRIsland（沙盒可写）+ 三路认设置页 + 启动横幅自证。
-Filename: debs/com.yang.wcrisland_1.4.0_iphoneos-arm64e.deb
-Size: 41224
-MD5sum: f764ece8004860699c81e7aa4460725c
-SHA1: 10663f022341b01d431c94b1bb0dc8aacef7383d
-SHA256: 3b571b2e51f16053bd39cef1051eab00d7295a138c24c752c76ecb99b2ff41ca
+Installed-Size: 520
+Description: 微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.5.0（必装这个版本）：修「Sileo 里没有绿色安装成功」的真根因——旧包用的是根目录布局（/usr/lib/TweakInject、/Library/MobileSubstrate），这台设备是 jbroot 假根，dpkg 写这些路径会报 unable to open ... No such file or directory，包只落地一半、一直卡在下半安装状态，所以既没有绿勾也不生效。1.5.0 两个包全部改成 /var/jb 布局；安装脚本去掉 set -e，任何一步失败都不会让 configure 失败；去掉 Depends 依赖，Sileo 不会再因为依赖不满足灰掉安装按钮；安装时把设备现场写进 install.txt。1.4.0：微信侧去掉 substrate 依赖、消息钩子改纯 runtime 重试。1.3.0：消息改走微信容器 tmp/WCRIsland、设置页三路判定。1.2.0：修 dylib 未签名、加就绪自证。1.1.0：微信设置页「灵动岛」分组。
+Filename: debs/com.yang.wcrisland_1.5.0_iphoneos-arm64e.deb
+Size: 41392
+MD5sum: 7b890cc06472d4e01e722fc1e0d9e878
+SHA1: 0f6983e186161bc34c3917c7a75c5a14fd2bdeb9
+SHA256: ba8647bbd28fcb3b72f16c746344db1570e4b4c5602e51fe7f05e2a022b224d6

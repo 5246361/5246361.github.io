@@ -1,0 +1,11 @@
+{
+  "Package": "com.yang.wcrisland",
+  "Name": "微信灵动岛（头像通知）",
+  "Version": "1.5.0",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Installed-Size": 520,
+  "Description": "微信来消息时屏幕顶部弹灵动岛药丸（头像 + 昵称 + 内容，点一下开微信）。1.5.0（必装这个版本）：修「Sileo 里没有绿色安装成功」的真根因——旧包用的是根目录布局（/usr/lib/TweakInject、/Library/MobileSubstrate），这台设备是 jbroot 假根，dpkg 写这些路径会报 unable to open ... No such file or directory，包只落地一半、一直卡在下半安装状态，所以既没有绿勾也不生效。1.5.0 两个包全部改成 /var/jb 布局；安装脚本去掉 set -e，任何一步失败都不会让 configure 失败；去掉 Depends 依赖，Sileo 不会再因为依赖不满足灰掉安装按钮；安装时把设备现场写进 install.txt。1.4.0：微信侧去掉 substrate 依赖、消息钩子改纯 runtime 重试。1.3.0：消息改走微信容器 tmp/WCRIsland、设置页三路判定。1.2.0：修 dylib 未签名、加就绪自证。1.1.0：微信设置页「灵动岛」分组。"
+}
