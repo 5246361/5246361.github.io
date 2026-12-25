@@ -178,6 +178,38 @@ MD5sum: fb309c3cbc2eaf80e917ef7507600956
 SHA1: bb3a3a2e7f438c4faa6898b066329affae269561
 SHA256: 366d78aae124bcfbdf200ed26f44229d3bcbb00f0b8d3df365fcd69ec078952d
 
+Package: com.yang.dfxrand
+Name: DynamicFX 素材随机器
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Installed-Size: 280
+Description: 给 DynamicFX 加随机素材，带授权管理（与灵动岛主题共用一份授权）。1.1.1：App 补上 no-sandbox 等越狱权限，修激活时「写授权文件失败」。1.1.0：授权管理。
+Filename: debs/com.yang.dfxrand_1.1.1_iphoneos-arm64.deb
+Size: 70004
+MD5sum: 756706d277240fb8b99e9b5270ceda85
+SHA1: b85eaba68eb6d8b60896039a0bf028f10c773f7c
+SHA256: 4fa427dc0f711b5d56893d7dae080ace6768cfff499bc1f13c1fb4b14a884dcd
+
+Package: com.yang.dfxrand
+Name: DynamicFX 素材随机器
+Version: 1.1.1
+Architecture: iphoneos-arm64e
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Installed-Size: 280
+Description: 给 DynamicFX 加随机素材，带授权管理（与灵动岛主题共用一份授权）。1.1.1：App 补上 no-sandbox 等越狱权限，修激活时「写授权文件失败」。1.1.0：授权管理。
+Filename: debs/com.yang.dfxrand_1.1.1_iphoneos-arm64e.deb
+Size: 70144
+MD5sum: a5d0048da425887985279547d46e4c83
+SHA1: b4e3ddfa442d53a290c77d991421237c4b9a628b
+SHA256: 41b1a2b219aa94f88e0a0376f84cac1a7357afea776a7793e06660e9bb484cf8
+
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
 Version: 5.0.0
@@ -279,6 +311,40 @@ Size: 1502084
 MD5sum: 1be47a14eddaf385e3ddf9223bcc4618
 SHA1: 3be7dd6f3613552c02c35723e106054a0abb0f2e
 SHA256: 2236daa480995c0430eaca0eaec0485c1418863a2c5c11e1a1c7644fd2fb06aa
+
+Package: com.yang.islanart
+Name: 灵动岛主题
+Version: 5.1.2
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit
+Conflicts: com.fukun.islandart, com.yang.islandart
+Installed-Size: 1900
+Description: 自定义灵动岛外观 + 桌面独立 App。5.1.2：修「激活失败：写授权文件失败」——App 之前完全没带越狱权限，沙盒里写不进 /var/mobile/Library/Preferences；现在 App 带 platform-application / no-sandbox 等完整越狱权限，授权文件先写系统 Preferences、失败再写 App 沙盒，报错会带真实路径。5.1.1：dylib 补签名（未签名＝SpringBoard 不加载）。5.1.0：授权管理。
+Filename: debs/com.yang.islanart_5.1.2_iphoneos-arm64.deb
+Size: 1503464
+MD5sum: c220291e02fc0f24501c4c5e463b7c68
+SHA1: 1f3ab880328c8bcc38f1a35895c99f1b80133a69
+SHA256: a86506a7113898464fbaed7d3ec7249467a41bc779fbd4a3fd7558fa662b7640
+
+Package: com.yang.islanart
+Name: 灵动岛主题
+Version: 5.1.2
+Architecture: iphoneos-arm64e
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 16.0), mobilesubstrate | ellekit
+Conflicts: com.fukun.islandart, com.yang.islandart
+Installed-Size: 1900
+Description: 自定义灵动岛外观 + 桌面独立 App。5.1.2：修「激活失败：写授权文件失败」——App 之前完全没带越狱权限，沙盒里写不进 /var/mobile/Library/Preferences；现在 App 带 platform-application / no-sandbox 等完整越狱权限，授权文件先写系统 Preferences、失败再写 App 沙盒，报错会带真实路径。5.1.1：dylib 补签名（未签名＝SpringBoard 不加载）。5.1.0：授权管理。
+Filename: debs/com.yang.islanart_5.1.2_iphoneos-arm64e.deb
+Size: 1503356
+MD5sum: 6bfd2b61fa482fde1fe9484189329ca1
+SHA1: 75c0dd720608dc875ba73eb4b4d3999d4d6ad8cc
+SHA256: 26125f10614b10041b39b7c6009dc313ffe7b9be7e00aebf7bd2416836f1d461
 
 Package: com.yang.wcrisland
 Name: 微信灵动岛（头像通知）

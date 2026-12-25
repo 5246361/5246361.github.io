@@ -1,0 +1,12 @@
+{
+  "Package": "com.yang.dfxrand",
+  "Name": "DynamicFX 素材随机器",
+  "Version": "1.1.1",
+  "Architecture": "iphoneos-arm64e",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Depends": "firmware (>= 15.0)",
+  "Installed-Size": 280,
+  "Description": "给 DynamicFX 加随机素材，带授权管理（与灵动岛主题共用一份授权）。1.1.1：App 补上 no-sandbox 等越狱权限，修激活时「写授权文件失败」。1.1.0：授权管理。"
+}
