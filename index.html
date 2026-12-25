@@ -76,12 +76,13 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>灵动岛主题 <small>v5.0.0</small></b>
+        <b>灵动岛主题 <small>v5.1.0</small></b>
         <small>自定义灵动岛外观：整套主题包 + 光圈 KTV 律动 + 视频动态背景；自带默认视频素材，装完即是动态岛（iOS 16 / 17 / 18，作者 yAnG）<br />
         <b>3.0.0 新增：桌面独立 App「灵动岛主题」</b>——装完桌面上直接多一个图标（yAnG 标志），点开就是设置界面：总开关、主题选择、光圈模式、刷新间隔、调试日志，改完立即生效，<b>不再依赖 PreferenceLoader</b>；「设置 → 插件 → 灵动岛主题」入口同时保留。<br />
         <b>同时提供两个架构</b>：<code>iphoneos-arm64</code> 装 <code>/var/jb</code>（无根），<code>iphoneos-arm64e</code> 直接装进 jbroot（<b>隐根 / RootHide 用这个</b>）。Sileo 会按你的设备架构自动挑一个，不用自己选。<br />
+        <b>5.1.0 新增「授权管理」</b>：离线卡密、绑定本机、永久有效，<b>和「DynamicFX 素材随机器」共用同一份授权</b>；未授权时插件不注入、不绘制（<code>/var/mobile/Library/Preferences/IslandArt/license.txt</code> 有记录），App 左上角「授权」输入卡密即可，设备码点一下复制。<br />
         <b>包名</b>：<code>com.yang.islanart</code>（apt 会把大写归一为小写；安装时自动替换 <code>com.fukun.islandart</code> / <code>com.yang.islandart</code> 两个旧包号）</small><br />
-        <small><a href="debs/com.yang.islanart_5.0.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_5.0.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
+        <small><a href="debs/com.yang.islanart_5.1.0_iphoneos-arm64.deb">无根 deb</a> · <a href="debs/com.yang.islanart_5.1.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a></small>
       </div>
     </div>
     <div class="pkg">
@@ -95,14 +96,23 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>DynamicFX 素材随机器 <small>v1.0.2</small></b>
-        <small>给 DynamicFX 加「随机素材」：桌面 App 自动扫描它读的素材配置，一键换一个、一键恢复；打开开关后每次注销自动换。不改 DynamicFX 的包本身。作者 yAnG</small><br />
-        <small><a href="debs/com.yang.dfxrand_1.0.2_iphoneos-arm64e.deb">隐根 deb（arm64e）</a> · <a href="debs/com.yang.dfxrand_1.0.2_iphoneos-arm64.deb">无根 deb</a></small>
+        <b>DynamicFX 素材随机器 <small>v1.1.0</small></b>
+        <small>给 DynamicFX 加「随机素材」：桌面 App 自动扫描它读的素材配置，一键换一个、一键恢复；打开开关后每次注销自动换。1.1.0 加了「授权管理」（与灵动岛主题共用），未授权只能看/复制报告，不能换素材。不改 DynamicFX 的包本身。作者 yAnG</small><br />
+        <small><a href="debs/com.yang.dfxrand_1.1.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a> · <a href="debs/com.yang.dfxrand_1.1.0_iphoneos-arm64.deb">无根 deb</a></small>
       </div>
     </div>
   </div>
 
           <div class="card">
+    <h2>5.1.0 · 授权管理（两个包共用一套）</h2>
+    <ol>
+      <li><b>授权页在哪</b>：灵动岛主题 App 左上角「授权」、素材随机器 App 左上角「授权」，点开就是同一个页面</li>
+      <li><b>两步激活</b>：① 页面上那串「本机设备码」（形如 <code>7K2M-9QAX-4W1E-ZR8T</code>）点一下复制，发给作者 ② 作者用密钥生成器算出你这台设备专属的卡密，粘进输入框点「激活」</li>
+      <li><b>规则</b>：一机一码、永久有效、离线校验（不联网）；激活一次两个包一起生效；换设备或刷机后设备码会变，需要重新出一个码；页面底部「解除授权」可清掉本机授权</li>
+      <li><b>未授权时</b>：灵动岛主题<b>不注入不绘制</b>（布局与之前「装了没反应」一样，但这次是故意的，<code>IslandArt/license.txt</code> 会写明未授权）；素材随机器<b>只能看扫描报告、复制报告</b>，不能「随机换一个」，守护进程也不会自动换</li>
+      <li><b>授权文件</b>：<code>/var/mobile/Library/Preferences/com.yang.license.plist</code>，里面有设备码、卡密、激活时间和签名；手动改内容会被签名校验判为无效</li>
+    </ol>
+  </div><div class="card">
     <h2>5.0.0 · 素材随机（本插件 + DynamicFX）</h2>
     <ol>
       <li><b>本插件</b>：App 里新增「素材随机」开关。打开后，每次注销（插件重新加载）从 <code>Themes</code> 里随机挑一套主题写回偏好，下次加载就是那一套</li>

@@ -1,0 +1,13 @@
+{
+  "Package": "com.yang.islanart",
+  "Name": "灵动岛主题（隐根 roothide）",
+  "Version": "5.1.0",
+  "Architecture": "iphoneos-arm64e",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Depends": "firmware (>= 16.0), mobilesubstrate | ellekit",
+  "Installed-Size": 1892,
+  "Description": "自定义灵动岛外观 + 桌面独立 App 入口，支持 iOS 16/17/18。5.1.0：新增「授权管理」——离线卡密绑定本机、永久有效，与 DynamicFX 素材随机器共用同一份授权；未授权时本插件不注入不绘制，App 左上角「授权」输入卡密即可（设备码点一下复制）。沿用 5.0.0 的素材随机与 DynamicFX 素材随机。",
+  "Conflicts": "com.fukun.islandart, com.yang.islandart"
+}

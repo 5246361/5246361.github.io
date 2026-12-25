@@ -1,0 +1,12 @@
+{
+  "Package": "com.yang.dfxrand",
+  "Name": "DynamicFX 素材随机器",
+  "Version": "1.1.0",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Depends": "firmware (>= 15.0)",
+  "Installed-Size": 280,
+  "Description": "给 DynamicFX（com.Axs.dynamicfx）加随机素材，并带授权管理。1.1.0：新增「授权管理」——离线卡密绑定本机、永久有效（与灵动岛主题共用）；未授权只能看扫描报告和复制报告，不能换素材，守护进程也不自动换。App 一键换素材/恢复；守护进程负责每次注销自动换。不改 DynamicFX 的包。"
+}
