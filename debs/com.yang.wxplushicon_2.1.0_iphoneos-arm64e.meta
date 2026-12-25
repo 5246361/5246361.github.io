@@ -1,0 +1,12 @@
+{
+  "Package": "com.yang.wxplushicon",
+  "Name": "微信毛绒绒主题·图标版",
+  "Version": "2.1.0",
+  "Architecture": "iphoneos-arm64e",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Installed-Size": 7600,
+  "Description": "微信毛绒绒主题·图标版：整页换成纯白短毛绒，气泡是橙色毛绒（内圈红缝线）与白色毛绒，输入框和搜索框是白毛绒描边胶囊，微信功能面板里的小图标替换成 44 枚圆形毛绒拟物图标（彩色圆底+白色微3D绒毛图形，按原图标主色就近匹配）。注入式实现，不改微信本体，安装即生效，卸载即恢复。",
+  "Filename": "https://aka.doubaocdn.com/s/CNf9mAZagQ"
+}
