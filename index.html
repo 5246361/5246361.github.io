@@ -101,9 +101,28 @@
         <small><a href="debs/com.yang.dfxrand_1.1.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a> · <a href="debs/com.yang.dfxrand_1.1.0_iphoneos-arm64.deb">无根 deb</a></small>
       </div>
     </div>
-  </div>
+    <div class="pkg">
+      <div class="dot"></div>
+      <div>
+        <b>微信灵动岛（头像通知）<small>v1.0.0</small></b>
+        <small>微信来消息时，屏幕顶部弹出灵动岛药丸：<b>左边头像</b>（对方或群成员）、右边昵称 + 消息内容，4.6 秒自动收起，点一下直接打开微信。不改微信本体，<b>和 WCR 不冲突，可以一起装</b>。作者 yAnG<br />
+        首次装完会先亮一次预览药丸；诊断日志在 <code>/var/mobile/Library/Preferences/WCRIsland/</code>（<code>spring.log</code> 管上屏、<code>wx.log</code> 管抓消息和头像）</small><br />
+        <small><a href="debs/com.yang.wcrisland_1.0.0_iphoneos-arm64e.deb">隐根 deb（arm64e）</a> · <a href="debs/com.yang.wcrisland_1.0.0_iphoneos-arm64.deb">无根 deb</a></small>
+      </div>
+    </div>  </div>
 
           <div class="card">
+    <h2>微信灵动岛 1.0.0 · 它是怎么工作的</h2>
+    <ol>
+      <li><b>两个 dylib 分工</b>：<code>WCRIslandWX</code> 注入微信进程，钩 <code>CMessageMgr</code> 的 <code>onNewSyncAddMessage:</code> / <code>onAddMessage:</code> 拿消息和发信人；<code>WCRIslandSpring</code> 注入 SpringBoard，只负责在屏幕顶部画药丸</li>
+      <li><b>头像怎么来的</b>：拿发信人的 <code>wxid</code> 去微信通讯录接口取联系人对象，再按一组候选方法（<code>getAvatarImage</code> / <code>m_uiHeadImg</code> / <code>CContactMgr getHeadImgByUserName:</code> 等）逐个探，哪个给得出图就用哪个，成功的那条会写在 <code>wx.log</code> 里；全都拿不到就用彩色圆底 + 昵称首字兜底，不会出一个空头像框</li>
+      <li><b>跨进程怎么传</b>：微信把昵称/内容写进 <code>WCRIsland/last.plist</code>、头像写进 <code>avatar.png</code>，再发一条 Darwin 通知；SpringBoard 收到后读文件上屏。<b>头像 5 秒内有效</b>，防止显示上一个人的头像</li>
+      <li><b>群消息</b>：群聊会显示「群名 · 发言人」，头像用发言人的，不是群的</li>
+      <li><b>哪些不弹</b>：系统提示（10000/10002/10003）、撤回、拍一拍、自己发的消息都不弹；同一条消息被两个钩子同时触发时会去重</li>
+      <li><b>装在哪</b>：为兼容隐根加载器，dylib 同时放进 <code>usr/lib/TweakInject</code> 和 <code>Library/MobileSubstrate/DynamicLibraries</code> 两处，代码里有防重复注入保护，两份都读到也只会画一个岛</li>
+      <li><b>出问题先看日志</b>：<code>spring.log</code> 里没有「宿主就绪」＝SpringBoard 注入没通；有「宿主就绪」但发消息后 <code>wx.log</code> 没内容＝微信那侧没抓到消息</li>
+    </ol>
+  </div><div class="card">
     <h2>5.1.0 · 授权管理（两个包共用一套）</h2>
     <ol>
       <li><b>授权页在哪</b>：灵动岛主题 App 左上角「授权」、素材随机器 App 左上角「授权」，点开就是同一个页面</li>

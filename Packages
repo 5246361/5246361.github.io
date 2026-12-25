@@ -245,3 +245,35 @@ Size: 1500440
 MD5sum: 718df9c9df572392fefab3a6314cb5ff
 SHA1: 7cc14141f639e7d9073e3a8ff02147b3ff5a03d3
 SHA256: 138533d78ef37d64d1bfd645760ade6294297d405f6ccaf6bd3b1ed0ff182965
+
+Package: com.yang.wcrisland
+Name: 微信灵动岛（头像通知）
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Installed-Size: 220
+Description: 微信收到新消息时，屏幕顶部弹出灵动岛药丸：左边联系人/群成员头像，右边昵称 + 消息内容，4.6 秒自动收起，点一下打开微信。头像取自微信通讯录接口，抠不到时用彩色文字头像兜底。不改微信本体、与 WCR 不冲突，可同时安装。
+Filename: debs/com.yang.wcrisland_1.0.0_iphoneos-arm64.deb
+Size: 29008
+MD5sum: b7dfda61e1ec13fdeb83b399b98a2151
+SHA1: 500d60498c8abcf113e3668a56f3c863357c527f
+SHA256: 5da929689412c79014577b660fcd4a1ed30a41dc74f17fe963191506924d6c17
+
+Package: com.yang.wcrisland
+Name: 微信灵动岛（头像通知）
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Installed-Size: 220
+Description: 微信收到新消息时，屏幕顶部弹出灵动岛药丸：左边联系人/群成员头像，右边昵称 + 消息内容，4.6 秒自动收起，点一下打开微信。头像取自微信通讯录接口，抠不到时用彩色文字头像兜底。不改微信本体、与 WCR 不冲突，可同时安装。
+Filename: debs/com.yang.wcrisland_1.0.0_iphoneos-arm64e.deb
+Size: 29012
+MD5sum: 67db11dba419c3343ab78011161e3973
+SHA1: bd317ed09cdfc795e4b3cbaa3265d05103e9ef0b
+SHA256: a6e5ba2b086831887601881e3269a1b47299251714021e29db7877f20dd3eed1

@@ -1,0 +1,12 @@
+{
+  "Package": "com.yang.wcrisland",
+  "Name": "微信灵动岛（头像通知）",
+  "Version": "1.0.0",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Depends": "firmware (>= 15.0), mobilesubstrate | ellekit",
+  "Installed-Size": 220,
+  "Description": "微信收到新消息时，屏幕顶部弹出灵动岛药丸：左边联系人/群成员头像，右边昵称 + 消息内容，4.6 秒自动收起，点一下打开微信。头像取自微信通讯录接口，抠不到时用彩色文字头像兜底。不改微信本体、与 WCR 不冲突，可同时安装。"
+}
