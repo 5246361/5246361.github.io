@@ -19,7 +19,9 @@ foreach ($deb in Get-ChildItem -LiteralPath $debs -Filter *.deb | Sort-Object Na
         $v = $meta.$k
         if ($v) { $lines += "$k`: $v" }
     }
-    $lines += "Filename: debs/$($deb.Name)"
+    # .meta 里可选 "Filename"：写绝对 URL 时，包体走该地址下载（用于把 deb 放到国内 CDN，手机连不上 GitHub 也能装）
+    if ($meta.Filename) { $lines += "Filename: $($meta.Filename)" }
+    else { $lines += "Filename: debs/$($deb.Name)" }
     $lines += "Size: $($deb.Length)"
     $lines += "MD5sum: $(Get-Hash $deb.FullName 'MD5')"
     $lines += "SHA1: $(Get-Hash $deb.FullName 'SHA1')"
