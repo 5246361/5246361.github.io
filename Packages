@@ -435,3 +435,33 @@ Size: 3627384
 MD5sum: 7ad0ea895795a156aaedfe86def21f9a
 SHA1: d62b55402e32f50ae2ef8bab9c6318b00f8dca51
 SHA256: ea044dbae0cf0c6bfce5407ce49a7f10fe9d2ec7feaa6b0fd3ebe13701894ee1
+
+Package: com.yang.wxplushicon
+Name: 微信毛绒绒主题·图标版
+Version: 2.2.0
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Installed-Size: 7600
+Description: 微信毛绒绒主题·图标版：整页换成纯白短毛绒，气泡是橙色毛绒（内圈红缝线）与白色毛绒，输入框和搜索框是白毛绒描边胶囊，微信功能面板里的小图标替换成 44 枚圆形毛绒拟物图标（彩色圆底+白色微3D绒毛图形，按原图标主色就近匹配）。注入式实现，不改微信本体，安装即生效，卸载即恢复。2.2.0 扩大注入范围（按 Bundle ID 与可执行名双路匹配，兼容多开版微信），首次载入写 /var/mobile/Library/Preferences/WXPlushIcon/load.log 便于排障。
+Filename: https://aka.doubaocdn.com/s/bWMqphDqcx
+Size: 3633754
+MD5sum: 6bde6574ca2db2724f1429ba4cc1bd77
+SHA1: 518ec9ac3abdcb65a3f688169d0a71754f434d84
+SHA256: 21cd16b36193c8675d8132d269c903c954d57b2c700ae8bf8dcef2f8f4f080b8
+
+Package: com.yang.wxplushicon
+Name: 微信毛绒绒主题·图标版
+Version: 2.2.0
+Architecture: iphoneos-arm64e
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Installed-Size: 7600
+Description: 微信毛绒绒主题·图标版：整页换成纯白短毛绒，气泡是橙色毛绒（内圈红缝线）与白色毛绒，输入框和搜索框是白毛绒描边胶囊，微信功能面板里的小图标替换成 44 枚圆形毛绒拟物图标（彩色圆底+白色微3D绒毛图形，按原图标主色就近匹配）。注入式实现，不改微信本体，安装即生效，卸载即恢复。2.2.0 扩大注入范围（按 Bundle ID 与可执行名双路匹配，兼容多开版微信），首次载入写 /var/mobile/Library/Preferences/WXPlushIcon/load.log 便于排障。
+Filename: https://aka.doubaocdn.com/s/bOEnzRkg58
+Size: 3633734
+MD5sum: 182d0025d15f20acf52126552ed843d5
+SHA1: 2c39f9cc91e6c2d582865afb321318428cb500fb
+SHA256: 73f94fe681696e216cf2fd0da61b611338e551068e93070b654a005b9e2a3519
