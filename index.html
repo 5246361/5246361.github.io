@@ -68,17 +68,15 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>yAnG 的来电录音 <small>v3.7.6</small></b>
+        <b>yAnG 的来电录音 <small>v3.7.7</small></b>
         <small>彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包 / DeepSeek / Kimi / 通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。<br />
-        <b>3.7.6 升级点：改成源码重新编译，不再靠改二进制头部取巧</b><br />
-        <b>① 双架构</b>：三个二进制（dylib / 设置面板 / 桌面 App）现在都是 <code>arm64 + arm64e</code> 通用版。A12 及以上（arm64e）自动走 64e，A11 及更早的 arm64 设备（iPhone X 一类）也能加载——之前的包只有 arm64e，老机型装上是空转。<br />
-        <b>② iOS 14 原生支持</b>：编译目标直接设成 <code>minos 14.0</code>，不再事后改 <code>LC_BUILD_VERSION</code>；顺手修掉 14 上必崩的调用——<code>systemMintColor</code> / <code>systemCyanColor</code> 是 iOS 15 新 API，14 上会 unrecognized selector 直接闪退，现在统一走兼容取色，14 上回落到内置近似色。<br />
-        <b>③ 注入过滤更稳</b>：<code>RainbowCall.plist</code> 与 <code>com.yang.rainbowcall.plist</code> 两种命名同时投放，Substrate / ellekit / RootHide 不管按哪种规则匹配都能命中 SpringBoard、InCallService、微信等 9 个目标。<br />
-        <b>④ 保留 3.7.5 的关键修复</b>：补齐 <code>PreferenceLoader/Preferences/RainbowCall.plist</code>、面板 <code>Info.plist</code>、桌面 App 的 <code>Info.plist</code> 与整套图标——<b>这就是 iPhone 14 Plus（16.2 隐根）装完在「设置 → 插件」里看不到、App 点开闪退的根因</b>；依赖改成 <code>firmware (&gt;= 14.0)</code>，ellekit 设备不会被 apt 判失败；postinst 修 root:wheel 权限、建录音目录、<code>uicache</code> 注册图标，并把注销放到 dpkg 事务结束之后。<br />
-        <b>支持范围：iOS 14 – 17，按越狱环境分两个包</b> —— 有根（checkra1n / palera1n 有根、unc0ver，<code>iphoneos-arm</code>）走根目录布局；无根 Rootless 与隐根 RootHide（<code>iphoneos-arm64e</code>）走 <code>/var/jb</code> 布局，两者包内都是同一份双架构二进制。Sileo 按设备环境自动挑，不用自己判断。<br />
-        <b>安装位置</b>：隐根 / 无根投 <code>/var/jb/usr/lib/TweakInject</code> 与 <code>/var/jb/Library/MobileSubstrate/DynamicLibraries</code> 双路，面板进 <code>/var/jb/Library/PreferenceBundles</code>，App 进 <code>/var/jb/Applications</code>；有根对应根目录下的同名路径。<br />
+        <b>3.7.7 新增：设置里和 App 里都有真注销按钮</b><br />
+        <b>「注销生效」不再只是弹个提示</b>：设置 → yAnG 的来电录音 里点它，会给注入在 SpringBoard 里的插件发一个 Darwin 通知，插件结束自身进程，launchd 立刻把 SpringBoard 拉起来 —— 走的就是标准注销，<b>不需要 root 权限，隐根 / 无根 / 有根都管用</b>；万一注入没生效，还会兜底试 <code>sbreload</code>、<code>killall -9 SpringBoard</code>。桌面「yAnG 来电助手」里的「注销并生效」按钮同样改成真注销。<br />
+        <b>3.7.6 的能力继续保留</b>：<code>arm64 + arm64e</code> 双架构通用二进制（A11 及更早机型也能加载）、编译期就是 <code>minos 14.0</code>、iOS 14 上会崩的 <code>systemMintColor</code> / <code>systemCyanColor</code> 已改成兼容取色、注入过滤 plist 双命名（<code>RainbowCall.plist</code> 与 <code>com.yang.rainbowcall.plist</code>）。<br />
+        <b>3.7.5 的关键修复没丢</b>：PreferenceLoader 入口、面板 Info.plist、桌面 App 的 Info.plist 与整套图标全部在包内（这是 iPhone 14 Plus 16.2 隐根「装了看不到 / 点开闪退」的根因）；依赖只有 <code>firmware (&gt;= 14.0)</code>；postinst 修 root:wheel 权限、建录音目录、<code>uicache</code> 注册图标，注销放在 dpkg 事务结束之后。<br />
+        <b>支持范围：iOS 14 – 17，按越狱环境分两个包</b> —— 有根（checkra1n / palera1n 有根、unc0ver，<code>iphoneos-arm</code>）走根目录布局；无根 Rootless 与隐根 RootHide（<code>iphoneos-arm64e</code>）走 <code>/var/jb</code> 布局。两个包装的是同一份双架构二进制，Sileo 按设备环境自动挑。<br />
         <b>包名</b>：<code>com.yang.rainbowcall</code></small><br />
-        <small><a href="https://aka.doubaocdn.com/s/RUZCSJVZQv">隐根 / 无根 deb（arm64e，双架构）</a> · <a href="https://aka.doubaocdn.com/s/U5E6kPp6jH">有根 deb（arm，双架构）</a> · <a href="https://aka.doubaocdn.com/s/o9kpXKHUvy">3.7.6 源码包</a></small>
+        <small><a href="https://aka.doubaocdn.com/s/6n88x2W34M">隐根 / 无根 deb（arm64e，双架构）</a> · <a href="https://aka.doubaocdn.com/s/C0HIM0JbZb">有根 deb（arm，双架构）</a> · <a href="https://aka.doubaocdn.com/s/UtuXvvDNq2">3.7.7 源码包</a></small>
       </div>
     </div>
     <div class="pkg">

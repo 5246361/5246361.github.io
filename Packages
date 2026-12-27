@@ -348,33 +348,33 @@ SHA256: 26125f10614b10041b39b7c6009dc313ffe7b9be7e00aebf7bd2416836f1d461
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 3.7.6
+Version: 3.7.7
 Architecture: iphoneos-arm
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 7312
-Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音；桌面另有「yAnG来电助手」。本机设备自动永久授权。3.7.6：源码重新编译（Release 优化 + 双架构 arm64/arm64e），minos 原生 14.0（不再改头），修掉 iOS 14 上调用 iOS 15 新颜色 API 导致的崩溃，补齐注入过滤 plist 两种命名，postinst 修复权限并延迟注销。
-Filename: https://aka.doubaocdn.com/s/U5E6kPp6jH
-Size: 626180
-MD5sum: fc00dba066ac44833ff244b0e2ba1667
-SHA1: b4fbd79b49c84b859b764f3381ebbeae43b85f32
-SHA256: c62eba8914c7b8030546a7350c201653ff185e7709c95570cfa3d434f1ea50f6
+Installed-Size: 7315
+Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音；桌面另有「yAnG来电助手」。3.7.7：设置面板与桌面 App 的「注销生效」按钮改成本机真注销（向 SpringBoard 内注入的 tweak 发 Darwin 通知，由其结束自身进程，launchd 自动拉起；无 root 也生效），并保留 sbreload / killall 兜底；沿用 3.7.6 的源码重编、双架构、minos 14.0 与 iOS 14 颜色 API 崩溃修复。
+Filename: https://aka.doubaocdn.com/s/C0HIM0JbZb
+Size: 626864
+MD5sum: 8ef239376a84cd811deeb79d4920a157
+SHA1: 1b914c559bd70c76bc388cdf98a211f268c2fa52
+SHA256: e9ad6f3734a7a051f3ee7c890aab950c7e406dfafd5aaaed77fb7c87505ea93e
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 3.7.6
+Version: 3.7.7
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 7312
-Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音；桌面另有「yAnG来电助手」。本机设备自动永久授权。3.7.6：源码重新编译（Release 优化 + 双架构 arm64/arm64e），minos 原生 14.0（不再改头），修掉 iOS 14 上调用 iOS 15 新颜色 API 导致的崩溃，补齐注入过滤 plist 两种命名，postinst 修复权限并延迟注销。
-Filename: https://aka.doubaocdn.com/s/RUZCSJVZQv
-Size: 624228
-MD5sum: 2e375cbc1d7c2a2dc204b94ffeb09cf0
-SHA1: c2963f7e24315d01e9fd43569a083ec874c30c62
-SHA256: 26b817a4a45bb80c78c852b431f09a7269997ec0cbcbb53ce0c68be210f67a3d
+Installed-Size: 7315
+Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音；桌面另有「yAnG来电助手」。3.7.7：设置面板与桌面 App 的「注销生效」按钮改成本机真注销（向 SpringBoard 内注入的 tweak 发 Darwin 通知，由其结束自身进程，launchd 自动拉起；无 root 也生效），并保留 sbreload / killall 兜底；沿用 3.7.6 的源码重编、双架构、minos 14.0 与 iOS 14 颜色 API 崩溃修复。
+Filename: https://aka.doubaocdn.com/s/6n88x2W34M
+Size: 629056
+MD5sum: 1b417ca92f31723c8253f8bab4fc02ac
+SHA1: c47bd1c1bbae5d6c43b6f2eadd9bce107fa1f3b8
+SHA256: 6deb4fff3f8a500f72ff21d9a58bb9f1e405522b08fd9b7f0d511a3c06ee0c1f
 
 Package: com.yang.wcrisland
 Name: 微信灵动岛（头像通知）
