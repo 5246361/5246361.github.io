@@ -68,17 +68,17 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>yAnG 的来电录音 <small>v3.9.0</small></b>
-        <small>彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包 / DeepSeek / Kimi / 通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。<br />
-        <b>3.9.0 修的是真根因：不是 Sileo 没装成功，是包把文件多套了一层</b><br />
-        <b>你的文件其实装进去了</b>。隐根 roothide 上 Sileo 调 dpkg 时的安装根 <i>就是</i> <code>.jbroot-XXXXXXXX</code> 本身，所以包里写 <code>./Library/...</code> 就会落到 <code>&lt;jbroot&gt;/Library/...</code>；而 3.8.2 那个 arm64e 包的文件树整个写成了 <code>./var/jb/Library/...</code>，装完变成 <code>&lt;jbroot&gt;/var/jb/Library/...</code>，凭空多出一层 <code>var/jb</code>。PreferenceLoader 只扫 <code>&lt;jbroot&gt;/Library/PreferenceLoader/Preferences</code>，注入器只去 <code>&lt;jbroot&gt;/Library/MobileSubstrate/DynamicLibraries</code> 找 dylib —— 两个地方都是空的，于是「设置里看不到、插件也不生效」。<br />
-        <b>一个包同时铺两套布局</b>：本版 arm64e 包内同时带根目录布局与 <code>var/jb</code> 镜像；装完 postinst 用「谁目录下真有 <code>RainbowCall.dylib</code> 谁就是真根」的办法自己判断，把多余的那一套删干净（隐根删 <code>&lt;jbroot&gt;/var/jb</code>，无根删 <code>/Library/...</code> 残留），再把 <code>TweakInject</code> 与 <code>DynamicLibraries</code> 两路都补齐，最后重启 <code>Preferences</code> 让设置列表当场刷出入口，并 <code>uicache</code> 注册桌面 App。<br />
-        <b>依赖也放松了</b>：不再硬依赖 <code>mobilesubstrate</code>（隐根设备上装的就是 ellekit，旧包这一条会让 Sileo 报「依赖未满足」或直接失败），改成 <code>firmware (&gt;= 14.0)</code> + <code>Suggests: ellekit / mobilesubstrate / preferenceloader</code>。<br />
-        <b>装完怎么确认</b>：设置里应该直接出现「yAnG 的来电录音」；桌面出现「yAnG来电助手」，打开点「安装诊断」会同时列出所有候选根的真实落点；日志在 <code>/var/mobile/Library/Preferences/com.yang.rainbowcall.install.log</code>（记录了 DPKG_ROOT、判定出的真根、每个关键文件 OK / MISSING）。<br />
-        <b>「注销生效」真注销</b>：设置里的「注销生效」与 App 里的「注销并生效」都给 SpringBoard 内的插件发 Darwin 通知让它结束自身，launchd 立刻拉起，不需要 root；注入没生效时兜底试 <code>sbreload</code>、<code>killall -9 SpringBoard</code>。<br />
-        <b>支持范围：iOS 14 – 17</b> —— 隐根 / 无根用 <code>iphoneos-arm64e</code> 包，有根（checkra1n / palera1n 有根、unc0ver）用 <code>iphoneos-arm</code> 包；两个包都是 <code>arm64 + arm64e</code> 双架构、<code>minos 14.0</code>。<br />
+        <b>yAnG 的来电录音 <small>v3.9.12</small></b>
+        <small>彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电全屏跑马灯、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份恢复、完整性体检与修复中心、AI 助手（豆包 / DeepSeek / Kimi / 通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。<br />
+        <b>3.9.12 修的是「装完设置里没有入口、插件也不生效」的真根因</b><br />
+        <b>文件其实装进去了，只是多套了一层</b>：隐根 roothide 上 Sileo 调 dpkg 时的安装根就是 <code>.jbroot-xxxxxxxx</code> 本身，旧包整棵树写成 <code>./var/jb/Library/...</code>，装完就成了 <code>&lt;jbroot&gt;/var/jb/Library/...</code>。PreferenceLoader 只扫 <code>&lt;jbroot&gt;/Library/PreferenceLoader/Preferences</code>，注入器只去 <code>&lt;jbroot&gt;/Library/MobileSubstrate/DynamicLibraries</code> 找 dylib —— 两处都空，于是设置里没入口、插件不生效。<br />
+        <b>一个包同铺两套布局</b>：本版同时带根目录与 <code>var/jb</code> 镜像，装完 postinst 按「谁目录下真有 <code>RainbowCall.dylib</code> 谁就是真根」自动判定，删掉多余那份（隐根删 <code>&lt;jbroot&gt;/var/jb</code>，无根删 <code>/Library/...</code> 残留），再把 <code>TweakInject</code> 与 <code>DynamicLibraries</code> 两路补齐。<br />
+        <b>入口 plist 不再写死路径</b>：原来 <code>settingsBundlePath</code> 固定成 <code>/var/jb/Library/PreferenceBundles/...</code>，隐根上这个路径根本不存在，点进去就白屏；现在这个 key 已删除，交给 PreferenceLoader 自己按安装根解析。<br />
+        <b>把「DPKG 权限」改回正常</b>：旧包带一个 <code>rainbowcall-root-fix</code>，会把 <code>/var/lib/dpkg</code>、<code>/var/lib/apt/lists</code>、apt 缓存全部 <code>chmod 777</code> + <code>chown mobile:mobile</code>，还把包强行塞进 dpkg status —— 这才是后续「Sileo 装不上 / 没有绿勾 / 装完状态乱」的来源。本版直接移除了 <code>rainbowcall-root-fix</code> 与 <code>rainbowcall-dpkg-register</code>，只对本包自己的文件修 <code>root:root</code> + <code>644/755</code>，录音目录属主给 <code>mobile</code>，不碰 dpkg 与 apt 的数据库。<br />
+        <b>装完自动刷入口</b>：postinst 等 dpkg 事务结束后重启 <code>Preferences</code>，<code>uicache</code> 注册桌面 App；日志在 <code>/var/mobile/Library/Preferences/com.yang.rainbowcall.install.log</code>（含 <code>DPKG_ROOT</code>、判定出的真根、每个关键文件 <code>OK / MISSING</code>）。<br />
+        <b>支持范围</b>：隐根 / 无根用本包（<code>iphoneos-arm64</code>，二进制 arm64）；有根设备用下面 3.9.0 的 <code>iphoneos-arm</code> 包。<br />
         <b>包名</b>：<code>com.yang.rainbowcall</code></small><br />
-        <small><a href="https://aka.doubaocdn.com/s/HfAwi43pVJ">隐根 / 无根 deb（arm64e，双架构）</a> · <a href="https://aka.doubaocdn.com/s/3X2SrWeUkO">有根 deb（arm，双架构）</a> · <a href="https://aka.doubaocdn.com/s/Fw9csIwcRX">3.9.0 源码包</a></small>
+        <small><a href="https://5246361.github.io/debs/com.yang.rainbowcall_3.9.12_iphoneos-arm64.deb">3.9.12 deb（隐根 / 无根，1.1 MB）</a> · <a href="https://aka.doubaocdn.com/s/3X2SrWeUkO">3.9.0 有根 deb（arm）</a></small>
       </div>
     </div>
     <div class="pkg">

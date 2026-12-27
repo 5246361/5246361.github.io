@@ -376,6 +376,21 @@ MD5sum: 9458cc0a71f056df2821ffc459bb4802
 SHA1: 1e280d13b217641bf9d6a2da93c57f27005df167
 SHA256: 91d6696619e6d880ecd3a6d038304da0409a9cdac77fc8a0d715fd4c4878a8b9
 
+Package: com.yang.rainbowcall
+Name: yAnG 的来电录音
+Version: 3.9.12
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Installed-Size: 14300
+Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手（隐根 / 无根通用）：系统电话与微信语音/视频来电全屏跑马灯、灵动岛来电卡片、通话录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份恢复、完整性体检与修复中心、AI 助手、邮箱备份、微信分享、隐私保护。注入式实现，不改系统本体。设置入口：设置 → yAnG 的来电录音；桌面另有 yAnG来电助手（含安装诊断）。3.9.12 修三件事：① 隐根 roothide 的 dpkg 安装根就是 .jbroot-xxx 本身，旧包整棵树写成 ./var/jb/... 会落到 <jbroot>/var/jb/Library/... 多套一层，PreferenceLoader 与注入器只扫 <jbroot>/Library/... 所以设置里永远没有入口、插件也不生效；本版一个包同时铺根与 var/jb 两套，装完自动判定真根、删掉多余那份。② 入口 plist 里写死的 /var/jb/Library/PreferenceBundles 路径已去掉，改由 PreferenceLoader 自己解析。③ 移除了会 chmod 777 /var/lib/dpkg、apt 缓存与 lists 的脚本（那才是真正把包管理器权限改乱、导致后续装不上/无绿勾的原因），改为只修本包文件的 root:root 与 644/755。装完异步重启 Preferences 让入口立刻出现。
+Filename: https://5246361.github.io/debs/com.yang.rainbowcall_3.9.12_iphoneos-arm64.deb
+Size: 1127952
+MD5sum: 19ea2051ad5adeb555098da6486bbfde
+SHA1: ef337fa30c92447c633ba2fbe6d5a50f50f7cc16
+SHA256: 288639c946cec4d34cdbcbf59f1902a0a8f8215f9426df7010ed777ffb76f2ba
+
 Package: com.yang.rainbowcallshell
 Name: RainbowCall 内核（可安装骨架）
 Version: 1.2.0
