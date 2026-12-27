@@ -1,0 +1,12 @@
+{
+  "Package": "com.yang.rainbowcall",
+  "Name": "yAnG 的来电录音",
+  "Version": "3.7.6",
+  "Architecture": "iphoneos-arm",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Installed-Size": 7312,
+  "Description": "彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音；桌面另有「yAnG来电助手」。本机设备自动永久授权。3.7.6：源码重新编译（Release 优化 + 双架构 arm64/arm64e），minos 原生 14.0（不再改头），修掉 iOS 14 上调用 iOS 15 新颜色 API 导致的崩溃，补齐注入过滤 plist 两种命名，postinst 修复权限并延迟注销。",
+  "Filename": "https://aka.doubaocdn.com/s/U5E6kPp6jH"
+}
