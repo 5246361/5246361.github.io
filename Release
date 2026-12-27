@@ -3,9 +3,9 @@ Label: yAnG 源
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: yAnG 的个人插件源 · HomeLyrics 桌面歌词卡片
+Description: yAnG 的个人插件源 · 来电录音 / 灵动岛 / 微信毛绒绒 · iOS 14-17
 MD5Sum:
  486cfa45574d24dc89bd8791a01e98d1 29572 Packages
  2eec80082adb37c84a2a43368b5c7a50 8476 Packages.gz
