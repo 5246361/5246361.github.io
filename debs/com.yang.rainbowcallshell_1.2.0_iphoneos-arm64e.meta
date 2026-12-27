@@ -1,0 +1,12 @@
+{
+  "Package": "com.yang.rainbowcallshell",
+  "Name": "RainbowCall 内核（可安装骨架）",
+  "Version": "1.2.0",
+  "Architecture": "iphoneos-arm64e",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Installed-Size": 420,
+  "Description": "RainbowCall 最小可运行内核（可安装骨架）：来电状态机 + InCallBar 覆盖层 + CallKit 兜底 + 注入心跳 + 内核日志 + 自动建录音目录；设置里新增「RainbowCall 内核」面板，可看心跳/dylib 落点/日志，带注销与刷新。类名 RCShell 前缀，与 yAnG 的来电录音可共存。支持 iOS 14 - 17（有根 / 无根 / 隐根），arm64 + arm64e。",
+  "Filename": "https://aka.doubaocdn.com/s/wUTDZ8eqe7"
+}

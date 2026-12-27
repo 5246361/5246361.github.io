@@ -378,33 +378,33 @@ SHA256: 26f31c34009c325285d177cd28f2c8aab1af91d17665a3f034e797690d68cc06
 
 Package: com.yang.rainbowcallshell
 Name: RainbowCall 内核（可安装骨架）
-Version: 1.1.0
+Version: 1.2.0
 Architecture: iphoneos-arm
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 260
-Description: RainbowCall 最小可运行内核（可安装骨架）：来电状态机 + InCallBar 覆盖层 + CallKit 兜底集成 + 注入心跳 + 内核日志 + 自动建录音目录。类名统一 RCShell 前缀，与 yAnG 的来电录音可共存。支持 iOS 14 - 17（有根 / 无根 / 隐根），arm64 + arm64e 双架构，postinst 带安装根自愈。
-Filename: https://aka.doubaocdn.com/s/0FLeqVzQ02
-Size: 16124
-MD5sum: d61c29216b357f3037dc7233cd87863b
-SHA1: 557d4d9cd6518ce93fdbf14ddaa18c684853afc3
-SHA256: 73b3c0038b9b4f2bdb730a899fe4ceb5a3220b26171b1351bdde09a3dd8bc82d
+Installed-Size: 420
+Description: RainbowCall 最小可运行内核（可安装骨架）：来电状态机 + InCallBar 覆盖层 + CallKit 兜底 + 注入心跳 + 内核日志 + 自动建录音目录；设置里新增「RainbowCall 内核」面板，可看心跳/dylib 落点/日志，带注销与刷新。类名 RCShell 前缀，与 yAnG 的来电录音可共存。支持 iOS 14 - 17（有根 / 无根 / 隐根），arm64 + arm64e。
+Filename: https://aka.doubaocdn.com/s/oKHsNDVaXP
+Size: 20868
+MD5sum: a8b793559160f12283a4cee26aacbd64
+SHA1: 674bfcf14d864e3414699f0fd4c9754c780097d9
+SHA256: f4870f4b97517745a668046040379d82ac13aaca18ae8c0c85a726909e9802c1
 
 Package: com.yang.rainbowcallshell
 Name: RainbowCall 内核（可安装骨架）
-Version: 1.1.0
+Version: 1.2.0
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 260
-Description: RainbowCall 最小可运行内核（可安装骨架）：来电状态机 + InCallBar 覆盖层 + CallKit 兜底集成 + 注入心跳 + 内核日志 + 自动建录音目录。类名统一 RCShell 前缀，与 yAnG 的来电录音可共存。支持 iOS 14 - 17（有根 / 无根 / 隐根），arm64 + arm64e 双架构，postinst 带安装根自愈。
-Filename: https://aka.doubaocdn.com/s/BcypG5VyNW
-Size: 16128
-MD5sum: 927bddde377527721f8ff2e9452ab8ac
-SHA1: b71c313e13742405326528a75c3d90338c23e889
-SHA256: cf8a7b70fba98a0d89e6fb67ad81fa795c0577cc73b3530814f9ab4454022e2b
+Installed-Size: 420
+Description: RainbowCall 最小可运行内核（可安装骨架）：来电状态机 + InCallBar 覆盖层 + CallKit 兜底 + 注入心跳 + 内核日志 + 自动建录音目录；设置里新增「RainbowCall 内核」面板，可看心跳/dylib 落点/日志，带注销与刷新。类名 RCShell 前缀，与 yAnG 的来电录音可共存。支持 iOS 14 - 17（有根 / 无根 / 隐根），arm64 + arm64e。
+Filename: https://aka.doubaocdn.com/s/wUTDZ8eqe7
+Size: 20872
+MD5sum: f6c6d1383b3c1ae0bee6fdf9879b9e4c
+SHA1: 340db6538cac36610b564a84ae8623b33ada783f
+SHA256: 3c35fb9bf47c5ab60d7ec04392dbb14ffdbae90edc907057a4cebb919a43f640
 
 Package: com.yang.wcrisland
 Name: 微信灵动岛（头像通知）
