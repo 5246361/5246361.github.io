@@ -377,34 +377,34 @@ SHA1: 239538b246ad930c6cfb5a054a441afc2ab01b23
 SHA256: 26f31c34009c325285d177cd28f2c8aab1af91d17665a3f034e797690d68cc06
 
 Package: com.yang.rainbowcallshell
-Name: RainbowCall 内核测试
-Version: 1.0.1
+Name: RainbowCall 内核（可安装骨架）
+Version: 1.1.0
 Architecture: iphoneos-arm
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 200
-Description: yAnG 来电助手的内核测试壳：注入 SpringBoard / InCallService，用 CallKit 的 CXCallObserver 抓来电状态，写心跳与内核日志，并建好录音目录。只用于验证「装了有没有注入」，不是完整插件。支持 iOS 14 - 17（有根 / 无根 / 隐根），arm64 + arm64e 双架构，postinst 带安装根自愈。
-Filename: https://aka.doubaocdn.com/s/BSuMyUD8kb
-Size: 9396
-MD5sum: 775806566a4fe7bb857a4879c606c903
-SHA1: c4269af8571652628fd44bc01e94695450c806b9
-SHA256: 8b85b4412f7a4781f8a7690601ca2fd4ae0b5565dc48e02deab07bcce0b5a882
+Installed-Size: 260
+Description: RainbowCall 最小可运行内核（可安装骨架）：来电状态机 + InCallBar 覆盖层 + CallKit 兜底集成 + 注入心跳 + 内核日志 + 自动建录音目录。类名统一 RCShell 前缀，与 yAnG 的来电录音可共存。支持 iOS 14 - 17（有根 / 无根 / 隐根），arm64 + arm64e 双架构，postinst 带安装根自愈。
+Filename: https://aka.doubaocdn.com/s/0FLeqVzQ02
+Size: 16124
+MD5sum: d61c29216b357f3037dc7233cd87863b
+SHA1: 557d4d9cd6518ce93fdbf14ddaa18c684853afc3
+SHA256: 73b3c0038b9b4f2bdb730a899fe4ceb5a3220b26171b1351bdde09a3dd8bc82d
 
 Package: com.yang.rainbowcallshell
-Name: RainbowCall 内核测试
-Version: 1.0.1
+Name: RainbowCall 内核（可安装骨架）
+Version: 1.1.0
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 200
-Description: yAnG 来电助手的内核测试壳：注入 SpringBoard / InCallService，用 CallKit 的 CXCallObserver 抓来电状态，写心跳与内核日志，并建好录音目录。只用于验证「装了有没有注入」，不是完整插件。支持 iOS 14 - 17（有根 / 无根 / 隐根），arm64 + arm64e 双架构，postinst 带安装根自愈。
-Filename: https://aka.doubaocdn.com/s/NLh6inVtZS
-Size: 9400
-MD5sum: dc0b7218dbb8fe09d818194e88abf47a
-SHA1: 25c9a86e8fb886847469e019686e6b7829ca0d29
-SHA256: 735a81c31f7e61bbabcb9156a527567ff85a0b48aa1195697287d39cc1fed75c
+Installed-Size: 260
+Description: RainbowCall 最小可运行内核（可安装骨架）：来电状态机 + InCallBar 覆盖层 + CallKit 兜底集成 + 注入心跳 + 内核日志 + 自动建录音目录。类名统一 RCShell 前缀，与 yAnG 的来电录音可共存。支持 iOS 14 - 17（有根 / 无根 / 隐根），arm64 + arm64e 双架构，postinst 带安装根自愈。
+Filename: https://aka.doubaocdn.com/s/BcypG5VyNW
+Size: 16128
+MD5sum: 927bddde377527721f8ff2e9452ab8ac
+SHA1: b71c313e13742405326528a75c3d90338c23e889
+SHA256: cf8a7b70fba98a0d89e6fb67ad81fa795c0577cc73b3530814f9ab4454022e2b
 
 Package: com.yang.wcrisland
 Name: 微信灵动岛（头像通知）
