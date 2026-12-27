@@ -348,33 +348,33 @@ SHA256: 26125f10614b10041b39b7c6009dc313ffe7b9be7e00aebf7bd2416836f1d461
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 2.9.22
+Version: 2.9.23
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 2728
-Description: 彩虹渐变跑马灯来电界面：系统电话与微信语音/视频通话识别、双轨与混合录音、通话记录与波形、静音检测、录音详情、标签收藏、备份恢复、完整性体检与修复中心。注入式实现，不改系统本体；设置入口在「设置 → yAnG 的来电录音」。2.9.22 修复「装了不生效」：旧代码在 SpringBoard 里用 UIApplication 取窗口，而 SpringBoard 没有 UIApplication，窗口永远建不出来，卡片静默不显示；现在改用专用窗口宿主（SpringBoard 直接按屏幕尺寸建无场景窗口），并把走通的路径写进日志。预览按钮也改为跨进程触发（写文件 + Darwin 通知），另加「注入自检」按钮可一键查看注入/窗口/调用日志。2.9.21 起带注销生效开关（修改后自动注销 / 立即注销）。
-Filename: https://aka.doubaocdn.com/s/GI912mZFW4
-Size: 392956
-MD5sum: a2b95ba1a14608fbf32788ed119e4807
-SHA1: c68c3d2f7a367211b5d320d877094934f2d7480c
-SHA256: b8da83561886cc2641886de11a8a35f54787ceec5bee8a0c167037a521a953e3
+Installed-Size: 2828
+Description: 彩虹渐变跑马灯来电界面：系统电话与微信语音/视频通话识别、双轨与混合录音、通话记录与波形、静音检测、录音详情、标签收藏、备份恢复、完整性体检与修复中心。注入式实现，不改系统本体；设置入口在「设置 → yAnG 的来电录音」，面板顶部有「预览来电效果 / 注入自检 / 立即注销生效」三个快捷操作。2.9.23 把来电识别主干换成 CallKit 的 CXCallObserver（CTCallCenter 在 iOS 15+ 基本不回调），并用前台 App 判定微信来电，微信视频/语音改为标记补位而非依赖私有字符串 hook。2.9.22 修复了 SpringBoard 里取不到 UIApplication 导致窗口建不出来、卡片静默不显示的老问题；2.9.21 起带注销生效开关。
+Filename: https://aka.doubaocdn.com/s/VVbgVUut6F
+Size: 394330
+MD5sum: 9ed338cc725f2f4944c4dac6d63c20be
+SHA1: e2232cdd3783728c6e9c5e7df82ac1f04ab7765b
+SHA256: 077ec9e234be7cd18428b2cc949cf5af2f8eaf2a954b1c04d5860469858e1672
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 2.9.22
+Version: 2.9.23
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 2728
-Description: 彩虹渐变跑马灯来电界面：系统电话与微信语音/视频通话识别、双轨与混合录音、通话记录与波形、静音检测、录音详情、标签收藏、备份恢复、完整性体检与修复中心。注入式实现，不改系统本体；设置入口在「设置 → yAnG 的来电录音」。2.9.22 修复「装了不生效」：旧代码在 SpringBoard 里用 UIApplication 取窗口，而 SpringBoard 没有 UIApplication，窗口永远建不出来，卡片静默不显示；现在改用专用窗口宿主（SpringBoard 直接按屏幕尺寸建无场景窗口），并把走通的路径写进日志。预览按钮也改为跨进程触发（写文件 + Darwin 通知），另加「注入自检」按钮可一键查看注入/窗口/调用日志。2.9.21 起带注销生效开关（修改后自动注销 / 立即注销）。
-Filename: https://aka.doubaocdn.com/s/YsLlaeZ5k4
-Size: 393000
-MD5sum: ddb464b1d87ee4edb0798f447d9a3536
-SHA1: e4318b40491f3bbfd7fbe2c7ae60d77124574b4e
-SHA256: 3dc119c139d40dae371d7e24d21741bfadefecba75d5504f6d99fe943b6a93df
+Installed-Size: 2828
+Description: 彩虹渐变跑马灯来电界面：系统电话与微信语音/视频通话识别、双轨与混合录音、通话记录与波形、静音检测、录音详情、标签收藏、备份恢复、完整性体检与修复中心。注入式实现，不改系统本体；设置入口在「设置 → yAnG 的来电录音」，面板顶部有「预览来电效果 / 注入自检 / 立即注销生效」三个快捷操作。2.9.23 把来电识别主干换成 CallKit 的 CXCallObserver（CTCallCenter 在 iOS 15+ 基本不回调），并用前台 App 判定微信来电，微信视频/语音改为标记补位而非依赖私有字符串 hook。2.9.22 修复了 SpringBoard 里取不到 UIApplication 导致窗口建不出来、卡片静默不显示的老问题；2.9.21 起带注销生效开关。
+Filename: https://aka.doubaocdn.com/s/bUiiz3vJSq
+Size: 394290
+MD5sum: ee65266af0f2ee2abe94c4a66e63e0e9
+SHA1: d7dab64a8b1323f0d99bb49b5139c3c5bf4f6cd3
+SHA256: 5b2fea27b9700d10137dbc50bd0159093202343566fa82e814b56b2e09966d83
 
 Package: com.yang.wcrisland
 Name: 微信灵动岛（头像通知）

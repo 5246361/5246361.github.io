@@ -1,0 +1,12 @@
+{
+  "Package": "com.yang.rainbowcall",
+  "Name": "yAnG 的来电录音",
+  "Version": "2.9.23",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Installed-Size": 2828,
+  "Description": "彩虹渐变跑马灯来电界面：系统电话与微信语音/视频通话识别、双轨与混合录音、通话记录与波形、静音检测、录音详情、标签收藏、备份恢复、完整性体检与修复中心。注入式实现，不改系统本体；设置入口在「设置 → yAnG 的来电录音」，面板顶部有「预览来电效果 / 注入自检 / 立即注销生效」三个快捷操作。2.9.23 把来电识别主干换成 CallKit 的 CXCallObserver（CTCallCenter 在 iOS 15+ 基本不回调），并用前台 App 判定微信来电，微信视频/语音改为标记补位而非依赖私有字符串 hook。2.9.22 修复了 SpringBoard 里取不到 UIApplication 导致窗口建不出来、卡片静默不显示的老问题；2.9.21 起带注销生效开关。",
+  "Filename": "https://aka.doubaocdn.com/s/VVbgVUut6F"
+}
