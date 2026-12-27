@@ -348,33 +348,33 @@ SHA256: 26125f10614b10041b39b7c6009dc313ffe7b9be7e00aebf7bd2416836f1d461
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 2.9.20
+Version: 2.9.21
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 2724
-Description: 彩虹渐变跑马灯来电界面：系统电话与微信语音/视频通话识别、双轨与混合录音、通话记录与波形、静音检测、录音详情、标签收藏、备份恢复、完整性体检与修复中心。注入式实现，不改系统本体；设置入口在「设置 → yAnG 的来电录音」。2.9.20 已真正编译出可执行文件（旧版包里只有源码，所以装了没反应），修掉 18 类编译/私有 API 问题，依赖放宽为 firmware (>= 15.0)，隐根与无根通用，二进制已重签。
-Filename: https://aka.doubaocdn.com/s/mm44bz8VPl
-Size: 382978
-MD5sum: 33cd192121622e9b1a815891b25c766b
-SHA1: c85cbb453661070aa145dc54502d626a2c37710e
-SHA256: c1e2e8b9a577438ecd61a6e0a0c3104aa1d64ff00141a3716de938344cbb5fa4
+Installed-Size: 2726
+Description: 彩虹渐变跑马灯来电界面：系统电话与微信语音/视频通话识别、双轨与混合录音、通话记录与波形、静音检测、录音详情、标签收藏、备份恢复、完整性体检与修复中心。注入式实现，不改系统本体；设置入口在「设置 → yAnG 的来电录音」。2.9.21 新增「注销生效」开关：可设修改后自动注销生效，也可点「立即注销生效」；2.9.20 已真正编译出可执行文件（旧包里只有源码，所以装了没反应），修掉 18 类编译与私有 API 问题，依赖放宽为 firmware (>= 15.0)，隐根与无根通用，二进制已重签。
+Filename: https://aka.doubaocdn.com/s/pOpUHUT8LP
+Size: 385236
+MD5sum: 7ad0d0ae85cf317ac4a2550912e699e4
+SHA1: 07a8da9e930d525e3efd6981ea6620cc048b46e3
+SHA256: 0552248ae704933720779212f7843a5996a0832fcf748402ae740dd45eb6c69d
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 2.9.20
+Version: 2.9.21
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 2724
-Description: 彩虹渐变跑马灯来电界面：系统电话与微信语音/视频通话识别、双轨与混合录音、通话记录与波形、静音检测、录音详情、标签收藏、备份恢复、完整性体检与修复中心。注入式实现，不改系统本体；设置入口在「设置 → yAnG 的来电录音」。2.9.20 已真正编译出可执行文件（旧版包里只有源码，所以装了没反应），修掉 18 类编译/私有 API 问题，依赖放宽为 firmware (>= 15.0)，隐根与无根通用，二进制已重签。
-Filename: https://aka.doubaocdn.com/s/1CvXWkjUuQ
-Size: 382966
-MD5sum: 5f4ac9d91ca58fa0aa397fd5cf1424fd
-SHA1: 9a011318d02d02cba5cbd506118af16d32948a96
-SHA256: cfa4cc8522098c1b69a409046ee04ccd7531c408d532acf71bf9735f5a20007f
+Installed-Size: 2726
+Description: 彩虹渐变跑马灯来电界面：系统电话与微信语音/视频通话识别、双轨与混合录音、通话记录与波形、静音检测、录音详情、标签收藏、备份恢复、完整性体检与修复中心。注入式实现，不改系统本体；设置入口在「设置 → yAnG 的来电录音」。2.9.21 新增「注销生效」开关：可设修改后自动注销生效，也可点「立即注销生效」；2.9.20 已真正编译出可执行文件（旧包里只有源码，所以装了没反应），修掉 18 类编译与私有 API 问题，依赖放宽为 firmware (>= 15.0)，隐根与无根通用，二进制已重签。
+Filename: https://aka.doubaocdn.com/s/FFdyU10xwL
+Size: 385278
+MD5sum: eaa89adba4a0e38618767607ac86174c
+SHA1: 5c8c66f4d1c567ccc5ea3a7bea7e9b76ddf7f9b7
+SHA256: dedfad3b31cfd4e9077ddbd8a8d5e71cc0940c530a72c73eab6f3cc595628d94
 
 Package: com.yang.wcrisland
 Name: 微信灵动岛（头像通知）
