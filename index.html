@@ -68,6 +68,17 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
+        <b>yAnG 的来电录音 <small>v2.9.20</small></b>
+        <small>彩虹渐变跑马灯来电界面：系统电话与微信语音/视频通话都能识别，双轨 + 混合录音、通话记录与波形、静音检测、录音详情、标签收藏、备份恢复、完整性体检和修复中心。注入式实现，不改系统本体，设置入口在「设置 → yAnG 的来电录音」。<br />
+        <b>2.9.20 说清楚为什么以前装了没反应</b>：旧包 2.9.19 里根本没有可执行文件——解开只有 .m/.h 源码和 plist，没有 <code>RainbowCall.dylib</code>，也没有设置面板二进制，装的是一份源码而不是插件。本版已真正编译并打进包：<code>/var/jb/usr/lib/TweakInject</code> 与 <code>/var/jb/Library/MobileSubstrate/DynamicLibraries</code> 双路投放 dylib，设置面板放 <code>/var/jb/Library/PreferenceBundles</code>。<br />
+        <b>同时修掉 18 类硬伤</b>：缺失的类实现、点语法误用、私有 API（GCM / durationWithError / kUTTypeMovie）、AVPlayerLayer 被当视图加约束、minizip 缺库等，全部改成公开 API 可编译可运行；备份加密改为 AES-256-CBC。<b>依赖放宽为 <code>firmware (&gt;= 15.0)</code></b>，不再因为源里写 mobilesubstrate 而在 ellekit 设备上安装失败；postinst 预建录音目录、写安装自检 <code>rainbowcall-install.txt</code>，注销放后台等 dpkg 退出再执行，不会打断安装；二进制已用 ldid 重签。<br />
+        <b>包名</b>：<code>com.yang.rainbowcall</code>（隐根用 <code>iphoneos-arm64e</code>，无根用 <code>iphoneos-arm64</code>，Sileo 自动挑）</small><br />
+        <small><a href="debs/com.yang.rainbowcall_2.9.20_iphoneos-arm64e.deb">隐根 deb（arm64e）</a> · <a href="debs/com.yang.rainbowcall_2.9.20_iphoneos-arm64.deb">无根 deb</a></small>
+      </div>
+    </div>
+    <div class="pkg">
+      <div class="dot"></div>
+      <div>
         <b>WCRefine <small>v2.2-2beta4</small></b>
         <small>微信优化的重制版，上百种功能优化你的微信（无根 / rootless，作者 热心网友 / 君临）</small><br />
         <small><a href="debs/com.qimiao.WCRefine_2.2-2beta4_iphoneos-arm64.deb">直接下载 deb</a></small>
