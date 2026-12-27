@@ -348,33 +348,33 @@ SHA256: 26125f10614b10041b39b7c6009dc313ffe7b9be7e00aebf7bd2416836f1d461
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 3.7.7
+Version: 3.8.2
 Architecture: iphoneos-arm
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 7315
-Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音；桌面另有「yAnG来电助手」。3.7.7：设置面板与桌面 App 的「注销生效」按钮改成本机真注销（向 SpringBoard 内注入的 tweak 发 Darwin 通知，由其结束自身进程，launchd 自动拉起；无 root 也生效），并保留 sbreload / killall 兜底；沿用 3.7.6 的源码重编、双架构、minos 14.0 与 iOS 14 颜色 API 崩溃修复。
-Filename: https://aka.doubaocdn.com/s/C0HIM0JbZb
-Size: 626864
-MD5sum: 8ef239376a84cd811deeb79d4920a157
-SHA1: 1b914c559bd70c76bc388cdf98a211f268c2fa52
-SHA256: e9ad6f3734a7a051f3ee7c890aab950c7e406dfafd5aaaed77fb7c87505ea93e
+Installed-Size: 7318
+Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音（内有「注销生效」）；桌面另有「yAnG来电助手」。3.8.2：安装诊断改为按真实安装根解析（支持 roothide 的 .jbroot-xxx，不再把装好的包误报成全部缺失），新增 dpkg -L 清单、注入心跳与录音目录实测；postinst 加安装根自愈，自动纠正隐根下 <jbroot>/var/jb 路径错位、补齐 TweakInject 与 DynamicLibraries 双路，并全程容错避免停在半配置状态。
+Filename: https://aka.doubaocdn.com/s/gSn6df9ZZw
+Size: 629636
+MD5sum: f60b09f1f17ada8fe64ae8163dcffbde
+SHA1: 46ec62af48ed95f109a566d248cd73c4d9fd8947
+SHA256: e1bdbb55513ce97c417027a300e2d29922c85ad0efa60a1839587c4c6345dc6f
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 3.7.7
+Version: 3.8.2
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 7315
-Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音；桌面另有「yAnG来电助手」。3.7.7：设置面板与桌面 App 的「注销生效」按钮改成本机真注销（向 SpringBoard 内注入的 tweak 发 Darwin 通知，由其结束自身进程，launchd 自动拉起；无 root 也生效），并保留 sbreload / killall 兜底；沿用 3.7.6 的源码重编、双架构、minos 14.0 与 iOS 14 颜色 API 崩溃修复。
-Filename: https://aka.doubaocdn.com/s/6n88x2W34M
-Size: 629056
-MD5sum: 1b417ca92f31723c8253f8bab4fc02ac
-SHA1: c47bd1c1bbae5d6c43b6f2eadd9bce107fa1f3b8
-SHA256: 6deb4fff3f8a500f72ff21d9a58bb9f1e405522b08fd9b7f0d511a3c06ee0c1f
+Installed-Size: 7318
+Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音（内有「注销生效」）；桌面另有「yAnG来电助手」。3.8.2：安装诊断改为按真实安装根解析（支持 roothide 的 .jbroot-xxx，不再把装好的包误报成全部缺失），新增 dpkg -L 清单、注入心跳与录音目录实测；postinst 加安装根自愈，自动纠正隐根下 <jbroot>/var/jb 路径错位、补齐 TweakInject 与 DynamicLibraries 双路，并全程容错避免停在半配置状态。
+Filename: https://aka.doubaocdn.com/s/K4YwSggkuY
+Size: 630128
+MD5sum: d100fdbb6fa2a3381c3d219fe7c2d914
+SHA1: 239538b246ad930c6cfb5a054a441afc2ab01b23
+SHA256: 26f31c34009c325285d177cd28f2c8aab1af91d17665a3f034e797690d68cc06
 
 Package: com.yang.wcrisland
 Name: 微信灵动岛（头像通知）

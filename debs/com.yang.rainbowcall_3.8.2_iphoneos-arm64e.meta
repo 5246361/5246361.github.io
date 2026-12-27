@@ -1,0 +1,12 @@
+{
+  "Package": "com.yang.rainbowcall",
+  "Name": "yAnG 的来电录音",
+  "Version": "3.8.2",
+  "Architecture": "iphoneos-arm64e",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Installed-Size": 7318,
+  "Description": "彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音（内有「注销生效」）；桌面另有「yAnG来电助手」。3.8.2：安装诊断改为按真实安装根解析（支持 roothide 的 .jbroot-xxx，不再把装好的包误报成全部缺失），新增 dpkg -L 清单、注入心跳与录音目录实测；postinst 加安装根自愈，自动纠正隐根下 <jbroot>/var/jb 路径错位、补齐 TweakInject 与 DynamicLibraries 双路，并全程容错避免停在半配置状态。",
+  "Filename": "https://aka.doubaocdn.com/s/K4YwSggkuY"
+}
