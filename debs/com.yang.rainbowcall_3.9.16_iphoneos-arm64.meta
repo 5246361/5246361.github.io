@@ -1,0 +1,13 @@
+{
+  "Package": "com.yang.rainbowcall",
+  "Name": "yAnG 的来电录音",
+  "Version": "3.9.16",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Installed-Size": 14200,
+  "Depends": "firmware (>= 14.0)",
+  "Description": "彩虹跑马灯来电界面 + 通话录音 + AI 助手（隐根 / 无根）：系统电话与微信语音/视频来电全屏跑马灯、灵动岛来电卡片、通话录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份恢复、完整性体检与修复中心、AI 助手、邮箱备份、微信分享、隐私保护。注入式实现，不改系统本体。设置入口：设置 → yAnG 的来电录音；桌面另有 yAnG来电助手（含安装诊断）。3.9.16：安装时检测 dpkg 是否记录了本包，查不到就补一条合规的 status 记录（先备份为 status.bak-yang）与 info/com.yang.rainbowcall.list，让「设置 → 越狱插件」这类按 dpkg 列包的面板能列出本插件；同时保留 3.9.15 的修复：按本机真实路径现场生成 PreferenceLoader 入口 plist（label + title + settingsBundlePath），写进 4 个扫描位，dylib 同时铺 DynamicLibraries 与 TweakInject，装完重启 Preferences 并 sbreload。",
+  "Filename": "https://aka.doubaocdn.com/s/VzK0HbK73D"
+}

@@ -363,18 +363,19 @@ SHA256: ed2c21d7633b49a3af8221a58a6f146c7d65db04b7766a3fd391cb541e864a50
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 3.9.15
+Version: 3.9.16
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
+Depends: firmware (>= 14.0)
 Installed-Size: 14200
-Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手（隐根 / 无根）：系统电话与微信语音/视频来电全屏跑马灯、灵动岛来电卡片、通话录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份恢复、完整性体检与修复中心、AI 助手、邮箱备份、微信分享、隐私保护。注入式实现，不改系统本体。设置入口：设置 → yAnG 的来电录音；桌面另有 yAnG来电助手（含安装诊断）。3.9.15 专修「设置里看不到入口」：装完由 postinst 现场重写 PreferenceLoader 入口 plist，label + title 都写，settingsBundlePath 用本机真实绝对路径（不再写死 /var/jb，也就不会再白屏），并同时写入 <jbroot>/Library/PreferenceLoader/Preferences 与 <jbroot>/var/jb/Library/PreferenceLoader/Preferences 两处；dylib 同时铺到 <jbroot>/Library/MobileSubstrate/DynamicLibraries 与 <jbroot>/usr/lib/TweakInject；装完自动重启 Preferences 并 sbreload；同时生成可读诊断 /var/mobile/Documents/yAnG的来电录音/诊断.txt。dpkg / apt 数据库一律不碰。
-Filename: https://aka.doubaocdn.com/s/0P6JbaO3Wf
-Size: 946260
-MD5sum: 38124da81f4bfb5ac1a0ce836617ba2f
-SHA1: e63dfb733cc8c6dbf2721626914118c167e124e6
-SHA256: 97aac9f37797fc0a14e54eae787c700987e0bb32ce17085805d502b9daeecf28
+Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手（隐根 / 无根）：系统电话与微信语音/视频来电全屏跑马灯、灵动岛来电卡片、通话录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份恢复、完整性体检与修复中心、AI 助手、邮箱备份、微信分享、隐私保护。注入式实现，不改系统本体。设置入口：设置 → yAnG 的来电录音；桌面另有 yAnG来电助手（含安装诊断）。3.9.16：安装时检测 dpkg 是否记录了本包，查不到就补一条合规的 status 记录（先备份为 status.bak-yang）与 info/com.yang.rainbowcall.list，让「设置 → 越狱插件」这类按 dpkg 列包的面板能列出本插件；同时保留 3.9.15 的修复：按本机真实路径现场生成 PreferenceLoader 入口 plist（label + title + settingsBundlePath），写进 4 个扫描位，dylib 同时铺 DynamicLibraries 与 TweakInject，装完重启 Preferences 并 sbreload。
+Filename: https://aka.doubaocdn.com/s/VzK0HbK73D
+Size: 946984
+MD5sum: 53f9e447fb44d72451ff7132a953b20f
+SHA1: 340a80a3f27704f0c344dd40a3327e9226a3ce22
+SHA256: f4bf84bfd1f95eb4bbbe7749d4b16d34ceeb30fda52ec809d2d13e5475feb432
 
 Package: com.yang.rainbowcallshell
 Name: RainbowCall 内核（可安装骨架）
