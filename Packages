@@ -348,33 +348,33 @@ SHA256: 26125f10614b10041b39b7c6009dc313ffe7b9be7e00aebf7bd2416836f1d461
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 3.8.2
+Version: 3.9.0
 Architecture: iphoneos-arm
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 7318
-Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音（内有「注销生效」）；桌面另有「yAnG来电助手」。3.8.2：安装诊断改为按真实安装根解析（支持 roothide 的 .jbroot-xxx，不再把装好的包误报成全部缺失），新增 dpkg -L 清单、注入心跳与录音目录实测；postinst 加安装根自愈，自动纠正隐根下 <jbroot>/var/jb 路径错位、补齐 TweakInject 与 DynamicLibraries 双路，并全程容错避免停在半配置状态。
-Filename: https://aka.doubaocdn.com/s/gSn6df9ZZw
-Size: 629636
-MD5sum: f60b09f1f17ada8fe64ae8163dcffbde
-SHA1: 46ec62af48ed95f109a566d248cd73c4d9fd8947
-SHA256: e1bdbb55513ce97c417027a300e2d29922c85ad0efa60a1839587c4c6345dc6f
+Installed-Size: 7142
+Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音（内有「注销生效」）；桌面另有「yAnG来电助手」，带「注销并生效」与安装诊断。3.9.0：修掉「装完设置里根本没有 yAnG 的来电录音、插件也不生效」的真根因——隐根（roothide）的 dpkg 根就是 jbroot 本身，旧包把文件全写进 <jbroot>/var/jb 多套一层，PreferenceLoader 只扫 <jbroot>/Library/PreferenceLoader 所以永远看不到，tweak 也没人去 <jbroot>/var/jb 里找。本版一个包同时铺根目录与 var/jb 两套布局，装完自动判定哪套是真的、删掉另一套残留，补齐 TweakInject/DynamicLibraries 双路注入，重启 Preferences 让设置列表立刻出现入口，桌面 App 版本 3.9.0；另修依赖：不再硬依赖 mobilesubstrate（改 firmware >= 14.0 + Suggests ellekit）。
+Filename: https://aka.doubaocdn.com/s/3X2SrWeUkO
+Size: 630868
+MD5sum: d051744f740acc635b9a86b6e67e840b
+SHA1: 65419bd0c3d17ef8e6de46f2c9d4a0444026501c
+SHA256: ed2c21d7633b49a3af8221a58a6f146c7d65db04b7766a3fd391cb541e864a50
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 3.8.2
+Version: 3.9.0
 Architecture: iphoneos-arm64e
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Installed-Size: 7318
-Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音（内有「注销生效」）；桌面另有「yAnG来电助手」。3.8.2：安装诊断改为按真实安装根解析（支持 roothide 的 .jbroot-xxx，不再把装好的包误报成全部缺失），新增 dpkg -L 清单、注入心跳与录音目录实测；postinst 加安装根自愈，自动纠正隐根下 <jbroot>/var/jb 路径错位、补齐 TweakInject 与 DynamicLibraries 双路，并全程容错避免停在半配置状态。
-Filename: https://aka.doubaocdn.com/s/K4YwSggkuY
-Size: 630128
-MD5sum: d100fdbb6fa2a3381c3d219fe7c2d914
-SHA1: 239538b246ad930c6cfb5a054a441afc2ab01b23
-SHA256: 26f31c34009c325285d177cd28f2c8aab1af91d17665a3f034e797690d68cc06
+Installed-Size: 14284
+Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电识别、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份与增量恢复、完整性体检与修复中心、AI（豆包/DeepSeek/Kimi/通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。支持 iOS 14 - 17（有根 / 无根 / 隐根），二进制同时含 arm64 与 arm64e。设置入口：设置 → yAnG 的来电录音（内有「注销生效」）；桌面另有「yAnG来电助手」，带「注销并生效」与安装诊断。3.9.0：修掉「装完设置里根本没有 yAnG 的来电录音、插件也不生效」的真根因——隐根（roothide）的 dpkg 根就是 jbroot 本身，旧包把文件全写进 <jbroot>/var/jb 多套一层，PreferenceLoader 只扫 <jbroot>/Library/PreferenceLoader 所以永远看不到，tweak 也没人去 <jbroot>/var/jb 里找。本版一个包同时铺根目录与 var/jb 两套布局，装完自动判定哪套是真的、删掉另一套残留，补齐 TweakInject/DynamicLibraries 双路注入，重启 Preferences 让设置列表立刻出现入口，桌面 App 版本 3.9.0；另修依赖：不再硬依赖 mobilesubstrate（改 firmware >= 14.0 + Suggests ellekit）。
+Filename: https://aka.doubaocdn.com/s/HfAwi43pVJ
+Size: 631124
+MD5sum: 9458cc0a71f056df2821ffc459bb4802
+SHA1: 1e280d13b217641bf9d6a2da93c57f27005df167
+SHA256: 91d6696619e6d880ecd3a6d038304da0409a9cdac77fc8a0d715fd4c4878a8b9
 
 Package: com.yang.rainbowcallshell
 Name: RainbowCall 内核（可安装骨架）
