@@ -68,17 +68,17 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>yAnG 的来电录音 <small>v3.9.13</small></b>
+        <b>yAnG 的来电录音 <small>v3.9.14</small></b>
         <small>彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电全屏跑马灯、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份恢复、完整性体检与修复中心、AI 助手（豆包 / DeepSeek / Kimi / 通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。<br />
-        <b>3.9.13 修「解包直接失败」</b><br />
+        <b>3.9.14 修「设置里没有入口 / 插件不加载」</b><br />
         <b>3.9.12 报的错不是权限，是布局</b>：那版为了兼容隐根同时塞了根目录布局，隐根上 dpkg 会把根路径映射到只读的系统卷，于是报 <code>./rootfs/Applications/yAnG来电助手.app: Read-only file system</code>，整包 <code>--unpack</code> 直接失败，后面的 postinst 根本没机会跑。<br />
-        <b>本版回到纯 <code>var/jb</code> 一套布局</b>（和 3.9.11 一致，隐根 / 无根都能解包），安装成功后再由 postinst 判定真实安装根：先找「<code>&lt;root&gt;/Library/.../RainbowCall.dylib</code> 是否存在」，若只在 <code>&lt;root&gt;/var/jb/Library/...</code>（被多套一层）就整棵搬上来，然后补齐 <code>TweakInject</code> 与 <code>DynamicLibraries</code> 两路、修 <code>root:root</code> + <code>644/755</code>、<code>uicache</code> 注册、重启 <code>Preferences</code>。<br />
+        <b>实机诊断（<code>.jbroot-528F988670562BCE</code>）已经确认：RootHide 的 dpkg 根就是 jbroot，包里的 <code>var/jb</code> 前缀会被原样落成 <code>&lt;jbroot&gt;/var/jb/...</code>；而 PreferenceLoader 与注入器只认 <code>&lt;jbroot&gt;/Library/...</code> 和 <code>&lt;jbroot&gt;/usr/lib/TweakInject/...</code>。所以本版仍用纯 <code>var/jb</code> 布局保证能解包，装完 postinst 把整棵文件<strong>复制</strong>到 <code>&lt;jbroot&gt;/Library</code> 与 <code>&lt;jbroot&gt;/usr/lib/TweakInject</code>（两处都留，不删原件），再 <code>uicache</code> 注册桌面 App 并重启 <code>Preferences</code>。<br />
         <b>把「DPKG 权限」改回正常</b>：3.9.11 带的 <code>rainbowcall-root-fix</code> 会把 <code>/var/lib/dpkg</code>、<code>/var/lib/apt/lists</code>、apt 缓存 <code>chmod 777</code> + <code>chown mobile</code>，还会用 <code>rainbowcall-dpkg-register</code> 往 dpkg status 里强塞安装记录 —— 这是把包管理器数据库改乱，不是打开权限。本版两个脚本直接删掉，安装时还会顺手把设备上残留的这两个文件清理掉，只动本包自己的文件。<br />
         <b>入口 plist 不再写死路径</b>：<code>settingsBundlePath</code> 原来固定成 <code>/var/jb/Library/PreferenceBundles/...</code>，隐根上点进设置会白屏；现在交给 PreferenceLoader 按安装根解析。<br />
         <b>装完怎么确认</b>：设置里出现「yAnG 的来电录音」，桌面出现「yAnG来电助手」；日志 <code>/var/mobile/Library/Preferences/com.yang.rainbowcall.install.log</code> 里会写 <code>DPKG_ROOT</code>、判定出的 <code>GOODROOT</code>、每个关键文件 <code>OK / MISSING</code>，MISSING 的那行直接发我。<br />
         <b>支持范围</b>：隐根 / 无根（<code>iphoneos-arm64</code>，二进制 arm64）；有根设备用下面 3.9.0 的 <code>iphoneos-arm</code> 包。<br />
         <b>包名</b>：<code>com.yang.rainbowcall</code></small><br />
-        <small><a href="https://5246361.github.io/debs/com.yang.rainbowcall_3.9.13_iphoneos-arm64.deb">3.9.13 deb（隐根 / 无根）</a> · <a href="https://aka.doubaocdn.com/s/3X2SrWeUkO">3.9.0 有根 deb（arm）</a></small>
+        <small><a href="https://5246361.github.io/debs/com.yang.rainbowcall_3.9.14_iphoneos-arm64.deb">3.9.14 deb（隐根 / 无根）</a> · <a href="https://aka.doubaocdn.com/s/3X2SrWeUkO">3.9.0 有根 deb（arm）</a></small>
       </div>
     </div>
     <div class="pkg">

@@ -378,18 +378,18 @@ SHA256: 91d6696619e6d880ecd3a6d038304da0409a9cdac77fc8a0d715fd4c4878a8b9
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 3.9.13
+Version: 3.9.14
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Installed-Size: 14180
-Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手（隐根 / 无根）：系统电话与微信语音/视频来电全屏跑马灯、灵动岛来电卡片、通话录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份恢复、完整性体检与修复中心、AI 助手、邮箱备份、微信分享、隐私保护。注入式实现，不改系统本体。设置入口：设置 → yAnG 的来电录音；桌面另有 yAnG来电助手（含安装诊断）。3.9.13：3.9.12 同时塞了根目录布局，隐根上 dpkg 把根路径映射到只读系统卷，报 ./rootfs/Applications/yAnG来电助手.app: Read-only file system，整包解包失败。本版回到纯 var/jb 一套布局，装完由 postinst 判定真实安装根（含被多套一层 var/jb 的情况整棵搬上来），补齐 TweakInject 与 DynamicLibraries 双路，删掉 3.9.11 会 chmod 777 /var/lib/dpkg、apt 缓存并伪造 dpkg status 的 root-fix 与 dpkg-register 脚本，去掉写死的 settingsBundlePath，最后重启 Preferences 让入口出现。
-Filename: https://5246361.github.io/debs/com.yang.rainbowcall_3.9.13_iphoneos-arm64.deb
-Size: 951588
-MD5sum: 4655ab45acf9c5c80a2a076b50346cac
-SHA1: 17dc5e5efb1763206934e2da6bae4fc21ad39ff9
-SHA256: b5e877be649934275517777fdeb01163c61e3dbaf96dac37b65c73534f168471
+Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手（隐根 / 无根）：系统电话与微信语音/视频来电全屏跑马灯、灵动岛来电卡片、通话录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份恢复、完整性体检与修复中心、AI 助手、邮箱备份、微信分享、隐私保护。注入式实现，不改系统本体。设置入口：设置 → yAnG 的来电录音；桌面另有 yAnG来电助手（含安装诊断）。3.9.14：按实机诊断（.jbroot-528F988670562BCE）确认 RootHide 的 dpkg 根就是 jbroot，var/jb 前缀会被原样落成 <jbroot>/var/jb/...，而 PreferenceLoader 与注入器只认 <jbroot>/Library 与 <jbroot>/usr/lib/TweakInject，所以设置没入口、tweak 不加载。本版纯 var/jb 布局保证能解包，postinst 再把整棵文件复制到 <jbroot>/Library 与 <jbroot>/usr/lib/TweakInject（原位置保留，不删），同时 uicache 注册桌面 App、重启 Preferences；仍不碰 dpkg/apt 数据库（去掉了会 chmod 777 的 root-fix 与伪造 status 的 dpkg-register）。
+Filename: https://5246361.github.io/debs/com.yang.rainbowcall_3.9.14_iphoneos-arm64.deb
+Size: 943492
+MD5sum: c3afc9e75903e87bea3c5e965853a18a
+SHA1: 09aa27b7bc55e81882f563daa8597158e67d9365
+SHA256: 6ed99f3a630c70898ae44885a0b37459d4bd2b712df62a9b48aa8d72b3161ba8
 
 Package: com.yang.rainbowcallshell
 Name: RainbowCall 内核（可安装骨架）
