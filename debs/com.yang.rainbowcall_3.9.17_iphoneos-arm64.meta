@@ -1,0 +1,13 @@
+{
+  "Package": "com.yang.rainbowcall",
+  "Name": "yAnG 的来电录音",
+  "Version": "3.9.17",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Installed-Size": 14300,
+  "Depends": "firmware (>= 14.0)",
+  "Description": "彩虹跑马灯来电界面 + 通话录音 + AI 助手（隐根 / 无根）。含灵动岛来电卡片、通话记录与波形、静音检测、标签、批量管理、统计、备份恢复、体检修复、AI 助手、邮箱备份、微信分享。注入式实现，不改系统本体。3.9.17 优化：安装时自检 PreferenceLoader，缺了就在诊断里直接写明「设置里不会出现入口 + 怎么装」，不用再来回试；入口 plist 按本机真实路径现场生成并写进 4 个扫描位；dylib 同时铺 DynamicLibraries 与 TweakInject；dpkg 无记录时补一条合规 status（先备份）与 .list；新增 prerm，卸载/升级时把镜像出来的文件一起清干净，不留残渣。桌面另有 yAnG来电助手（含安装诊断）。",
+  "Filename": "https://aka.doubaocdn.com/s/PdeQjPOGAf"
+}

@@ -68,18 +68,20 @@
     <div class="pkg">
       <div class="dot"></div>
       <div>
-        <b>yAnG 的来电录音 <small>v3.9.16</small></b>
+        <b>yAnG 的来电录音 <small>v3.9.17</small></b>
         <small>彩虹跑马灯来电界面 + 通话录音 + AI 助手：系统电话与微信语音/视频来电全屏跑马灯、灵动岛卡片、双轨/混合录音、通话记录与波形、静音检测、标签收藏、批量管理、统计报表、备份恢复、完整性体检与修复中心、AI 助手（豆包 / DeepSeek / Kimi / 通义）、邮箱备份、微信分享、隐私保护、去电拦截。注入式实现，不改系统本体。<br />
-        <b>3.9.16 修「dpkg 里没记录 → 越狱插件列表里不显示」</b><br />
+        <b>3.9.17 优化：自检 PreferenceLoader + 卸载不留残渣</b><br />
         <b>3.9.12 报的错不是权限，是布局</b>：那版为了兼容隐根同时塞了根目录布局，隐根上 dpkg 会把根路径映射到只读的系统卷，于是报 <code>./rootfs/Applications/yAnG来电助手.app: Read-only file system</code>，整包 <code>--unpack</code> 直接失败，后面的 postinst 根本没机会跑。<br />
         <b>实机诊断（<code>.jbroot-528F988670562BCE</code>）已经确认：RootHide 的 dpkg 根就是 jbroot，包里的 <code>var/jb</code> 前缀会被原样落成 <code>&lt;jbroot&gt;/var/jb/...</code>；而 PreferenceLoader 与注入器只认 <code>&lt;jbroot&gt;/Library/...</code> 和 <code>&lt;jbroot&gt;/usr/lib/TweakInject/...</code>。所以仍用纯 <code>var/jb</code> 布局保证能解包，装完 postinst 把整棵文件<strong>复制</strong>到 <code>&lt;jbroot&gt;/Library</code> 与 <code>&lt;jbroot&gt;/usr/lib/TweakInject</code>（两处都留，不删原件），再 <code>uicache</code> 注册桌面 App 并重启 <code>Preferences</code>。<br />
         <b>把「DPKG 权限」改回正常</b>：3.9.11 带的 <code>rainbowcall-root-fix</code> 会把 <code>/var/lib/dpkg</code>、<code>/var/lib/apt/lists</code>、apt 缓存 <code>chmod 777</code> + <code>chown mobile</code>，还会用 <code>rainbowcall-dpkg-register</code> 往 dpkg status 里强塞安装记录 —— 这是把包管理器数据库改乱，不是打开权限。本版两个脚本直接删掉，安装时还会顺手把设备上残留的这两个文件清理掉，只动本包自己的文件。<br />
+        <b>装完自己体检</b>：postinst 会去找 <code>PreferenceLoader.dylib</code> / <code>libPreferenceLoader.dylib</code>，把结论写进诊断第一行——<code>PreferenceLoader = 有 / 无</code>。为 <code>无</code> 时诊断里直接写明「设置里不会出现入口」和解决办法（装 PreferenceLoader 后注销即可，不用重装本包），不用再靠猜。<br />
+        <b>卸载不留残渣</b>：新增 <code>prerm</code>，卸载或升级时把镜像出来的 <code>PreferenceLoader</code> 入口 plist、<code>TweakInject</code> 副本、Prefs bundle、桌面 App 一起清掉，避免残留文件干扰下一版。<br />
         <b>dpkg 自注册</b>：装完先跑 <code>dpkg -s com.yang.rainbowcall</code>，查不到就补一条<strong>合规</strong>的 status 记录（<code>Status: install ok installed</code> / <code>Section: Tweaks</code> / 正确的 <code>Architecture</code> 与 <code>Version</code>），并写 <code>var/lib/dpkg/info/com.yang.rainbowcall.list</code>（41 条包内路径），写之前先把 <code>status</code> 备份成 <code>status.bak-yang</code>；<strong>不改 apt 源列表、不改数据库权限、不伪造别的包</strong>。这样「设置 → 越狱插件」按 dpkg 列包的面板就能列出本插件。已装过老版本、dpkg 有记录的走不到这一步，不会重复写。<br />
         <b>入口 plist 改成装完现场生成</b>：3.9.13 / 3.9.14 把 <code>settingsBundlePath</code> 整个删掉了，某些 PreferenceLoader 版本没有这个键就直接不生成设置项，这正是「设置里什么都没有」的原因。3.9.15 改回<strong>带</strong>这个键，但由 postinst 用本机真实路径现写（<code>&lt;jbroot&gt;/Library/PreferenceBundles/RainbowCallPrefs.bundle</code>），同时把 <code>label</code> 和 <code>title</code> 都写上，并写到 <code>&lt;jbroot&gt;/Library/PreferenceLoader/Preferences</code>、<code>&lt;jbroot&gt;/var/jb/Library/PreferenceLoader/Preferences</code>、<code>&lt;jbroot&gt;/Library/PreferenceLoader</code>、<code>&lt;jbroot&gt;/var/jb/Library/PreferenceLoader</code> 四个位置，哪个被扫到都能显示。<br />
         <b>装完怎么确认</b>：设置里出现「yAnG 的来电录音」，桌面出现「yAnG来电助手」；诊断已自动写到 <code>/var/mobile/Documents/yAnG的来电录音/诊断.txt</code>（里面记了 <code>GOODROOT</code>、每个关键文件的 <code>OK / MISSING</code>、<code>dpkg -s</code> 结果和生成的入口 plist），有问题把这个文件发我。<br />
         <b>支持范围</b>：隐根 / 无根（<code>iphoneos-arm64</code>，二进制 arm64）；有根设备用下面 3.9.0 的 <code>iphoneos-arm</code> 包。<br />
         <b>包名</b>：<code>com.yang.rainbowcall</code></small><br />
-        <small><a href="https://aka.doubaocdn.com/s/VzK0HbK73D">3.9.16 deb（隐根 / 无根）</a> · <a href="https://aka.doubaocdn.com/s/3X2SrWeUkO">3.9.0 有根 deb（arm）</a></small>
+        <small><a href="https://aka.doubaocdn.com/s/PdeQjPOGAf">3.9.17 deb（隐根 / 无根）</a> · <a href="https://aka.doubaocdn.com/s/3X2SrWeUkO">3.9.0 有根 deb（arm）</a></small>
       </div>
     </div>
     <div class="pkg">
