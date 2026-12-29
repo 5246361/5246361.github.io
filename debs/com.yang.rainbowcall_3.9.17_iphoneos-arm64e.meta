@@ -1,0 +1,13 @@
+{
+  "Package": "com.yang.rainbowcall",
+  "Name": "yAnG 的来电录音",
+  "Version": "3.9.17",
+  "Architecture": "iphoneos-arm64e",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "Tweaks",
+  "Installed-Size": 14300,
+  "Depends": "firmware (>= 14.0)",
+  "Description": "彩虹跑马灯来电界面 + 通话录音 + AI 助手（隐根 / 无根，iphoneos-arm64e 包）。内容与 3.9.17 arm64 版完全一致，仅 control 架构标记不同，供 dpkg 架构为 iphoneos-arm64e 的设备直接安装、不需要 Sileo 转换。含 PreferenceLoader 自检、入口 plist 现场生成、dpkg 自注册、干净 prerm 卸载。",
+  "Filename": "https://aka.doubaocdn.com/s/1qZvUDEp86"
+}
