@@ -210,6 +210,38 @@ MD5sum: a5d0048da425887985279547d46e4c83
 SHA1: b4e3ddfa442d53a290c77d991421237c4b9a628b
 SHA256: 41b1a2b219aa94f88e0a0376f84cac1a7357afea776a7793e06660e9bb484cf8
 
+Package: com.yang.dirplus
+Name: 光圈增强（视频素材 + 音乐隐藏）
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: 灵动岛
+Depends: firmware (>= 14.0)
+Installed-Size: 200
+Description: 给 DynamicIslandRing 灵动岛光圈补两项能力。自定义视频素材：把 mp4/mov 放进 /var/mobile/Documents/灵动岛光圈素材/，设置里选中即用，自动裁切填满胶囊并循环播放，宽高/位置/不透明度可调，不挡触摸。播放音乐时自动隐藏：检测任意播放中的音频，播放时隐藏视频环并可同时关掉原光圈，暂停后自动恢复，延迟可调、状态自愈，不需要注销。
+Filename: https://aka.doubaocdn.com/s/VWjH2Fiqzs
+Size: 17304
+MD5sum: f332a13c8a407a1fd8880724ae4bd322
+SHA1: 1e73ca9ac46f24a103088e92d655583d096b923b
+SHA256: 6d49417a3a6f3619df1eb74cc9317a4afdc4b14a7f9fd1906cb98203c88854a0
+
+Package: com.yang.dirplus
+Name: 光圈增强（视频素材 + 音乐隐藏）
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: yAnG
+Author: yAnG
+Section: 灵动岛
+Depends: firmware (>= 14.0)
+Installed-Size: 200
+Description: 给 DynamicIslandRing 灵动岛光圈补两项能力。自定义视频素材：把 mp4/mov 放进 /var/mobile/Documents/灵动岛光圈素材/，设置里选中即用，自动裁切填满胶囊并循环播放，宽高/位置/不透明度可调，不挡触摸。播放音乐时自动隐藏：检测任意播放中的音频，播放时隐藏视频环并可同时关掉原光圈，暂停后自动恢复，延迟可调、状态自愈，不需要注销。
+Filename: https://aka.doubaocdn.com/s/DHBoEzpXwQ
+Size: 17304
+MD5sum: d1449b1b0f517df7ad50f4119ddf7b19
+SHA1: 763cf3960f4d57eb9a27a1bc495be9caf3288b80
+SHA256: a515d83a4e9e529f7c9d30bb560581ced1589290576657b9ed76c3364551d4aa
+
 Package: com.yang.islanart
 Name: 灵动岛主题（无根 rootless）
 Version: 5.0.0

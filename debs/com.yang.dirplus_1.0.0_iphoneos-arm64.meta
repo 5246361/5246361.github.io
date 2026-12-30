@@ -1,0 +1,13 @@
+{
+  "Package": "com.yang.dirplus",
+  "Name": "光圈增强（视频素材 + 音乐隐藏）",
+  "Version": "1.0.0",
+  "Architecture": "iphoneos-arm64",
+  "Maintainer": "yAnG",
+  "Author": "yAnG",
+  "Section": "灵动岛",
+  "Installed-Size": 200,
+  "Depends": "firmware (>= 14.0)",
+  "Description": "给 DynamicIslandRing 灵动岛光圈补两项能力。自定义视频素材：把 mp4/mov 放进 /var/mobile/Documents/灵动岛光圈素材/，设置里选中即用，自动裁切填满胶囊并循环播放，宽高/位置/不透明度可调，不挡触摸。播放音乐时自动隐藏：检测任意播放中的音频，播放时隐藏视频环并可同时关掉原光圈，暂停后自动恢复，延迟可调、状态自愈，不需要注销。",
+  "Filename": "https://aka.doubaocdn.com/s/VWjH2Fiqzs"
+}
