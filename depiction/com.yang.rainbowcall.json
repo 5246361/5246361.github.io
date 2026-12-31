@@ -1,0 +1,104 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "tintColor": "#FF6B9D",
+  "tabs": [
+    {
+      "tabname": "简介",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionImageView",
+          "url": "https://aka.doubaocdn.com/s/TsMkffxwBZ",
+          "width": 360,
+          "height": 230,
+          "xPadding": 0,
+          "yPadding": 10,
+          "alignment": 1,
+          "cornerRadius": 12
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**彩虹跑马灯来电界面 + 通话录音 + 设置入口修复版**\n\n系统电话与微信语音 / 视频来电都能录，全屏彩虹渐变跑马灯光带随通话计时流动，进来电时一眼就看出是谁。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "3.9.51"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持系统",
+          "text": "iOS 14 – 16"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱形态",
+          "text": "RootHide 隐根 / Rootless 无根 / Rootful 有根"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "架构",
+          "text": "iphoneos-arm64 与 iphoneos-arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "包名",
+          "text": "com.yang.rainbowcall"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 3.9.51 改了什么\n\n- 按 PreferenceLoader 公开格式注册设置入口，装完设置里直接出现「yAnG 的来电录音」\n- 设置 bundle 精简为最小开关页，移除录音、备份、文件扫描等重依赖，打开不再白屏\n- 保留彩虹跑马灯来电界面与系统电话 / 微信通话录音主链路",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "### 装之前先确认\n\n1. 已装 **PreferenceLoader**（设置里其他插件也有入口，说明它是好的）\n2. 已装 **ElleKit** 或 **mobilesubstrate**\n3. 三个条件都满足后装本包，注销一次即可\n\n如果设置里没有入口，先看 `/var/mobile/Documents/yAnG的来电录音/诊断.txt` 第一行 `PreferenceLoader = 有 / 无`。",
+          "useSpacing": true
+        }
+      ]
+    },
+    {
+      "tabname": "截图",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "screenshots": [
+            {
+              "url": "https://aka.doubaocdn.com/s/DKtBvxGQFX",
+              "accessibilityText": "设置里出现插件入口"
+            },
+            {
+              "url": "https://aka.doubaocdn.com/s/6Pjd8Vzpcu",
+              "accessibilityText": "插件设置面板"
+            },
+            {
+              "url": "https://aka.doubaocdn.com/s/O0vbINOiIs",
+              "accessibilityText": "来电跑马灯界面"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tabname": "说明",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**上面三张为界面示意，不是设备实拍**，用于说明界面结构与交互位置。\n\n真实效果以装到设备后的实际运行画面为准。\n\n作者 yAnG · 源 yAnG 源（`https://5246361.github.io/`）",
+          "useSpacing": true
+        }
+      ]
+    }
+  ]
+}
