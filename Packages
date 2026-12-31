@@ -427,21 +427,23 @@ SHA256: 69cfeb54223405b2d92b82f933899e008b2c6d1a1b4bd103ae672eff88efd365
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 3.9.52
+Version: 3.9.81
 Architecture: iphoneos-arm64
+Section: Tweaks
+Priority: optional
 Maintainer: yAnG <yAnG@example.com>
 Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 14.0), mobilesubstrate | ellekit, preferenceloader
-Installed-Size: 728
-Description: 彩虹跑马灯来电界面、通话录音、微信通话录音与设置入口修复版。3.9.52 修隐根设备「装上了但设置里看不到入口」：安装脚本先找真正带 var/jb 前缀的安装根，把 dylib / Prefs bundle / 入口 plist 上浮到该根的 Library 与 usr/lib/TweakInject；入口 plist 按本机真实绝对路径现场生成且只留一条，清掉多余同名项；同时在 /var/mobile/Documents/yAnG的来电录音/安装诊断.txt 第一行写明 PreferenceLoader 有没有。
-Icon: https://aka.doubaocdn.com/s/n9QmQ3u0Bj
+Depends: firmware (>= 14.0), preferenceloader
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Description: 彩虹跑马灯来电界面、通话录音、微信通话录音。设置入口已适配 RootHide 隐根。
+Installed-Size: 1364
+Filename: debs/com.yang.rainbowcall_3.9.81_iphoneos-arm64.deb
+Size: 378916
+MD5sum: 71144bbafd9a8b44e79b50f918bc198a
+SHA1: 5d0e86b9aac0aeecf10fefc469590f60c6e1e2f3
+SHA256: 67eca575c34bb5abf8189c42e556d484127a891e5c85e4f120917d3901a24dc4
 Sileodepiction: https://5246361.github.io/depiction/com.yang.rainbowcall.json
-Filename: https://aka.doubaocdn.com/s/HPTNcIOvov
-Size: 282654
-MD5sum: 1402982e7bd16055c503cfcb39913975
-SHA1: f74a30acd97a0e6f3d25cd88d8dc67bc26cbb7cd
-SHA256: 6d4676270b0d773cd4395e6bac891e0d581a922e5aa1dde55c95fe88a65ac047
+Icon: https://aka.doubaocdn.com/s/n9QmQ3u0Bj
 
 Package: com.yang.rainbowcallshell
 Name: RainbowCall 内核（可安装骨架）
