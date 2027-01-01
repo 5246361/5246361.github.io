@@ -606,36 +606,36 @@ Depiction: https://5246361.github.io/islandedge.html
 
 Package: com.yang.notiffx
 Name: yAnG 通知特效
-Version: 1.2.0
+Version: 1.3.0
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: firmware (>= 15.0)
 Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
-Installed-Size: 400
+Installed-Size: 420
 Description: 系统通知特效：彩虹跑马灯边框 + 粒子 + 顶部光环（灵动岛/刘海），全部按屏幕自适应。
- 1.2.0：新增「息屏 / 锁屏常亮（AOD）」。常亮模式四档：关闭 / 锁屏常亮 / 锁屏+息屏AOD常亮 / 始终常亮；常亮亮度 35%-80% 单独可调（息屏不刺眼）。息屏时把顶部形态点亮并保持，光华慢速流动、粒子减半省电；解锁或打开屏幕自动熄灭。AOD 窗口走高层级（1000000）压过系统息屏变暗层，仅叠加不拦触摸。设置页有「AOD 状态诊断」实时显示锁屏/息屏读数，便于确认触发。顶部形态 6 种（自动/灵动岛胶囊/药丸/圆角矩形/细长条/全宽），动画风格 6 种（匀速/缓动/呼吸/快扫/双向/弹入），通知投递 hook 触发，自带测试特效与日志。
-Filename: https://aka.doubaocdn.com/s/V1H4pZIUIw
-Size: 31960
-MD5sum: 9cd946dfb35054ba63e88b1b990712c8
-SHA1: 8a622c21d4ebd5ea2a224bca0d3770b231cc06be
-SHA256: 5d0d1c2404830392ee5577e2a0a60724c326788535b61b07e9e4ea39b020f7f0
+ 1.3.0：息屏 AOD 常亮做成真能看见的。原来只建一个高窗口，屏幕背光一灭就什么都看不到；现在改为多路径保活（UIApplication 空闲定时器 + 锁屏空闲定时器 + 空闲定时器聚合器），息屏时再铺一层纯黑底并把屏幕压暗，只留顶部形态的彩虹光晕，像原生 AOD；解锁或熄灯立刻恢复原亮度、不留黑屏。设置里新增「保持屏幕不熄灭」开关与实时诊断（锁屏/息屏/是否点亮/保活状态/当前屏亮）。另有常亮四档模式、亮度可调；顶部形态 6 种、动画风格 6 种；通知投递 hook 触发，自带测试特效与日志。
+Filename: https://aka.doubaocdn.com/s/Fs7J6HQ8pV
+Size: 33484
+MD5sum: f11e67b4e8a1e17330a5c8a0a1494536
+SHA1: f3c65f927a8a9942c9b3844c12d773fef637163a
+SHA256: 8ef1bee48a72cc29aaa35bde3aad6584f7e812289dd7f40c577fc9302a811213
 
 Package: com.yang.notiffx
 Name: yAnG 通知特效
-Version: 1.2.0
+Version: 1.3.0
 Architecture: iphoneos-arm
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: firmware (>= 15.0)
 Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
-Installed-Size: 400
+Installed-Size: 420
 Description: 有根越狱专用包（iOS 15.x，/Library 布局），功能与 iphoneos-arm64 版一致。
- 1.2.0：息屏/锁屏 AOD 常亮（四档模式 + 亮度可调 + 状态诊断），顶部形态 6 种、动画风格 6 种、通知投递 hook 触发。
-Filename: https://aka.doubaocdn.com/s/lxBQM8wIfX
-Size: 31936
-MD5sum: 76c51a7d990bae0e9761afb768a7131f
-SHA1: 18de31e66d39a714dc27f7e6c2b53debe36e4e67
-SHA256: 441ebf6eb33ff435359c2c1add8cf7f034bcb5e4eafb46bb9126d0985846f313
+ 1.3.0：息屏 AOD 常亮多路径保活 + 纯黑底 + 屏幕压暗（解锁自动恢复原亮度），设置新增保活开关与实时诊断；常亮四档模式、亮度可调，顶部形态 6 种、动画风格 6 种。
+Filename: https://aka.doubaocdn.com/s/jA8HGlqnIT
+Size: 33456
+MD5sum: 9ebe5f3b376eedb1280eebb21829cb5b
+SHA1: 9b4fcc3349833b7150077a9ce9f19a75f2bb4ac6
+SHA256: a9d1e0c629ca3e7c41924c592a4e4d62e993f5a8f661af3fbec18d88babc5933
