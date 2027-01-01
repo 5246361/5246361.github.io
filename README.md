@@ -12,6 +12,8 @@
 
 **源地址**：`https://5246361.github.io/`
 
+**公开更新日志**：`https://5246361.github.io/changelog.html`（当前软件包、完整版本时间线、源维护记录）
+
 在 Sileo 里：软件源 → 右上角 **+** → 粘贴上面的地址 → 添加。
 
 ## 目录结构
@@ -23,8 +25,9 @@ Release             源信息 + 索引校验值
 CydiaIcon.png       源图标（256×256）
 debs/               实际的 .deb 包
   *.meta            每个包的控制字段（JSON，供脚本生成索引）
-scripts/            索引生成脚本
+scripts/            索引生成脚本与更新日志生成脚本
 index.html          源主页（GitHub Pages 落地页）
+changelog.html      公开更新日志（由脚本生成）
 ```
 
 ## 发新版本
@@ -34,7 +37,8 @@ index.html          源主页（GitHub Pages 落地页）
 3. 生成索引（任一方式）
    - 本地：`pwsh -File scripts/build-index.ps1`
    - 或者 `dpkg-scanpackages debs /dev/null > Packages && gzip -kf Packages`
-4. 提交推送，手机端 Sileo 下拉刷新即可看到更新
+4. 先提交本次插件更新，再运行 `python3 scripts/update-changelog.py` 重建公开日志
+5. 提交 `changelog.html` 并一起推送，手机端 Sileo 下拉刷新即可看到更新
 
 > 如果删掉了旧版本 deb，记得把对应 `.meta` 一起删掉，否则索引里会留下指向不存在文件的条目。
 

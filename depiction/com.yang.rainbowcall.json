@@ -23,6 +23,11 @@
           "useSpacing": true
         },
         {
+          "class": "DepictionMarkdownView",
+          "markdown": "[查看 yAnG 源全部更新日志 →](https://5246361.github.io/changelog.html)",
+          "useSpacing": true
+        },
+        {
           "class": "DepictionSeparatorView"
         },
         {
