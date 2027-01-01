@@ -564,43 +564,6 @@ MD5sum: ecf0b4452cc47bb5f6bc9144779030d3
 SHA1: 5cc156cada00c4bca8962e591f1843611b9e9d66
 SHA256: ddffa5828577f066a6ff50f61702053a4088e74981ba41b2f99d7183dc166247
 
-
-Package: com.yang.notiffx
-Name: yAnG 通知特效
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0)
-Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
-Installed-Size: 300
-Description: 系统通知特效：彩虹跑马灯边框 + 粒子 + 灵动岛/顶部光环，全部按屏幕自适应。
- 横幅特效跟着横幅尺寸实时重排，横幅多宽就画多宽；跑马灯可选彩虹渐变/双色流动/霓虹/极光（可关闭），粒子可选光点/星芒/雪花/爱心，粗细、速度、密度可调。通知到达时在灵动岛或刘海/顶部感应区画一圈跑马灯，宽度按屏幕比例计算（灵动岛约 30% 屏宽、刘海约 47% 屏宽并做上下限约束），2-6 秒自动淡出。设置入口走注入式 hook（设置根列表追加「通知特效」行），不依赖 PreferenceLoader；设置页自带效果预览与日志入口。不修改系统文件与通知内容，仅叠加图层。
-Filename: https://aka.doubaocdn.com/s/Zci8EsQV7L
-Size: 23268
-MD5sum: 7f5a7aae710fd60463c511b2c5f755c9
-SHA1: 6cea4079ce0489a6ec6d46a757d7d25c8fc02e9a
-SHA256: 9e0729947723f3ebf95cb968628e5b4eac87fd79cdade8f6ebf156355b6eb5b4
-
-Package: com.yang.notiffx
-Name: yAnG 通知特效
-Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: yAnG
-Author: yAnG
-Section: Tweaks
-Depends: firmware (>= 15.0)
-Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
-Installed-Size: 300
-Description: 有根越狱专用包（iOS 15.x，/Library 布局），功能与 iphoneos-arm64 版一致。
- 系统通知特效：彩虹跑马灯边框 + 粒子 + 灵动岛/顶部光环，按屏幕自适应；横幅特效跟随横幅尺寸，效果与粒子可分别选择；注入式设置入口（设置根列表「通知特效」），含效果预览与日志。
-Filename: https://aka.doubaocdn.com/s/7faks7JqcS
-Size: 23216
-MD5sum: 5e34e5755b55b4813d59bcbe6f4d62cf
-SHA1: 4cb771c418d67821a351260023fc8434da874640
-SHA256: 2ef0aa374f9260ae3c6590ebe10ed1c98432cc4d0255d7e84065afd545cb0f01
-
 Package: com.yang.islandedge
 Name: 岛缘特效
 Version: 1.0.0
@@ -621,3 +584,38 @@ SHA256: f54372e5b370c3756135eca340d74c7e42f44f1877451e63779f026500832a25
 Icon: https://5246361.github.io/icons/islandedge.png
 Depiction: https://5246361.github.io/islandedge.html
 
+Package: com.yang.notiffx
+Name: yAnG 通知特效
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Installed-Size: 320
+Description: 系统通知特效：彩虹跑马灯边框 + 粒子 + 灵动岛/顶部光环，全部按屏幕自适应。
+ 1.0.1：设置入口改为插到「设置」列表最上方（打开设置就能看到），并加重复检测避免出现两行；新增「运行状态」显示 SpringBoard 是否已加载特效；新增「让特效立即生效」「恢复默认设置」，改参数即时生效；设置页改用分组卡片 + 副标题显示当前值。横幅特效跟着横幅尺寸实时重排；跑马灯可选彩虹渐变/双色流动/霓虹/极光，粒子可选光点/星芒/雪花/爱心，粗细速度密度可调；通知到达时在灵动岛或刘海/顶部感应区画一圈跑马灯，宽度按屏比例计算，2-6 秒淡出。不修改系统文件与通知内容。
+Filename: https://aka.doubaocdn.com/s/XpxtlliiIZ
+Size: 25036
+MD5sum: 3920bedca102a837c2a7ee67409a0591
+SHA1: 49220417b0f6473198e897900cbfeca7c62aa241
+SHA256: 28910f53674b43b0b8e29ebfff8142498f6928871a933d4380c991250b6e4768
+
+Package: com.yang.notiffx
+Name: yAnG 通知特效
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Installed-Size: 320
+Description: 有根越狱专用包（iOS 15.x，/Library 布局），功能与 iphoneos-arm64 版一致。
+ 1.0.1：设置入口置顶+重复检测+运行状态自检+立即生效/恢复默认；横幅跑马灯与粒子可选，顶部光环按屏宽自适应。
+Filename: https://aka.doubaocdn.com/s/GQcnaVDYmv
+Size: 24980
+MD5sum: 3e09ae4adff0de4a1d907ee27a3bec2a
+SHA1: 341b384ee7dc3c90ecae268b6400241381e2ef67
+SHA256: 96a0615ac9d1ad8e9ff539dd4d4e6a377b44b12cebaba906518d21fde4e46dae
