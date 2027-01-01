@@ -624,6 +624,26 @@ SHA256: f442b352284cacea095922768a05534ecb957359d895b5befa3916ea9e8b5834
 Icon: https://5246361.github.io/icons/islandedge.png
 Depiction: https://5246361.github.io/islandedge.html
 
+Package: com.yang.islandedge
+Name: 岛缘特效
+Version: 1.3.0
+Architecture: iphoneos-arm64
+Maintainer: yAnG <yAnG@example.com>
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Installed-Size: 492
+Description: 灵动岛/刘海光效 + 自适应屏幕边缘彩虹流光（独立插件，不含录音功能）。
+ 1.3.0 新增真实系统测试通知（3 秒后投递，支持前台横幅与锁屏验证）；补齐 iOS 15/16 通知队列、横幅目的地、BBServer、BBObserver 队列更新与 UNSDefaultDataProvider 等入口，兼容两类索引 ABI。诊断分阶段显示测试提交、App 收到系统投递、SpringBoard 命中、灯效执行与重复回调合并。保留自绘 AOD、顶部形态与动画风格预览。仅注入 SpringBoard。
+Filename: https://aka.doubaocdn.com/s/vVxtpHAKLu
+Size: 259724
+MD5sum: e9977a2f0bd48160aa8d602710544254
+SHA1: 7194cfaa1677abf12a9223832fe442f90c28d86b
+SHA256: dd874c139516df7f1c1f5bcb7cb9611d74f7dc37ea81e907570e2d7a70d88271
+Icon: https://5246361.github.io/icons/islandedge.png
+Depiction: https://5246361.github.io/islandedge.html
+
 Package: com.yang.notiffx
 Name: yAnG 通知特效
 Version: 1.3.0
