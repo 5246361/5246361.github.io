@@ -659,3 +659,40 @@ Size: 33456
 MD5sum: 9ebe5f3b376eedb1280eebb21829cb5b
 SHA1: 9b4fcc3349833b7150077a9ce9f19a75f2bb4ac6
 SHA256: a9d1e0c629ca3e7c41924c592a4e4d62e993f5a8f661af3fbec18d88babc5933
+
+
+Package: com.yang.iconfx
+Name: yAnG 图标美化
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Installed-Size: 900
+Description: 桌面图标美化：白绒圆角底盘 + 图标包加载 + 隐藏图标名称 / 翻页小点 / Dock 背景 + 角标自定义 + 文件夹单图标。
+ 图标底盘：给所有 App 套一层白色圆角绒面底盘（厚度高光 + 底部内阴影），图标缩小居中，没有专属素材的 App 也不会漏格，整屏风格统一；另有玻璃底盘与无底盘模式。图标包：支持任意主题 PNG，放进 /var/mobile/Library/IconFX/Icons/ 命名 <BundleID>@3x.png 即可替换，也会自动读取 Themes/*.theme/Icons；随包附送 8 枚白绒立体图标（微信/QQ/抖音/相机/信息/电话/设置/Safari），换素材后点「重载图标」立即生效。隐藏与布局：隐藏图标名称、翻页小点、Dock 背景，文件夹可显示成单个图标（实验）。角标自定义：背景色/文字色/边框开关、颜色、宽度全部可调。设置入口走注入式 hook（设置根列表置顶「图标美化」），不依赖 PreferenceLoader。
+Filename: https://aka.doubaocdn.com/s/wQ2jPGg6Se
+Size: 448384
+MD5sum: b8fe0044af6355c6766842f597ff6cb6
+SHA1: 996e5c26cfce456abcf6fcb69342fd03d8f406c6
+SHA256: 8d7770a9b63fc0279e23c74b619247aeedb524b5a7496b05ab1f00fca1902fa3
+
+Package: com.yang.iconfx
+Name: yAnG 图标美化
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Installed-Size: 900
+Description: 有根越狱专用包（iOS 15.x，/Library 布局），功能与 iphoneos-arm64 版一致。
+ 白绒圆角底盘、图标包加载（/var/mobile/Library/IconFX/Icons 与 Themes/*.theme/Icons）、隐藏图标名称/翻页小点/Dock 背景、角标自定义、文件夹单图标（实验），附送 8 枚白绒立体图标；设置根列表置顶入口。
+Filename: https://aka.doubaocdn.com/s/Kv1GHl1k41
+Size: 448376
+MD5sum: a54d8b1f7859890ae76e03fe021847aa
+SHA1: 9bb7bf22bb69eacf93ae27e0f62f8761490757f4
+SHA256: af9da2811cda461bb4f31c566d42ebbf2eff5624633df99225d3b56318bc3722
