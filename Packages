@@ -619,3 +619,23 @@ Size: 24980
 MD5sum: 3e09ae4adff0de4a1d907ee27a3bec2a
 SHA1: 341b384ee7dc3c90ecae268b6400241381e2ef67
 SHA256: 96a0615ac9d1ad8e9ff539dd4d4e6a377b44b12cebaba906518d21fde4e46dae
+
+Package: com.yang.islandedge
+Name: 岛缘特效
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: yAnG <yAnG@example.com>
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Installed-Size: 484
+Description: 灵动岛/刘海光效 + 自适应屏幕边缘彩虹流光（独立插件，不含录音功能）。
+ 1.1.0 新增常亮模式、通知点亮（时长 3-30 秒可调）、来电/通话点亮与事件辉光脉冲；设置页内置实时预览及“模拟通知/模拟来电”测试按钮。保留速度/线宽/辉光/边缘内缩/圆角修正/岛位置微调，自动适配圆角、安全区、横竖屏与灵动岛/刘海机型，仅注入 SpringBoard，安装后桌面自动注销一次。受系统限制不支持熄屏 AOD 常亮。
+Filename: https://aka.doubaocdn.com/s/fOPFGW1Yum
+Size: 242460
+MD5sum: 4925e02182203c16542118ec2be1da78
+SHA1: 6f6b67c833591154bf6c2786dda98510f4512798
+SHA256: 479581d813f829372a07ebaba2eb387ccf5493d5ad65b35dc41995a648c8ca0f
+Icon: https://5246361.github.io/icons/islandedge.png
+Depiction: https://5246361.github.io/islandedge.html

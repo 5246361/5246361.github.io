@@ -64,7 +64,7 @@
     <h1 class="rainbow-text">岛缘特效</h1>
     <div class="sub">IslandEdge · 灵动岛 / 刘海 × 自适应屏幕边缘流光</div>
     <div class="badges">
-      <span class="badge">v1.0.0</span>
+      <span class="badge">v1.1.0</span>
       <span class="badge">arm64 · RootHide / rootless</span>
       <span class="badge">iOS 15+</span>
       <span class="badge">独立插件 · 不含录音</span>
@@ -79,8 +79,25 @@
         <li>灵动岛机型自动探测岛位置；刘海机型（如 iPhone 14 Plus）可切换刘海轮廓。</li>
         <li>彩虹流光 / 冰蓝呼吸两种风格，速度、线宽、辉光、内缩、圆角、位置均可调。</li>
         <li>独立桌面 App「岛缘特效」+ 专属图标，内置实时预览，修改即时生效。</li>
-        <li>仅注入 SpringBoard（桌面、锁屏、系统界面），不进入第三方 App。</li>
+        <li><b>常亮模式</b>：亮屏期间持续显示；关闭后可改为事件点亮。</li>
+        <li><b>通知点亮</b>：来通知时亮起，时长 3–30 秒可调；<b>来电 / 通话点亮</b>：通话期间常亮、挂断后延时熄灭，事件到达带辉光脉冲。</li>
+        <li>预览页提供「模拟通知」「模拟来电 / 挂断」测试按钮，无需等真实消息即可看效果。</li>
+        <li>仅注入 SpringBoard（桌面、锁屏、系统界面），不进入第三方 App，不含录音功能。</li>
       </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>亮灯模式怎么选</h2>
+      <ul>
+        <li>想一直看到灯带：保持「常亮模式」开启（默认）。</li>
+        <li>想省电、只在消息 / 来电时亮：关闭「常亮模式」，再打开「通知时点亮」「来电 / 通话点亮」。</li>
+        <li>通知点亮时长在「亮灯触发」分组内拖动调整；来电会一直亮到挂断后约 2.5 秒。</li>
+        <li>在 App 内关闭常亮后，可直接点预览下方的测试按钮验证点亮与自动熄灭。</li>
+      </ul>
+      <p class="note" style="margin-top:10px;">
+        说明：受 iOS 限制，不支持熄屏状态下的 AOD 常亮；通知与通话状态通过系统接口 / 通知投递钩子最佳努力获取，
+        微信等网络通话以其是否接入 CallKit 为准，个别系统版本若未触发可反馈机型与 iOS 版本。
+      </p>
     </div>
 
     <div class="card">
@@ -116,7 +133,7 @@
       </p>
     </div>
 
-    <div class="footer">© yAnG · IslandEdge 1.0.0</div>
+    <div class="footer">© yAnG · IslandEdge 1.1.0</div>
   </div>
 </body>
 </html>

@@ -6,10 +6,10 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: yAnG 的个人插件源 · 来电录音 / 通知特效 / 灵动岛 / 微信毛绒绒 · iOS 15.4-17
-Date: Fri, 01 Jan 2027 15:13:07 +0000
+Date: Fri, 01 Jan 2027 15:27:31 +0000
 MD5Sum:
- af33745ff767a037901aa288bbd1d76f 32989 Packages
+ f269eb8701944a63542143554242799a 34129 Packages
 SHA1:
- 472894c6cdd90808f9b367f67d51a0cdb73e77b2 32989 Packages
+ 59ce2b7da7301c85a3ae44bbe720b81a0026cc90 34129 Packages
 SHA256:
- 9b747cea0b5e1024615d497d1ba290fc80016dab4cf2aa73898372094f7baeda 32989 Packages
+ a4780b59156ecb020343eca09c79cec9b540161ec460b635ae3ba38c70ed6c9f 34129 Packages
