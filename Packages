@@ -528,20 +528,38 @@ MD5sum: 182d0025d15f20acf52126552ed843d5
 SHA1: 2c39f9cc91e6c2d582865afb321318428cb500fb
 SHA256: 73f94fe681696e216cf2fd0da61b611338e551068e93070b654a005b9e2a3519
 
-
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 3.9.91
+Version: 4.0.2
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
-Depends: firmware (>= 15.0), preferenceloader
+Depends: firmware (>= 15.4), preferenceloader
 Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
-Installed-Size: 1800
-Description: 彩虹跑马灯来电界面 + 通话录音 + AI 助手。3.9.91 优化卡顿：音频回调里去掉 NSUserDefaults、NSBundle 查询与逐次文件扫描，改为内存标记 + 后台定时器；非通话期间注入 mediaserverd 的采集器直接短路返回，不再包装日常音频路径（微信语音、听歌、视频不再被拖慢）。3.9.90 修复隐根设备设置里入口不出现（jbroot 根与 jbroot/var/jb 双路径都补齐入口 plist、设置面板与桌面 App）。3.9.88 修复不能录音的真根因：iOS 13+ 通话音频在 mediaserverd 渲染，客户端进程拿不到对端声音——新增注入 mediaserverd 的 RainbowCallDaemon 旁路采集，上下行分文件写盘，通话结束自动转 WAV 覆盖音轨。含灵动岛来电卡片、通话记录与波形、静音检测、标签、批量管理、统计、备份恢复、体检修复、AI 助手、邮箱备份、微信分享。注入式实现，不改系统本体。设置入口：设置 → yAnG 的来电录音；桌面另有 yAnG来电助手。支持 iOS 14-17 有根 / 无根 / 隐根。
-Filename: https://aka.doubaocdn.com/s/4iAD6OJeTX
-Size: 397160
-MD5sum: ec68c78a461a4c86d2ad02693bd83df8
-SHA1: 46e3f0659da7ee4ed796b6e1ddf5fee5ae3979a2
-SHA256: c40a94f266a424685dbb0530005c8ccaf0829938ff8ddc2d6c435c056f77db3a
+Installed-Size: 6200
+Description: 彩虹跑马灯来电卡片、通话录音、微信通话录音、黄页、AI 识别、归属地运营商与防骚扰拦截。
+ 4.0.2 适配 iOS 15.4-17.x：修正包架构标识（隐根用 iphoneos-arm64，有根另发 iphoneos-arm），最低系统 15.4，三个 Mach-O 均 arm64 thin、minos 15.0。修复设置里找不到插件：入口 plist 原先把 detail 写成单元格类 PSDetailDisclosureCell 导致详情页无法实例化，已改为真实控制器 RainbowCallHomeViewController 并给 Prefs bundle 补 NSPrincipalClass；postinst 新增入口保底阶段，把入口 plist、图标与 Prefs bundle 同时补齐到 jbroot 与 jbroot/var/jb 两套路径并统一权限属主。合并重复过滤器为一个，避免同一 dylib 重复注入导致卡顿。沿用 4.0.1 的 RCConfig 紧急闸门、RCBootstrap 组合根与模块异常隔离、录音列表播放搜索备注分享备份、归属地防骚扰、彩虹特效、通知预览与崩溃捕获。
+Filename: https://aka.doubaocdn.com/s/ApnaTu9EwQ
+Size: 3230264
+MD5sum: 4a1bb1fa969ae70639f97b62f72f81a1
+SHA1: db8d8881c2599ae119bf413d4711f0bd87e7ac56
+SHA256: ba714c9079afea531944fad25475d764e74c9563fb91cf93d1d65cf58dd00091
+
+Package: com.yang.rainbowcall
+Name: yAnG 的来电录音
+Version: 4.0.2
+Architecture: iphoneos-arm
+Maintainer: yAnG
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.4), preferenceloader
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Installed-Size: 6200
+Description: 有根越狱专用包（iOS 15.4-16.x，palera1n/unc0ver 等），功能与 iphoneos-arm64 版完全一致。
+ 装载路径为 /Library/MobileSubstrate/DynamicLibraries、/Library/PreferenceBundles 与 /usr/bin，不依赖 var/jb。含彩虹跑马灯来电卡片、通话录音、微信通话录音、黄页、AI 识别、归属地与防骚扰拦截；修复设置入口 detail 类名并补 NSPrincipalClass，postinst 会补齐 PreferenceLoader 入口资源。
+Filename: https://aka.doubaocdn.com/s/dOSrwDprus
+Size: 3229996
+MD5sum: b0b5f8c5215558262745d4da48082fe6
+SHA1: ab7c17136d8b7023d5c49d703d656d6b503d8e04
+SHA256: 8a84819fa12ab1dc948635772a44165cb24f7bada90d3b428e4c3b771b8ac476
