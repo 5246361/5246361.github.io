@@ -530,36 +530,36 @@ SHA256: 73f94fe681696e216cf2fd0da61b611338e551068e93070b654a005b9e2a3519
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 4.0.2
+Version: 4.0.3
 Architecture: iphoneos-arm64
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: firmware (>= 15.4), preferenceloader
 Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
-Installed-Size: 6200
+Installed-Size: 6300
 Description: 彩虹跑马灯来电卡片、通话录音、微信通话录音、黄页、AI 识别、归属地运营商与防骚扰拦截。
- 4.0.2 适配 iOS 15.4-17.x：修正包架构标识（隐根用 iphoneos-arm64，有根另发 iphoneos-arm），最低系统 15.4，三个 Mach-O 均 arm64 thin、minos 15.0。修复设置里找不到插件：入口 plist 原先把 detail 写成单元格类 PSDetailDisclosureCell 导致详情页无法实例化，已改为真实控制器 RainbowCallHomeViewController 并给 Prefs bundle 补 NSPrincipalClass；postinst 新增入口保底阶段，把入口 plist、图标与 Prefs bundle 同时补齐到 jbroot 与 jbroot/var/jb 两套路径并统一权限属主。合并重复过滤器为一个，避免同一 dylib 重复注入导致卡顿。沿用 4.0.1 的 RCConfig 紧急闸门、RCBootstrap 组合根与模块异常隔离、录音列表播放搜索备注分享备份、归属地防骚扰、彩虹特效、通知预览与崩溃捕获。
-Filename: https://aka.doubaocdn.com/s/ApnaTu9EwQ
-Size: 3230264
-MD5sum: 4a1bb1fa969ae70639f97b62f72f81a1
-SHA1: db8d8881c2599ae119bf413d4711f0bd87e7ac56
-SHA256: ba714c9079afea531944fad25475d764e74c9563fb91cf93d1d65cf58dd00091
+ 4.0.3 设置入口不再依赖 PreferenceLoader：新增 RainbowCallEntry 注入模块，直接往设置根列表追加「yAnG 的来电录音」行，点进去内嵌 PreferenceBundles 面板，面板缺失时显示可读兜底页与助手 App 直达按钮；即使 PreferenceLoader 没装或没生效，设置里也一定有入口，同时保留入口 plist/bundle 双路径补齐。预览特效改为屏幕自适应：通知预览页按屏幕宽度（安全区外 24pt）等比缩放，设置内实时预览按自身宽度填满，缩放区间 0.6-1.4 倍。适配 iOS 15.4-17.x，隐根用本包（var/jb 布局）。
+Filename: https://aka.doubaocdn.com/s/wuV9E2amXZ
+Size: 3238040
+MD5sum: 2a94919e77b7d623304614f90e8c3d2a
+SHA1: b0124ddcadc16a64d11900c0b1e026e65c6a9c76
+SHA256: 53452f0d9c2f87bbe85080373673bccbedb64278964e5d489b27360cebada377
 
 Package: com.yang.rainbowcall
 Name: yAnG 的来电录音
-Version: 4.0.2
+Version: 4.0.3
 Architecture: iphoneos-arm
 Maintainer: yAnG
 Author: yAnG
 Section: Tweaks
 Depends: firmware (>= 15.4), preferenceloader
 Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
-Installed-Size: 6200
-Description: 有根越狱专用包（iOS 15.4-16.x，palera1n/unc0ver 等），功能与 iphoneos-arm64 版完全一致。
- 装载路径为 /Library/MobileSubstrate/DynamicLibraries、/Library/PreferenceBundles 与 /usr/bin，不依赖 var/jb。含彩虹跑马灯来电卡片、通话录音、微信通话录音、黄页、AI 识别、归属地与防骚扰拦截；修复设置入口 detail 类名并补 NSPrincipalClass，postinst 会补齐 PreferenceLoader 入口资源。
-Filename: https://aka.doubaocdn.com/s/dOSrwDprus
-Size: 3229996
-MD5sum: b0b5f8c5215558262745d4da48082fe6
-SHA1: ab7c17136d8b7023d5c49d703d656d6b503d8e04
-SHA256: 8a84819fa12ab1dc948635772a44165cb24f7bada90d3b428e4c3b771b8ac476
+Installed-Size: 6300
+Description: 有根越狱专用包（iOS 15.4-16.x，palera1n/unc0ver 等），功能与 iphoneos-arm64 版一致。
+ 装载路径为 /Library/MobileSubstrate/DynamicLibraries、/Library/PreferenceBundles 与 /usr/bin，不依赖 var/jb。同样含 RainbowCallEntry 设置入口注入与预览特效屏幕自适应；隐根设备请装 iphoneos-arm64 那条。
+Filename: https://aka.doubaocdn.com/s/EDzxDBhjUb
+Size: 3238472
+MD5sum: ecf0b4452cc47bb5f6bc9144779030d3
+SHA1: 5cc156cada00c4bca8962e591f1843611b9e9d66
+SHA256: ddffa5828577f066a6ff50f61702053a4088e74981ba41b2f99d7183dc166247
