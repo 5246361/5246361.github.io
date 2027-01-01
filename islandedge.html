@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>岛缘特效 · IslandEdge</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body {
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    background:radial-gradient(120% 80% at 50% 0%,#1b1640 0%,#0a0c1c 55%,#070812 100%);
+    color:#eef0ff; line-height:1.65; padding:0 0 48px; min-height:100vh;
+  }
+  .hero { text-align:center; padding:44px 24px 26px; position:relative; }
+  .hero::after {
+    content:""; position:absolute; left:8%; right:8%; bottom:0; height:1px;
+    background:linear-gradient(90deg,transparent,rgba(255,80,140,.7),rgba(255,200,60,.7),rgba(60,230,160,.7),rgba(90,120,255,.7),transparent);
+  }
+  .icon {
+    width:104px; height:104px; border-radius:24px; display:block; margin:0 auto 16px;
+    box-shadow:0 12px 40px rgba(80,90,255,.45),0 0 0 1px rgba(255,255,255,.08);
+  }
+  h1 { font-size:26px; font-weight:800; letter-spacing:.5px; }
+  .sub { margin-top:6px; font-size:14px; color:#aab0d8; }
+  .badges { margin-top:14px; display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+  .badge {
+    font-size:12px; color:#dfe4ff; padding:4px 11px; border-radius:999px;
+    background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.12);
+  }
+  .rainbow-text {
+    background:linear-gradient(90deg,#ff3b60,#ff8c2a,#ffd933,#4de07a,#33d9f2,#5a6bff,#b85cff);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .wrap { max-width:680px; margin:0 auto; padding:26px 18px 0; }
+  .card {
+    background:rgba(255,255,255,.055); border:1px solid rgba(255,255,255,.09);
+    border-radius:18px; padding:18px 18px 16px; margin-bottom:14px;
+    backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px);
+  }
+  .card h2 {
+    font-size:16px; font-weight:700; margin-bottom:12px; display:flex; align-items:center; gap:8px;
+  }
+  .dot { width:8px; height:8px; border-radius:50%;
+    background:linear-gradient(135deg,#ff3b60,#5a6bff); box-shadow:0 0 10px rgba(120,110,255,.9); }
+  ul { list-style:none; }
+  li { font-size:14px; color:#cfd4f2; padding:7px 0 7px 22px; position:relative; }
+  li::before {
+    content:""; position:absolute; left:2px; top:14px; width:8px; height:8px; border-radius:50%;
+    background:linear-gradient(135deg,#33d9f2,#b85cff);
+  }
+  .steps li::before { content:counter(s); background:none; width:auto; height:auto;
+    top:6px; left:0; font-size:12px; font-weight:800; color:#8f9bff; }
+  .steps { counter-reset:s; }
+  .steps li { counter-increment:s; padding-left:26px; }
+  .note { font-size:12.5px; color:#9aa1cc; }
+  .kv { display:grid; grid-template-columns:88px 1fr; gap:6px 12px; font-size:13px; }
+  .kv dt { color:#8f96c4; } .kv dd { color:#d6dbf7; }
+  .footer { text-align:center; font-size:12px; color:#6f76a3; margin-top:22px; }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <img class="icon" src="icons/islandedge.png" alt="岛缘特效">
+    <h1 class="rainbow-text">岛缘特效</h1>
+    <div class="sub">IslandEdge · 灵动岛 / 刘海 × 自适应屏幕边缘流光</div>
+    <div class="badges">
+      <span class="badge">v1.0.0</span>
+      <span class="badge">arm64 · RootHide / rootless</span>
+      <span class="badge">iOS 15+</span>
+      <span class="badge">独立插件 · 不含录音</span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="card">
+      <h2><span class="dot"></span>特效能力</h2>
+      <ul>
+        <li>沿屏幕真实圆角的彩虹流光描边与辉光，自动适配安全区、圆角与前后台。</li>
+        <li>灵动岛机型自动探测岛位置；刘海机型（如 iPhone 14 Plus）可切换刘海轮廓。</li>
+        <li>彩虹流光 / 冰蓝呼吸两种风格，速度、线宽、辉光、内缩、圆角、位置均可调。</li>
+        <li>独立桌面 App「岛缘特效」+ 专属图标，内置实时预览，修改即时生效。</li>
+        <li>仅注入 SpringBoard（桌面、锁屏、系统界面），不进入第三方 App。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>安装与生效</h2>
+      <ul class="steps">
+        <li>在 Sileo / Zebra 中安装本包，或用文件 App 打开 deb 选择 Sileo 安装。</li>
+        <li>安装事务结束后桌面会自动注销一次（约数秒），属正常现象。</li>
+        <li>桌面出现「岛缘特效」图标即成功，打开即可预览与微调。</li>
+        <li>若个别机型未刷新，可在 App 内点「重启桌面使效果生效」。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>真机微调</h2>
+      <ul>
+        <li>边缘与圆角不贴合：调整「边缘内缩」「圆角修正」。</li>
+        <li>光环与灵动岛有偏差：调整「岛水平 / 垂直偏移」。</li>
+        <li>刘海机型顶部形态选择「刘海」；横屏时顶部装饰自动让位，仅保留边缘光。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2><span class="dot"></span>包信息</h2>
+      <dl class="kv">
+        <dt>包 ID</dt><dd>com.yang.islandedge</dd>
+        <dt>作者</dt><dd>yAnG</dd>
+        <dt>架构</dt><dd>iphoneos-arm64（/var/jb）</dd>
+        <dt>依赖</dt><dd>firmware ≥ 15.0；建议安装 ElleKit / MobileSubstrate 兼容加载器</dd>
+        <dt>配置文件</dt><dd>/var/mobile/Library/Preferences/com.yang.islandedge.plist</dd>
+      </dl>
+      <p class="note" style="margin-top:10px;">
+        本插件与「yAnG 的来电录音」相互独立，可同时安装；若同时开启两者的边缘/跑马灯效果可能叠加，在其中一个内关闭对应开关即可。
+      </p>
+    </div>
+
+    <div class="footer">© yAnG · IslandEdge 1.0.0</div>
+  </div>
+</body>
+</html>

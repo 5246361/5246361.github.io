@@ -600,3 +600,24 @@ Size: 23216
 MD5sum: 5e34e5755b55b4813d59bcbe6f4d62cf
 SHA1: 4cb771c418d67821a351260023fc8434da874640
 SHA256: 2ef0aa374f9260ae3c6590ebe10ed1c98432cc4d0255d7e84065afd545cb0f01
+
+Package: com.yang.islandedge
+Name: 岛缘特效
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: yAnG <yAnG@example.com>
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Installed-Size: 464
+Description: 灵动岛/刘海光效 + 自适应屏幕边缘彩虹流光（独立插件，不含录音功能）。
+ 独立桌面 App「岛缘特效」与专属图标，内置实时预览，支持速度/线宽/辉光/边缘内缩/圆角修正/岛位置微调，修改即时生效；自动适配屏幕圆角、安全区、横竖屏与灵动岛/刘海机型，仅注入 SpringBoard（桌面、锁屏与系统界面）。安装后桌面自动注销一次。
+Filename: https://aka.doubaocdn.com/s/b8HOpg0asM
+Size: 235344
+MD5sum: 24c53efed01a5f0072c6107c4732d099
+SHA1: 68495550097e97ae30d093bc2d22ad3686b2de44
+SHA256: f54372e5b370c3756135eca340d74c7e42f44f1877451e63779f026500832a25
+Icon: https://5246361.github.io/icons/islandedge.png
+Depiction: https://5246361.github.io/islandedge.html
+
