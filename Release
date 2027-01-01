@@ -6,13 +6,13 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: yAnG 的个人插件源 · 来电录音 / 灵动岛 / 微信毛绒绒 · iOS 14-17
-Date: Fri, 01 Jan 2027 12:00:40 +0000
+Date: Fri, 01 Jan 2027 12:44:25 +0000
 MD5Sum:
- 02685b09ebf022950d6346ea61104803 32406 Packages
- 7acf652663050ed926c48b71504a1955 9678 Packages.gz
+ 65e73080710a44975e8ba824afbf82d4 29449 Packages
+ 29ace741fe523109c33521b0ef06aeb7 8827 Packages.gz
 SHA1:
- 7855455f9cc894786dd964cb2fcb3a8be486dbd9 32406 Packages
- 963d33884c94fb41b4562a63160485b526d7f2b9 9678 Packages.gz
+ 4dad766273cf6cf51a825e9eacd58aeaaefa0197 29449 Packages
+ 0330da0cb5ca9ad1b80d18bbd93727cf376820a1 8827 Packages.gz
 SHA256:
- e43339183963e4a5305f8a903e3097f91dfd0cfc28e46afafffb80a87ee3bb61 32406 Packages
- 60ddca2f3e9a0e4d63cae7eef39e4d78efd748a76e5988123edb8b866765544c 9678 Packages.gz
+ cea58e0e61dac36fd5708226acd161badb1abfec032683143f5c2278fbea9d1c 29449 Packages
+ 0484804c013116d6e0093e8899dc298b56810843eecbab0ddf66e857a4dc1e7b 8827 Packages.gz
