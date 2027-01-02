@@ -33,7 +33,7 @@ details { color:var(--dim); font-size:12.5px; } summary { cursor:pointer; } .fil
 <header class="hero">
   <h1>yAnG 源 · 更新日志</h1>
   <div class="sub">当前软件包、完整版本时间线与源维护记录，全部公开展示。</div>
-  <div class="stats"><span class="stat">15 个软件包</span><span class="stat">43 个当前索引项</span><span class="stat">125 条历史提交</span></div>
+  <div class="stats"><span class="stat">15 个软件包</span><span class="stat">44 个当前索引项</span><span class="stat">127 条历史提交</span></div>
   <div class="actions"><a href="index.html">← 返回源首页</a><a href="https://github.com/5246361/5246361.github.io/commits/main" target="_blank" rel="noreferrer">GitHub 提交历史 →</a></div>
   <input id="search" class="search" type="search" placeholder="搜索插件名、包名、版本或更新内容…" aria-label="搜索更新日志">
 </header>
@@ -98,10 +98,10 @@ details { color:var(--dim); font-size:12.5px; } summary { cursor:pointer; } .fil
   <div class="versions"><div class="version"><span><b>v4.0.3</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/wuV9E2amXZ" target="_blank" rel="noreferrer">下载 deb</a></div><div class="version"><span><b>v4.0.3</b><small>iphoneos-arm</small></span><a href="https://aka.doubaocdn.com/s/EDzxDBhjUb" target="_blank" rel="noreferrer">下载 deb</a></div></div>
   <p class="desc">有根越狱专用包（iOS 15.4-16.x，palera1n/unc0ver 等），功能与 iphoneos-arm64 版一致。<br>装载路径为 /Library/MobileSubstrate/DynamicLibraries、/Library/PreferenceBundles 与 /usr/bin，不依赖 var/jb。同样含 RainbowCallEntry 设置入口注入与预览特效屏幕自适应；隐根设备请装 iphoneos-arm64 那条。</p>
   <p class="meta"><a href="#timeline">在时间线中查看更新</a></p>
-</article><article class="pkg searchable" data-search="com.yang.islandedge 岛缘特效 1.0.0 1.1.0 1.2.0 1.3.0">
-  <div class="pkg-head"><div><h3>岛缘特效</h3><code>com.yang.islandedge</code></div><span class="count">4 个索引项</span></div>
-  <div class="versions"><div class="version"><span><b>v1.0.0</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/b8HOpg0asM" target="_blank" rel="noreferrer">下载 deb</a></div><div class="version"><span><b>v1.1.0</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/fOPFGW1Yum" target="_blank" rel="noreferrer">下载 deb</a></div><div class="version"><span><b>v1.2.0</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/ouMXypLhEV" target="_blank" rel="noreferrer">下载 deb</a></div><div class="version"><span><b>v1.3.0</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/vVxtpHAKLu" target="_blank" rel="noreferrer">下载 deb</a></div></div>
-  <p class="desc">灵动岛/刘海光效 + 自适应屏幕边缘彩虹流光（独立插件，不含录音功能）。<br>1.3.0 新增真实系统测试通知（3 秒后投递，支持前台横幅与锁屏验证）；补齐 iOS 15/16 通知队列、横幅目的地、BBServer、BBObserver 队列更新与 UNSDefaultDataProvider 等入口，兼容两类索引 ABI。诊断分阶段显示测试提交、App 收到系统投递、SpringBoard 命中、灯效执行与重复回调合并。保留自绘 AOD、顶部形态与动画风格预览。仅注入 SpringBoard。</p>
+</article><article class="pkg searchable" data-search="com.yang.islandedge 岛缘特效 1.0.0 1.1.0 1.2.0 1.3.0 1.3.1">
+  <div class="pkg-head"><div><h3>岛缘特效</h3><code>com.yang.islandedge</code></div><span class="count">5 个索引项</span></div>
+  <div class="versions"><div class="version"><span><b>v1.0.0</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/b8HOpg0asM" target="_blank" rel="noreferrer">下载 deb</a></div><div class="version"><span><b>v1.1.0</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/fOPFGW1Yum" target="_blank" rel="noreferrer">下载 deb</a></div><div class="version"><span><b>v1.2.0</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/ouMXypLhEV" target="_blank" rel="noreferrer">下载 deb</a></div><div class="version"><span><b>v1.3.0</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/vVxtpHAKLu" target="_blank" rel="noreferrer">下载 deb</a></div><div class="version"><span><b>v1.3.1</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/NxRmEkAa5z" target="_blank" rel="noreferrer">下载 deb</a></div></div>
+  <p class="desc">灵动岛/刘海光效 + 自适应屏幕边缘彩虹流光（独立插件，不含录音功能）。<br>1.3.1 增强测试通知权限与桌面诊断：设置 App 使用平台级免沙盒签名和明确通知包身份，新增 SpringBoard ping/pong 在线探测、偏好目录与 /tmp 双通道文件自检，权限被拒时可直达系统设置。保留真实系统测试通知、多路径通知监听、自绘 AOD、顶部形态与动画风格预览。仅注入 SpringBoard。</p>
   <p class="meta"><a href="#timeline">在时间线中查看更新</a> · <a href="https://5246361.github.io/islandedge.html">插件简介</a></p>
 </article><article class="pkg searchable" data-search="com.yang.notiffx yang 通知特效 1.3.0 1.3.0">
   <div class="pkg-head"><div><h3>yAnG 通知特效</h3><code>com.yang.notiffx</code></div><span class="count">2 个索引项</span></div>
@@ -114,7 +114,17 @@ details { color:var(--dim); font-size:12.5px; } summary { cursor:pointer; } .fil
   <p class="desc">有根越狱专用包（iOS 15.x，/Library 布局），功能与 iphoneos-arm64 版一致。<br>白绒圆角底盘、图标包加载（/var/mobile/Library/IconFX/Icons 与 Themes/*.theme/Icons）、隐藏图标名称/翻页小点/Dock 背景、角标自定义、文件夹单图标（实验），附送 8 枚白绒立体图标；设置根列表置顶入口。</p>
   <p class="meta"><a href="#timeline">在时间线中查看更新</a></p>
 </article></section>
-<section id="timeline"><h2>完整更新时间线</h2><p class="sub">按时间倒序；每条均可跳转至对应 GitHub 提交，包含未能用版本号概括的源维护变更。</p><article class="entry searchable" data-search="islandedge 1.3.0: system test notification and diagnostics 2027-01-02 01:27:05+08:00 版本更新 packages release islandedge.html">
+<section id="timeline"><h2>完整更新时间线</h2><p class="sub">按时间倒序；每条均可跳转至对应 GitHub 提交，包含未能用版本号概括的源维护变更。</p><article class="entry searchable" data-search="release: islandedge 1.3.1 notification diagnostics 2027-01-02 15:51:46+08:00 源维护 packages release islandedge.html">
+  <div class="entry-top"><time>2027-01-02 15:51:46+08:00</time><span class="tag maintenance">源维护</span></div>
+  <h3>release: IslandEdge 1.3.1 notification diagnostics</h3>
+  <details><summary>变更文件 3 项：Packages、Release、islandedge.html</summary><ul class="files"><li><code>Packages</code></li><li><code>Release</code></li><li><code>islandedge.html</code></li></ul></details>
+  <a class="commit" href="https://github.com/5246361/5246361.github.io/commit/d438f475f53a15d5d89dd2efce9c2106e5dfb9f2" target="_blank" rel="noreferrer">提交 d438f47 →</a>
+</article><article class="entry searchable" data-search="docs: log islandedge 1.3.0 release 2027-01-02 01:27:10+08:00 源维护 changelog.html">
+  <div class="entry-top"><time>2027-01-02 01:27:10+08:00</time><span class="tag maintenance">源维护</span></div>
+  <h3>docs: log IslandEdge 1.3.0 release</h3>
+  <details><summary>变更文件 1 项：changelog.html</summary><ul class="files"><li><code>changelog.html</code></li></ul></details>
+  <a class="commit" href="https://github.com/5246361/5246361.github.io/commit/b9b3085fc681527a5ac0f2c603b4351d761241f0" target="_blank" rel="noreferrer">提交 b9b3085 →</a>
+</article><article class="entry searchable" data-search="islandedge 1.3.0: system test notification and diagnostics 2027-01-02 01:27:05+08:00 版本更新 packages release islandedge.html">
   <div class="entry-top"><time>2027-01-02 01:27:05+08:00</time><span class="tag release">版本更新</span></div>
   <h3>IslandEdge 1.3.0: system test notification and diagnostics</h3>
   <details><summary>变更文件 3 项：Packages、Release、islandedge.html</summary><ul class="files"><li><code>Packages</code></li><li><code>Release</code></li><li><code>islandedge.html</code></li></ul></details>
@@ -740,7 +750,7 @@ details { color:var(--dim); font-size:12.5px; } summary { cursor:pointer; } .fil
   <details><summary>变更文件 11 项：.gitattributes、.nojekyll、CydiaIcon.png、Packages 等</summary><ul class="files"><li><code>.gitattributes</code></li><li><code>.nojekyll</code></li><li><code>CydiaIcon.png</code></li><li><code>Packages</code></li><li><code>Packages.gz</code></li><li><code>README.md</code></li><li><code>Release</code></li><li><code>debs/com.fukun.homelyrics_1.0.2_iphoneos-arm64.deb</code></li><li><code>debs/com.fukun.homelyrics_1.0.2_iphoneos-arm64.meta</code></li><li><code>index.html</code></li><li><code>scripts/build-index.ps1</code></li></ul></details>
   <a class="commit" href="https://github.com/5246361/5246361.github.io/commit/d422db0f857375f6015434ac3ffad6124ca79600" target="_blank" rel="noreferrer">提交 d422db0 →</a>
 </article></section>
-<footer>基于提交 <a href="https://github.com/5246361/5246361.github.io/commit/969617c2fc2e79e507ee39d30510fb5df201a0b4" target="_blank" rel="noreferrer">969617c</a> 生成 · 2027-01-02 01:27:10 +0800<br>以后每次插件更新提交后运行 <code>python3 scripts/update-changelog.py</code> 重建本页，再提交推送。</footer>
+<footer>基于提交 <a href="https://github.com/5246361/5246361.github.io/commit/d438f475f53a15d5d89dd2efce9c2106e5dfb9f2" target="_blank" rel="noreferrer">d438f47</a> 生成 · 2027-01-02 15:53:01 +0800<br>以后每次插件更新提交后运行 <code>python3 scripts/update-changelog.py</code> 重建本页，再提交推送。</footer>
 </main>
 <script>
 const input=document.getElementById('search'), items=[...document.querySelectorAll('.searchable')], empty=document.getElementById('empty');
