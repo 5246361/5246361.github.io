@@ -716,3 +716,23 @@ Size: 448376
 MD5sum: a54d8b1f7859890ae76e03fe021847aa
 SHA1: 9bb7bf22bb69eacf93ae27e0f62f8761490757f4
 SHA256: af9da2811cda461bb4f31c566d42ebbf2eff5624633df99225d3b56318bc3722
+
+Package: com.yang.islandedge
+Name: 岛缘特效
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Maintainer: yAnG <yAnG@example.com>
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Installed-Size: 528
+Description: 灵动岛/刘海光效 + 自适应屏幕边缘彩虹流光（独立插件，不含录音功能）。
+ 1.3.1 增强测试通知权限与桌面诊断：设置 App 使用平台级免沙盒签名和明确通知包身份，新增 SpringBoard ping/pong 在线探测、偏好目录与 /tmp 双通道文件自检，权限被拒时可直达系统设置。保留真实系统测试通知、多路径通知监听、自绘 AOD、顶部形态与动画风格预览。仅注入 SpringBoard。
+Filename: https://aka.doubaocdn.com/s/NxRmEkAa5z
+Size: 262668
+MD5sum: cf7515678d26dac80c478d4cdd1167f2
+SHA1: 5a0c087e350f65acbbf8cf7de7335356858dfe48
+SHA256: 72dcee6ebadb9c5f54c3fc5faba58324dd792bb88502a8f4f355aa3ec0cb5ebb
+Icon: https://5246361.github.io/icons/islandedge.png
+Depiction: https://5246361.github.io/islandedge.html
