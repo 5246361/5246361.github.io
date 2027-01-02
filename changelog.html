@@ -33,12 +33,17 @@ details { color:var(--dim); font-size:12.5px; } summary { cursor:pointer; } .fil
 <header class="hero">
   <h1>yAnG 源 · 更新日志</h1>
   <div class="sub">当前软件包、完整版本时间线与源维护记录，全部公开展示。</div>
-  <div class="stats"><span class="stat">15 个软件包</span><span class="stat">44 个当前索引项</span><span class="stat">127 条历史提交</span></div>
+  <div class="stats"><span class="stat">16 个软件包</span><span class="stat">45 个当前索引项</span><span class="stat">127 条历史提交</span></div>
   <div class="actions"><a href="index.html">← 返回源首页</a><a href="https://github.com/5246361/5246361.github.io/commits/main" target="_blank" rel="noreferrer">GitHub 提交历史 →</a></div>
   <input id="search" class="search" type="search" placeholder="搜索插件名、包名、版本或更新内容…" aria-label="搜索更新日志">
 </header>
 <div id="empty" class="empty">没有匹配的软件包或更新记录。</div>
-<section id="packages"><h2>当前软件包</h2><article class="pkg searchable" data-search="com.axs.afn afn 3.6.1">
+<section id="packages"><h2>当前软件包</h2><article class="pkg searchable" data-search="com.yang.callmarquee callmarquee 来电跑马灯 1.0.1">
+  <div class="pkg-head"><div><h3>CallMarquee 来电跑马灯</h3><code>com.yang.callmarquee</code></div><span class="count">1 个索引项</span></div>
+  <div class="versions"><div class="version"><span><b>v1.0.1</b><small>iphoneos-arm64</small></span><a href="https://aka.doubaocdn.com/s/7UXRq20uJ1" target="_blank" rel="noreferrer">下载 deb</a></div></div>
+  <p class="desc">蜂窝来电时屏幕顶部弹出 LED 点阵跑马灯（号码 / 联系人姓名横向滚动），点一下即关；接通与挂断自动收尾。设置入口注入设置根列表（不依赖 PreferenceLoader），可调开关、点阵模式、发光、速度、灯带高度、灯珠大小、自动隐藏时间、灯色与背景色，改完即时生效。仅注入 SpringBoard 与设置，rootless(/var/jb) 布局，适配 iPhone 14 Plus / iOS 16.2 隐根。</p>
+  <p class="meta"><a href="callmarquee.html">详情页 →</a> · <a href="#timeline">在时间线中查看更新</a></p>
+</article><article class="pkg searchable" data-search="com.axs.afn afn 3.6.1">
   <div class="pkg-head"><div><h3>AFN</h3><code>com.Axs.afn</code></div><span class="count">1 个索引项</span></div>
   <div class="versions"><div class="version"><span><b>v3.6.1</b><small>iphoneos-arm64</small></span><a href="https://5246361.github.io/debs/com.Axs.afn_3.6.1_iphoneos-arm64.deb" target="_blank" rel="noreferrer">下载 deb</a></div></div>
   <p class="desc">这是一个微信插件。（转载自 Axs Repo，版权归 AFN Team，需作者卡密激活）</p>
@@ -114,7 +119,12 @@ details { color:var(--dim); font-size:12.5px; } summary { cursor:pointer; } .fil
   <p class="desc">有根越狱专用包（iOS 15.x，/Library 布局），功能与 iphoneos-arm64 版一致。<br>白绒圆角底盘、图标包加载（/var/mobile/Library/IconFX/Icons 与 Themes/*.theme/Icons）、隐藏图标名称/翻页小点/Dock 背景、角标自定义、文件夹单图标（实验），附送 8 枚白绒立体图标；设置根列表置顶入口。</p>
   <p class="meta"><a href="#timeline">在时间线中查看更新</a></p>
 </article></section>
-<section id="timeline"><h2>完整更新时间线</h2><p class="sub">按时间倒序；每条均可跳转至对应 GitHub 提交，包含未能用版本号概括的源维护变更。</p><article class="entry searchable" data-search="release: islandedge 1.3.1 notification diagnostics 2027-01-02 15:51:46+08:00 源维护 packages release islandedge.html">
+<section id="timeline"><h2>完整更新时间线</h2><p class="sub">按时间倒序；每条均可跳转至对应 GitHub 提交，包含未能用版本号概括的源维护变更。</p><article class="entry searchable" data-search="callmarquee 1.0.1 来电跑马灯 收录 2027-01-02 插件收录 packages release callmarquee.html">
+  <div class="entry-top"><time>2027-01-02 20:22:32+08:00</time><span class="tag added">插件收录</span></div>
+  <h3>CallMarquee 1.0.1：来电跑马灯上架</h3>
+  <details><summary>变更文件 5 项：Packages、Release、callmarquee.html、icons/callmarquee.png、changelog.html</summary><ul class="files"><li><code>Packages</code></li><li><code>Release</code></li><li><code>callmarquee.html</code></li><li><code>icons/callmarquee.png</code></li><li><code>changelog.html</code></li></ul></details>
+  <p class="desc">修掉 6 处编译/链接错误（方法名拼写、ARC 桥接、下标语法、位图指针、CT 私有函数 C++ 名字修饰、双架构 lipo 冲突），依赖降为仅 firmware 以免隐根装不上；包名从占位 com.yourname.callmarquee 改为 com.yang.callmarquee，设置入口改为注入式（设置根列表置顶）。</p>
+</article><article class="entry searchable" data-search="release: islandedge 1.3.1 notification diagnostics 2027-01-02 15:51:46+08:00 源维护 packages release islandedge.html">
   <div class="entry-top"><time>2027-01-02 15:51:46+08:00</time><span class="tag maintenance">源维护</span></div>
   <h3>release: IslandEdge 1.3.1 notification diagnostics</h3>
   <details><summary>变更文件 3 项：Packages、Release、islandedge.html</summary><ul class="files"><li><code>Packages</code></li><li><code>Release</code></li><li><code>islandedge.html</code></li></ul></details>

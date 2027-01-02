@@ -736,3 +736,23 @@ SHA1: 5a0c087e350f65acbbf8cf7de7335356858dfe48
 SHA256: 72dcee6ebadb9c5f54c3fc5faba58324dd792bb88502a8f4f355aa3ec0cb5ebb
 Icon: https://5246361.github.io/icons/islandedge.png
 Depiction: https://5246361.github.io/islandedge.html
+
+Package: com.yang.callmarquee
+Name: CallMarquee 来电跑马灯
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: yAnG <yAnG@example.com>
+Author: yAnG
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Suggests: mobilesubstrate | ellekit, com.opa334.ellekit
+Installed-Size: 160
+Description: 蜂窝来电时在屏幕顶部弹出 LED 点阵跑马灯（号码或联系人姓名横向滚动），点一下即关，接通/挂断自动收尾。
+ 设置入口走注入式 hook（设置根列表置顶「CallMarquee 跑马灯」），不依赖 PreferenceLoader；可调启用开关、LED 点阵模式、发光、滚动速度、灯带高度、灯珠大小、自动隐藏时间、灯色与背景色，改完即时生效。仅注入 SpringBoard 与设置，rootless(/var/jb) 布局，适配 iPhone 14 Plus / iOS 16.2 隐根。
+Filename: https://aka.doubaocdn.com/s/7UXRq20uJ1
+Size: 16382
+MD5sum: 204f8dda292f2e553f15f9c39f5bd91c
+SHA1: 92f55981a412492100b9ddc060c0e615a5d3244a
+SHA256: 861a36e0b889f8ed50b39ae5903a98d1c2cfaa7f090c8eac8bccb660521ef6c7
+Icon: https://5246361.github.io/icons/callmarquee.png
+Depiction: https://5246361.github.io/callmarquee.html

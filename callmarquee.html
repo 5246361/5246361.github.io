@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CallMarquee 来电跑马灯 · yAnG</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body {
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
+    background:radial-gradient(120% 80% at 50% 0%,#2a0a12 0%,#120508 55%,#060306 100%);
+    color:#f6eef0; line-height:1.68; padding:0 0 48px; min-height:100vh;
+  }
+  .hero { text-align:center; padding:44px 24px 26px; position:relative; }
+  .hero::after { content:""; position:absolute; left:8%; right:8%; bottom:0; height:1px;
+    background:linear-gradient(90deg,transparent,#ff2d55,#ff8a3d,transparent); }
+  .icon { width:104px; height:104px; border-radius:24px; display:block; margin:0 auto 16px;
+    box-shadow:0 12px 40px rgba(255,45,85,.35),0 0 0 1px rgba(255,255,255,.08); }
+  h1 { font-size:26px; font-weight:800; letter-spacing:.5px; }
+  .sub { margin-top:6px; font-size:14px; color:#c9a7b0; }
+  .badges { margin-top:14px; display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
+  .badge { font-size:12px; color:#ffe3e9; padding:4px 11px; border-radius:999px;
+    background:rgba(255,45,85,.12); border:1px solid rgba(255,45,85,.3); }
+  .wrap { max-width:680px; margin:0 auto; padding:26px 18px 0; }
+  .card { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.09);
+    border-radius:18px; padding:18px 18px 16px; margin-bottom:14px; }
+  .card h2 { font-size:16px; font-weight:700; margin-bottom:12px; display:flex; align-items:center; gap:8px; }
+  .dot { width:8px; height:8px; border-radius:50%; background:linear-gradient(135deg,#ff2d55,#ff8a3d);
+    box-shadow:0 0 10px rgba(255,60,100,.9); }
+  ul { list-style:none; }
+  li { position:relative; padding-left:16px; margin:7px 0; font-size:14px; color:#e7d8dc; }
+  li::before { content:""; position:absolute; left:2px; top:.68em; width:5px; height:5px; border-radius:50%;
+    background:#ff4a6b; box-shadow:0 0 8px rgba(255,74,107,.9); }
+  .kv { display:grid; grid-template-columns:88px 1fr; gap:8px 12px; font-size:14px; }
+  .kv span:nth-child(odd) { color:#a98d95; }
+  .kv code { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.5px; color:#ffd0d9; word-break:break-all; }
+  .note { font-size:13px; color:#b9a3aa; background:rgba(255,45,85,.07); border:1px solid rgba(255,45,85,.18);
+    border-radius:12px; padding:11px 13px; margin-top:12px; }
+  .btns { display:flex; gap:10px; flex-wrap:wrap; margin-top:4px; }
+  .btn { display:inline-block; padding:11px 18px; border-radius:14px; font-size:14px; font-weight:700;
+    text-decoration:none; color:#1a0409; background:linear-gradient(135deg,#ff5c7a,#ff8a3d);
+    box-shadow:0 8px 24px rgba(255,45,85,.28); }
+  .btn.ghost { background:rgba(255,255,255,.06); color:#ffdfe6; border:1px solid rgba(255,255,255,.14); box-shadow:none; }
+  ol { padding-left:20px; font-size:14px; color:#e7d8dc; } ol li { padding-left:0; margin:9px 0; }
+  ol li::before { display:none; }
+  .marquee { margin:10px 0 0; height:26px; border-radius:8px; background:#000; overflow:hidden; position:relative;
+    border:1px solid rgba(255,45,85,.25); }
+  .marquee span { position:absolute; white-space:nowrap; font-family:ui-monospace,Menlo,monospace; font-size:13px;
+    color:#ff2d55; text-shadow:0 0 6px #ff2d55,0 0 14px rgba(255,45,85,.7); animation:mv 9s linear infinite; top:5px; }
+  @keyframes mv { from { left:100%; } to { left:-80%; } }
+  footer { text-align:center; color:#8d7680; font-size:12.5px; margin-top:26px; }
+  a { color:#ff8fa4; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img class="icon" src="icons/callmarquee.png" alt="CallMarquee 图标">
+  <h1>CallMarquee 来电跑马灯</h1>
+  <div class="sub">蜂窝来电，屏幕顶部点阵跑马灯 ››› 一眼看到是谁</div>
+  <div class="badges">
+    <span class="badge">v1.0.1</span>
+    <span class="badge">rootless / var-jb</span>
+    <span class="badge">iphoneos-arm64</span>
+    <span class="badge">iOS 15.4 – 17.x</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="card">
+    <h2><span class="dot"></span>效果预览</h2>
+    <div class="marquee"><span>›› 来电 妈妈 (138****8888) ›››››››</span></div>
+    <ul>
+      <li>来电瞬间在刘海下方拉出一条 LED 点阵灯带，文字横向滚动</li>
+      <li>接通 / 保持 / 呼出时灯带保留，挂断后自动收尾</li>
+      <li>轻点灯带立即关闭，不挡接通按钮</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>功能</h2>
+    <ul>
+      <li>号码或联系人姓名显示（自动匹配通讯录，未存号码显示原始号码）</li>
+      <li>LED 点阵 / 普通文字两种模式，可开发光</li>
+      <li>滚动速度、灯带高度、灯珠大小、自动隐藏秒数全部可调</li>
+      <li>灯色与背景色自定义（默认 #FF2D55 / #000000）</li>
+      <li>总开关一键停用，改完设置即时生效，无需注销</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>设置入口</h2>
+    <ul>
+      <li>设置根列表顶部直接出现「CallMarquee 跑马灯」</li>
+      <li>走注入式 hook，不依赖 PreferenceLoader</li>
+      <li>可调：启用插件 / LED 点阵模式 / 发光 / 速度 / 高度 / 灯珠 / 自动隐藏 / 灯色 / 背景色</li>
+    </ul>
+    <div class="note">若设置里没看到入口，先杀掉「设置」重开一次；仍没有就回复我，我把入口改到「设置 › 控制中心」同级或做成独立 App。</div>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>安装</h2>
+    <ol>
+      <li>在 Sileo 的「yAnG 源」里找到本插件，点获取 / 安装</li>
+      <li>装完自动注销一次（没自动就手动 respring）</li>
+      <li>打开「设置」，顶部即可看到入口</li>
+    </ol>
+    <div class="btns" style="margin-top:14px">
+      <a class="btn" href="https://aka.doubaocdn.com/s/7UXRq20uJ1">直接下载 deb</a>
+      <a class="btn ghost" href="changelog.html">查看更新日志</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>包信息</h2>
+    <div class="kv">
+      <span>包名</span><span><code>com.yang.callmarquee</code></span>
+      <span>版本</span><span>1.0.1</span>
+      <span>架构</span><span>iphoneos-arm64（rootless，装到 /var/jb）</span>
+      <span>依赖</span><span>firmware (≥ 15.0)；Suggests: mobilesubstrate | ellekit</span>
+      <span>注入</span><span>SpringBoard、设置（com.apple.Preferences）</span>
+      <span>体积</span><span>16 KB</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>1.0.1 更新</h2>
+    <ul>
+      <li>修复 6 处编译 / 链接错误（方法名拼写、ARC 桥接、下标语法、位图指针、CT 私有函数 C++ 名字修饰、双架构 lipo 冲突）</li>
+      <li>依赖降为仅 firmware，避免隐根环境因缺 mobilesubstrate 装不上</li>
+      <li>包名从占位 com.yourname.callmarquee 改为 com.yang.callmarquee</li>
+      <li>设置入口改为注入式 hook，设置根列表置顶，不再依赖 PreferenceLoader</li>
+      <li>入口注入加了异常保护，设置列表异常时回退原生列表，不会卡死「设置」</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="dot"></span>已知限制</h2>
+    <ul>
+      <li>只对蜂窝来电（CoreTelephony）触发；微信 / QQ / FaceTime 等 CallKit 通话不会弹</li>
+      <li>不同固件的通话状态编号略有差异，个别版本挂断后可能靠自动隐藏兜底</li>
+    </ul>
+  </div>
+
+  <footer>yAnG 源 · <a href="index.html">返回首页</a> · <a href="changelog.html">更新日志</a></footer>
+</main>
+</body>
+</html>
